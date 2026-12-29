@@ -252,7 +252,7 @@ The gates freeze the measured baselines (name agreement, case-level agreement, i
 
 - 32 chart-pattern names are not yet machine-implemented (mostly rare or `alias`-level names) — the prompt tells the model to mark them "manual check against primary text".
 - Known accuracy boundaries are documented: 34 pattern names unimplemented in the book corpus, 37 of 720 lessons lack a rebuildable chart, 151 case records end mid-sentence due to page cuts, etc.
-- Next planned work: full spirit-table (神煞) expansion from 《指南》卷五, significator (类神) definitions for the remaining divination classes, OCR normalisation for search, cross-page stitching of truncated case texts, and a human-scored "did the classical forecast hold?" worksheet (`out/huice_worksheet.md`).
+- Next planned work: full spirit-table (神煞) expansion from 《指南》卷五, significator (类神) definitions for the remaining divination classes, OCR normalization for search, cross-page stitching of truncated case texts, and a human-scored "did the classical forecast hold?" worksheet (`out/huice_worksheet.md`).
 
 ---
 
