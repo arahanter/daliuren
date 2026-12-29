@@ -7,7 +7,7 @@
 [![gates](https://img.shields.io/badge/regression%20gates-23%2F23-brightgreen.svg)](#regression--quality-gates)
 [![license](https://img.shields.io/badge/license-MIT%20%2B%20CC%20BY%204.0-lightgrey.svg)](#license)
 
-A deterministic, citation-grounded **Da Liu Ren (大六壬)** engine that ships as
+A deterministic, citation-grounded **Da Liu Ren (大六壬)** engine — an ancient symbolic state machine for time, space and human affairs — that ships as
 
 - an **MCP server** (7 tools) so any AI agent (Claude, OpenCode, Cursor, DeepSeek Harness, …) can cast and read a chart,
 - an **AI skill** (`SKILL.md` + a 39 KB rule-of-evidence prompt) that tells the model exactly how to use it without hallucinating, and
@@ -19,15 +19,37 @@ Every claim produced with this tool is traceable to a **book name + physical lin
 
 ## What is Da Liu Ren?
 
-**Da Liu Ren** (大六壬, *"Great Six Ren"*) is one of the classical Chinese arts of time-based divination. Along with Qi Men Dun Jia and Tai Yi Shen Shu it forms the **"Three Styles" (三式)**, a tradition that goes back to the Han and Tang dynasties.
+Ask most educated Westerners about Chinese divination and they will name the **I Ching**. Da Liu Ren (大六壬, *"Great Six Ren"*) is its lesser-known — and far more granular — sibling: the system that sat at the top of the practical hierarchy in imperial China, where it was known as the **"King of Human Affairs" (人事之王)**. It was used not by fortune-tellers at fairs but by court advisers and military strategists for risk assessment and timing.
 
-How it works, in plain terms:
+If you strip away a thousand years of poetic metaphor, it does not look like fortune-telling at all. It looks like an **ancient symbolic state machine** built on two layers:
 
-1. From a **date and time** a chart is cast on a 12×12 heaven/earth plate (heaven plate = the "month general" placed over the hour branch), with 12 generals assigned to the plate.
-2. The chart yields **four lessons (四课)** and **three transmissions (三传)** — a snapshot of how a situation unfolds from beginning to end.
-3. The reading is **rule-based, not random**: the classic rule corpus — most famously the **100 rules of the *Bi Fa Fu*** (《毕法赋》, Song dynasty) and about **35 named chart patterns (课体)** — is matched against the chart, cross-checked against hundreds of historical case records, and every judgement is cited against the original sources.
+### The hardware — a geocentric space-time coordinate system
 
-Nothing about a cast is stochastic: **the same timestamp always produces the same chart and the same machine-judgable results**. Interpretation is the diviner's (or the model's) job — this project only makes the underlying facts, rules and citations machine-readable and auditable.
+Unlike coin-tossing or tarot draws, which lean on random entropy, Da Liu Ren anchors every chart in **exact physical parameters**: the Sun's ecliptic longitude (the 24 solar terms) and the Earth's rotation (the exact hour of the question). A 12×12 heaven/earth matrix is constructed — the "month general" (月将) placed over the hour branch — and a 12-fold field of "generals" is assigned across it. Nothing about the cast is stochastic: **the same moment in time always produces the same chart.** The timestamp is not a cause; it is an *index* — a coordinate system for the moment when your question was asked.
+
+### The software — what Carl Jung called Synchronicity, at high resolution
+
+Carl Jung proposed that events sharing a moment in time carry a shared structural signature — an *acausal connecting principle* — and he used exactly this idea in his famous commentary on the *I Ching*. Da Liu Ren takes that intuition and pushes it to an extreme computational resolution. It doesn't "predict the future" by magic; it renders the **hidden geometry of a situation** — the variables, the latent motives, the resistances, and the timing.
+
+Each cast yields a compact, structured readout:
+
+| Layer | Classical term | Modern reading |
+|---|---|---|
+| **Four diagnostic vectors** | 四课 (*sì kè*) | a 2×2 matrix: the questioner's explicit state and hidden/shadow state, and the environment's (or counterparty's) surface reaction and deeper structural root |
+| **Three-phase timeline** | 三传 (*sān chuán*) | state transition: **Trigger → Inflection point → Equilibrium** — what initiates the chain reaction, where friction and escalation occur, and how the system settles |
+| **Twelve situational archetypes** | 十二天将 (*shí'èr tiānjiàng*) | twelve "operational modes" laid over the matrix — e.g. *Patron* (authority, core resource), *Volatility* (anxiety, noise), *Amplifier* (communication, publicity), *Alliance* (coalition, contract), *Friction* (bottleneck, deadlock), *Momentum* (growth asset), *Hollow Variable* (hype, unbacked promise), *Disruption* (acute risk), *Maintenance* (routine), *Blind Spot* (opacity, hidden loss), *Stealth* (backchannel), *Sanctuary* (support, buffer) |
+
+### The rulebook — an explicit, auditable corpus
+
+The chart is then matched against a written corpus of rules — most famously the **100 rules of the *Bi Fa Fu*** (《毕法赋》, Song dynasty) and **~35 named chart patterns (课体)** — each with its original text, commentary and dialectical conditions. In this repository that corpus is machine-readable, so every conclusion can be **traced to a book and a physical line number** and checked by anyone.
+
+> You don't have to believe in magic to find this fascinating. At its core, Da Liu Ren is one of humanity's earliest attempts to turn the messy chaos of human dynamics, timing and psychology into a **computable architecture** — and this project makes that architecture legible to machines and auditable by people.
+
+**Common questions**
+
+- *"Isn't this just pseudoscience / the Barnum effect?"* Fair — and it absolutely applies to vague horoscopes. But the Barnum effect lives on flattering statements that are true for everyone; a Da Liu Ren chart forces sharp, testable structural claims ("the real resistance is internal, not external", "the momentum peaks now and decays after the turning point"). This project does **not** ask anyone to treat it as physics: it exposes the rules and sources so that it can be used as a **structured heuristic model** — a disciplined way to surface blind spots in complex decisions.
+- *"How could the Sun's position possibly affect my business deal?"* It doesn't — and anyone claiming mystical rays are hitting your contract is missing the point. The timestamp is an **index, not a cause**; a clock doesn't make the train arrive, it tells you when things meet.
+- *"If it works so well, why don't Wall Street or Google use it?"* Modern quants optimise for data-rich environments with millions of samples. Da Liu Ren was built for **data-poor, high-uncertainty** environments — politics, negotiations, crises — where there is no clean spreadsheet. Different tools for different kinds of fog.
 
 > This is research / cultural-heritage software. Its output is a traditional divination reading, not medical, legal, financial or life advice.
 
