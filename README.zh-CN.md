@@ -66,7 +66,7 @@ warnings｜起盘参数中 日 壬申、时 戌、月将 卯、午年、戌月 �
 stdio 为主（也支持 streamable-http），只依赖标准库 + 官方 `mcp` 包。
 
 ```bash
-python3 -m pip install mcp                      # 只有跑 MCP 服务需要
+python3 -m pip install "mcp>=1.29,<2"           # 只有跑 MCP 服务需要（在 mcp 1.29.x 验证；2.x 暂不支持）
 python3 daliuren-bifa/mcp_server/server.py      # stdio（默认）
 python3 daliuren-bifa/mcp_server/server.py --check            # 自检，退出码即结论
 python3 daliuren-bifa/mcp_server/server.py --print-config --client claude|opencode|dsh

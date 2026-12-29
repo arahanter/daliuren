@@ -1,0 +1,5 @@
+# 大六壬 MCP 服务额外依赖（Python >= 3.10）
+# 在 mcp 1.29.x 验证；mcp 2.x 的 FastMCP 接口有变，暂不支持（请装 <2）
+mcp>=1.29.0,<2
+zhconv>=1.4.3
+setuptools>=68

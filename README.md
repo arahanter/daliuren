@@ -76,7 +76,7 @@ warnings｜起盘参数中 日 壬申、时 戌、月将 卯、午年、戌月 �
 The server speaks MCP over **stdio** (and optionally streamable HTTP) using only the Python standard library + the official `mcp` package.
 
 ```bash
-python3 -m pip install mcp                      # required for the MCP server only
+python3 -m pip install "mcp>=1.29,<2"           # required for the MCP server only (tested on mcp 1.29.x; mcp 2.x not yet supported)
 python3 daliuren-bifa/mcp_server/server.py      # stdio (default)
 python3 daliuren-bifa/mcp_server/server.py --check          # self-test, exit code = verdict
 python3 daliuren-bifa/mcp_server/server.py --print-config --client claude|opencode|dsh
