@@ -1,0 +1,8370 @@
+{
+ "stats": {
+  "total": 642,
+  "no_year": 198,
+  "jiang_mismatch": 103,
+  "ok": 341,
+  "trio_agree": 69,
+  "trio_diff": 9,
+  "trio_unknown": 263,
+  "trio_verify": {
+   "partial": 190,
+   "agree": 69,
+   "absent": 73,
+   "diff": 9
+  },
+  "trio_prefix": {
+   "ok": 54,
+   "bad": 136
+  },
+  "trio_partial": {
+   "ok": 173,
+   "bad": 17
+  }
+ },
+ "cases": [
+  {
+   "file": "hx_6_甲子卯寅.txt",
+   "no": "6",
+   "year": "己酉",
+   "year_src": "干支年",
+   "month": 9,
+   "month_zhi": "戌",
+   "day": "甲子",
+   "yuanjiang": "卯",
+   "hour": "寅",
+   "sc": [
+    "辰",
+    "巳",
+    "午"
+   ],
+   "trio_text": "辰午",
+   "trio_agree": null,
+   "line": 930,
+   "category": "科名",
+   "trio_verify": "partial",
+   "trio_prefix_ok": false,
+   "trio_partial_ok": true
+  },
+  {
+   "file": "hx_7_甲子子戌.txt",
+   "no": "7",
+   "year": "己丑",
+   "year_src": "干支年",
+   "month": 12,
+   "month_zhi": "丑",
+   "day": "甲子",
+   "yuanjiang": "子",
+   "hour": "戌",
+   "sc": [
+    "辰",
+    "午",
+    "申"
+   ],
+   "trio_text": "辰午申",
+   "trio_agree": true,
+   "line": 948,
+   "category": "其他",
+   "trio_verify": "agree"
+  },
+  {
+   "file": "hx_10_甲子申巳.txt",
+   "no": "10",
+   "year": "丁丑",
+   "year_src": "干支年",
+   "month": 5,
+   "month_zhi": "午",
+   "day": "甲子",
+   "yuanjiang": "申",
+   "hour": "巳",
+   "sc": [
+    "申",
+    "亥",
+    "寅"
+   ],
+   "trio_text": "寅",
+   "trio_agree": null,
+   "line": 1002,
+   "category": "官讼",
+   "trio_verify": "partial",
+   "trio_prefix_ok": false,
+   "trio_partial_ok": true
+  },
+  {
+   "file": "hx_13_甲子亥午.txt",
+   "no": "13",
+   "year": "戊申",
+   "year_src": "干支年",
+   "month": 2,
+   "month_zhi": "卯",
+   "day": "甲子",
+   "yuanjiang": "亥",
+   "hour": "午",
+   "sc": [
+    "子",
+    "巳",
+    "戌"
+   ],
+   "trio_text": "巳",
+   "trio_agree": null,
+   "line": 1050,
+   "category": "流年",
+   "trio_verify": "partial",
+   "trio_prefix_ok": false,
+   "trio_partial_ok": true
+  },
+  {
+   "file": "hx_14_甲子亥巳.txt",
+   "no": "14",
+   "year": "戊申",
+   "year_src": "干支年",
+   "month": 2,
+   "month_zhi": "卯",
+   "day": "甲子",
+   "yuanjiang": "亥",
+   "hour": "巳",
+   "sc": [
+    "寅",
+    "申",
+    "寅"
+   ],
+   "trio_text": "寅",
+   "trio_agree": null,
+   "line": 1068,
+   "category": "官爵",
+   "trio_verify": "partial",
+   "trio_prefix_ok": true,
+   "trio_partial_ok": true
+  },
+  {
+   "file": "hx_15_甲子亥巳.txt",
+   "no": "15",
+   "year": "癸酉",
+   "year_src": "干支年",
+   "month": 2,
+   "month_zhi": "卯",
+   "day": "甲子",
+   "yuanjiang": "亥",
+   "hour": "巳",
+   "sc": [
+    "寅",
+    "申",
+    "寅"
+   ],
+   "trio_text": "",
+   "trio_agree": null,
+   "line": 1088,
+   "category": "官爵",
+   "trio_verify": "absent"
+  },
+  {
+   "file": "hx_16_甲子卯申.txt",
+   "no": "16",
+   "year": "己酉",
+   "year_src": "干支年",
+   "month": 9,
+   "month_zhi": "戌",
+   "day": "甲子",
+   "yuanjiang": "卯",
+   "hour": "申",
+   "sc": [
+    "寅",
+    "酉",
+    "辰"
+   ],
+   "trio_text": "寅酉辰",
+   "trio_agree": true,
+   "line": 1098,
+   "category": "疾病",
+   "trio_verify": "agree"
+  },
+  {
+   "file": "hx_020_甲子寅巳.txt",
+   "no": "020",
+   "year": "丁卯",
+   "year_src": "干支年",
+   "month": 11,
+   "month_zhi": "子",
+   "day": "甲子",
+   "yuanjiang": "寅",
+   "hour": "巳",
+   "sc": [
+    "午",
+    "卯",
+    "子"
+   ],
+   "trio_text": "",
+   "trio_agree": null,
+   "line": 1158,
+   "category": "疾病",
+   "trio_verify": "absent"
+  },
+  {
+   "file": "hx_21_乙丑亥卯.txt",
+   "no": "21",
+   "year": "癸未",
+   "year_src": "干支年",
+   "month": 2,
+   "month_zhi": "卯",
+   "day": "乙丑",
+   "yuanjiang": "亥",
+   "hour": "卯",
+   "sc": [
+    "巳",
+    "丑",
+    "酉"
+   ],
+   "trio_text": "丑酉",
+   "trio_agree": null,
+   "line": 1174,
+   "category": "科名",
+   "trio_verify": "partial",
+   "trio_prefix_ok": false,
+   "trio_partial_ok": true
+  },
+  {
+   "file": "hx_023_乙丑巳未.txt",
+   "no": "023",
+   "year": "辛巳",
+   "year_src": "干支年",
+   "month": 7,
+   "month_zhi": "申",
+   "day": "乙丑",
+   "yuanjiang": "巳",
+   "hour": "未",
+   "sc": [
+    "亥",
+    "酉",
+    "未"
+   ],
+   "trio_text": "",
+   "trio_agree": null,
+   "line": 1206,
+   "category": "科名",
+   "trio_verify": "absent"
+  },
+  {
+   "file": "hx_25_乙丑戌亥.txt",
+   "no": "25",
+   "year": "己丑",
+   "year_src": "干支年",
+   "month": 3,
+   "month_zhi": "辰",
+   "day": "乙丑",
+   "yuanjiang": "戌",
+   "hour": "亥",
+   "sc": [
+    "子",
+    "亥",
+    "戌"
+   ],
+   "trio_text": "子",
+   "trio_agree": null,
+   "line": 1232,
+   "category": "其他",
+   "trio_verify": "partial",
+   "trio_prefix_ok": true,
+   "trio_partial_ok": true
+  },
+  {
+   "file": "hx_026_乙丑巳巳.txt",
+   "no": "026",
+   "year": "戊辰",
+   "year_src": "干支年",
+   "month": 7,
+   "month_zhi": "申",
+   "day": "乙丑",
+   "yuanjiang": "巳",
+   "hour": "巳",
+   "sc": [
+    "辰",
+    "丑",
+    "戌"
+   ],
+   "trio_text": "辰丑",
+   "trio_agree": null,
+   "line": 1256,
+   "category": "其他",
+   "trio_verify": "partial",
+   "trio_prefix_ok": true,
+   "trio_partial_ok": true
+  },
+  {
+   "file": "hx_028_乙丑亥申.txt",
+   "no": "028",
+   "year": "甲申",
+   "year_src": "干支年",
+   "month": 2,
+   "month_zhi": "卯",
+   "day": "乙丑",
+   "yuanjiang": "亥",
+   "hour": "申",
+   "sc": [
+    "未",
+    "戌",
+    "丑"
+   ],
+   "trio_text": "丑",
+   "trio_agree": null,
+   "line": 1298,
+   "category": "其他",
+   "trio_verify": "partial",
+   "trio_prefix_ok": false,
+   "trio_partial_ok": true
+  },
+  {
+   "file": "hx_029_乙丑酉午.txt",
+   "no": "029",
+   "year": "己巳",
+   "year_src": "干支年",
+   "month": 3,
+   "month_zhi": "辰",
+   "day": "乙丑",
+   "yuanjiang": "酉",
+   "hour": "午",
+   "sc": [
+    "未",
+    "戌",
+    "丑"
+   ],
+   "trio_text": "未丑",
+   "trio_agree": null,
+   "line": 1316,
+   "category": "其他",
+   "trio_verify": "partial",
+   "trio_prefix_ok": false,
+   "trio_partial_ok": true
+  },
+  {
+   "file": "hx_30_乙丑卯戌.txt",
+   "no": "30",
+   "year": "己酉",
+   "year_src": "干支年",
+   "month": 9,
+   "month_zhi": "戌",
+   "day": "乙丑",
+   "yuanjiang": "卯",
+   "hour": "戌",
+   "sc": [
+    "寅",
+    "未",
+    "子"
+   ],
+   "trio_text": "寅未子",
+   "trio_agree": true,
+   "line": 1336,
+   "category": "其他",
+   "trio_verify": "agree"
+  },
+  {
+   "file": "hx_031_乙丑未丑.txt",
+   "no": "031",
+   "year": "己巳",
+   "year_src": "干支年",
+   "month": 5,
+   "month_zhi": "午",
+   "day": "乙丑",
+   "yuanjiang": "未",
+   "hour": "丑",
+   "sc": [
+    "戌",
+    "辰",
+    "戌"
+   ],
+   "trio_text": "辰",
+   "trio_agree": null,
+   "line": 1352,
+   "category": "其他",
+   "trio_verify": "partial",
+   "trio_prefix_ok": false,
+   "trio_partial_ok": true
+  },
+  {
+   "file": "hx_33_丙寅戌卯.txt",
+   "no": "33",
+   "year": "戊寅",
+   "year_src": "干支年",
+   "month": 3,
+   "month_zhi": "辰",
+   "day": "丙寅",
+   "yuanjiang": "戌",
+   "hour": "卯",
+   "sc": [
+    "子",
+    "未",
+    "寅"
+   ],
+   "trio_text": "",
+   "trio_agree": null,
+   "line": 1400,
+   "category": "官爵",
+   "trio_verify": "absent"
+  },
+  {
+   "file": "hx_35_丙寅申丑.txt",
+   "no": "35",
+   "year": "戊辰",
+   "year_src": "年号",
+   "month": 5,
+   "month_zhi": "午",
+   "day": "丙寅",
+   "yuanjiang": "申",
+   "hour": "丑",
+   "sc": [
+    "子",
+    "未",
+    "寅"
+   ],
+   "trio_text": "未",
+   "trio_agree": null,
+   "line": 1420,
+   "category": "官讼",
+   "trio_verify": "partial",
+   "trio_prefix_ok": false,
+   "trio_partial_ok": true
+  },
+  {
+   "file": "hx_037_丙寅午酉.txt",
+   "no": "037",
+   "year": "甲戌",
+   "year_src": "干支年",
+   "month": 6,
+   "month_zhi": "未",
+   "day": "丙寅",
+   "yuanjiang": "午",
+   "hour": "酉",
+   "sc": [
+    "亥",
+    "申",
+    "巳"
+   ],
+   "trio_text": "申巳",
+   "trio_agree": null,
+   "line": 1448,
+   "category": "官爵",
+   "trio_verify": "partial",
+   "trio_prefix_ok": false,
+   "trio_partial_ok": true
+  },
+  {
+   "file": "hx_39_丙寅未巳.txt",
+   "no": "39",
+   "year": "戊申",
+   "year_src": "干支年",
+   "month": 6,
+   "month_zhi": "未",
+   "day": "丙寅",
+   "yuanjiang": "未",
+   "hour": "巳",
+   "sc": [
+    "辰",
+    "午",
+    "申"
+   ],
+   "trio_text": "辰申",
+   "trio_agree": null,
+   "line": 1484,
+   "category": "官爵",
+   "trio_verify": "partial",
+   "trio_prefix_ok": false,
+   "trio_partial_ok": true
+  },
+  {
+   "file": "hx_40_丙寅戌申.txt",
+   "no": "40",
+   "year": "戊寅",
+   "year_src": "干支年",
+   "month": 3,
+   "month_zhi": "辰",
+   "day": "丙寅",
+   "yuanjiang": "戌",
+   "hour": "申",
+   "sc": [
+    "辰",
+    "午",
+    "申"
+   ],
+   "trio_text": "",
+   "trio_agree": null,
+   "line": 1498,
+   "category": "官爵",
+   "trio_verify": "absent"
+  },
+  {
+   "file": "hx_41_丙寅亥申.txt",
+   "no": "41",
+   "year": "戊申",
+   "year_src": "干支年",
+   "month": 2,
+   "month_zhi": "卯",
+   "day": "丙寅",
+   "yuanjiang": "亥",
+   "hour": "申",
+   "sc": [
+    "申",
+    "亥",
+    "寅"
+   ],
+   "trio_text": "申寅",
+   "trio_agree": null,
+   "line": 1510,
+   "category": "终身",
+   "trio_verify": "partial",
+   "trio_prefix_ok": false,
+   "trio_partial_ok": true
+  },
+  {
+   "file": "hx_42_丙寅未寅.txt",
+   "no": "42",
+   "year": "戊申",
+   "year_src": "干支年",
+   "month": 6,
+   "month_zhi": "未",
+   "day": "丙寅",
+   "yuanjiang": "未",
+   "hour": "寅",
+   "sc": [
+    "子",
+    "巳",
+    "戌"
+   ],
+   "trio_text": "巳",
+   "trio_agree": null,
+   "line": 1530,
+   "category": "官爵",
+   "trio_verify": "partial",
+   "trio_prefix_ok": false,
+   "trio_partial_ok": true
+  },
+  {
+   "file": "hx_45_丙寅申酉.txt",
+   "no": "45",
+   "year": "乙丑",
+   "year_src": "年号",
+   "month": 5,
+   "month_zhi": "午",
+   "day": "丙寅",
+   "yuanjiang": "申",
+   "hour": "酉",
+   "sc": [
+    "子",
+    "亥",
+    "戌"
+   ],
+   "trio_text": "子",
+   "trio_agree": null,
+   "line": 1580,
+   "category": "终身",
+   "trio_verify": "partial",
+   "trio_prefix_ok": true,
+   "trio_partial_ok": true
+  },
+  {
+   "file": "hx_047_丁卯未丑.txt",
+   "no": "047",
+   "year": "己巳",
+   "year_src": "干支年",
+   "month": 5,
+   "month_zhi": "午",
+   "day": "丁卯",
+   "yuanjiang": "未",
+   "hour": "丑",
+   "sc": [
+    "卯",
+    "酉",
+    "卯"
+   ],
+   "trio_text": "卯酉卯",
+   "trio_agree": true,
+   "line": 1618,
+   "category": "盗贼",
+   "trio_verify": "agree"
+  },
+  {
+   "file": "hx_49_丁卯辰丑.txt",
+   "no": "49",
+   "year": "丙子",
+   "year_src": "干支年",
+   "month": 9,
+   "month_zhi": "戌",
+   "day": "丁卯",
+   "yuanjiang": "辰",
+   "hour": "丑",
+   "sc": [
+    "酉",
+    "子",
+    "卯"
+   ],
+   "trio_text": "酉子卯",
+   "trio_agree": true,
+   "line": 1654,
+   "category": "官爵",
+   "trio_verify": "agree"
+  },
+  {
+   "file": "hx_50_丁卯辰子.txt",
+   "no": "50",
+   "year": "乙亥",
+   "year_src": "干支年",
+   "month": 8,
+   "month_zhi": "酉",
+   "day": "丁卯",
+   "yuanjiang": "辰",
+   "hour": "子",
+   "sc": [
+    "亥",
+    "卯",
+    "未"
+   ],
+   "trio_text": "卯",
+   "trio_agree": null,
+   "line": 1674,
+   "category": "其他",
+   "trio_verify": "partial",
+   "trio_prefix_ok": false,
+   "trio_partial_ok": true
+  },
+  {
+   "file": "hx_51_丁卯未卯.txt",
+   "no": "51",
+   "year": "乙卯",
+   "year_src": "干支年",
+   "month": 5,
+   "month_zhi": "午",
+   "day": "丁卯",
+   "yuanjiang": "未",
+   "hour": "卯",
+   "sc": [
+    "亥",
+    "卯",
+    "未"
+   ],
+   "trio_text": "未卯",
+   "trio_agree": null,
+   "line": 1688,
+   "category": "其他",
+   "trio_verify": "partial",
+   "trio_prefix_ok": false,
+   "trio_partial_ok": true
+  },
+  {
+   "file": "hx_53_戊辰未酉.txt",
+   "no": "53",
+   "year": "戊申",
+   "year_src": "干支年",
+   "month": 6,
+   "month_zhi": "未",
+   "day": "戊辰",
+   "yuanjiang": "未",
+   "hour": "酉",
+   "sc": [
+    "丑",
+    "亥",
+    "酉"
+   ],
+   "trio_text": "丑酉",
+   "trio_agree": null,
+   "line": 1726,
+   "category": "田宅",
+   "trio_verify": "partial",
+   "trio_prefix_ok": false,
+   "trio_partial_ok": true
+  },
+  {
+   "file": "hx_54_戊辰午巳.txt",
+   "no": "54",
+   "year": "丁丑",
+   "year_src": "干支年",
+   "month": 7,
+   "month_zhi": "申",
+   "day": "戊辰",
+   "yuanjiang": "午",
+   "hour": "巳",
+   "sc": [
+    "寅",
+    "午",
+    "午"
+   ],
+   "trio_text": "寅",
+   "trio_agree": null,
+   "line": 1746,
+   "category": "官爵",
+   "trio_verify": "partial",
+   "trio_prefix_ok": true,
+   "trio_partial_ok": true
+  },
+  {
+   "file": "hx_55_戊辰卯寅.txt",
+   "no": "55",
+   "year": "戊辰",
+   "year_src": "干支年",
+   "month": 9,
+   "month_zhi": "戌",
+   "day": "戊辰",
+   "yuanjiang": "卯",
+   "hour": "寅",
+   "sc": [
+    "寅",
+    "午",
+    "午"
+   ],
+   "trio_text": "午",
+   "trio_agree": null,
+   "line": 1762,
+   "category": "流年",
+   "trio_verify": "partial",
+   "trio_prefix_ok": false,
+   "trio_partial_ok": true
+  },
+  {
+   "file": "hx_056_戊辰未巳.txt",
+   "no": "056",
+   "year": "戊申",
+   "year_src": "干支年",
+   "month": 6,
+   "month_zhi": "未",
+   "day": "戊辰",
+   "yuanjiang": "未",
+   "hour": "巳",
+   "sc": [
+    "申",
+    "戌",
+    "子"
+   ],
+   "trio_text": "申子",
+   "trio_agree": null,
+   "line": 1778,
+   "category": "流年",
+   "trio_verify": "partial",
+   "trio_prefix_ok": false,
+   "trio_partial_ok": true
+  },
+  {
+   "file": "hx_57_戊辰未辰.txt",
+   "no": "57",
+   "year": "丁丑",
+   "year_src": "干支年",
+   "month": 5,
+   "month_zhi": "午",
+   "day": "戊辰",
+   "yuanjiang": "未",
+   "hour": "辰",
+   "sc": [
+    "亥",
+    "寅",
+    "巳"
+   ],
+   "trio_text": "寅巳",
+   "trio_agree": null,
+   "line": 1800,
+   "category": "官爵",
+   "trio_verify": "partial",
+   "trio_prefix_ok": false,
+   "trio_partial_ok": true
+  },
+  {
+   "file": "hx_059_戊辰寅戌.txt",
+   "no": "059",
+   "year": "己丑",
+   "year_src": "干支年",
+   "month": 11,
+   "month_zhi": "子",
+   "day": "戊辰",
+   "yuanjiang": "寅",
+   "hour": "戌",
+   "sc": [
+    "子",
+    "辰",
+    "申"
+   ],
+   "trio_text": "辰申",
+   "trio_agree": null,
+   "line": 1832,
+   "category": "来意",
+   "trio_verify": "partial",
+   "trio_prefix_ok": false,
+   "trio_partial_ok": true
+  },
+  {
+   "file": "hx_060_戊辰亥巳.txt",
+   "no": "060",
+   "year": "甲戌",
+   "year_src": "干支年",
+   "month": 2,
+   "month_zhi": "卯",
+   "day": "戊辰",
+   "yuanjiang": "亥",
+   "hour": "巳",
+   "sc": [
+    "亥",
+    "巳",
+    "亥"
+   ],
+   "trio_text": "巳",
+   "trio_agree": null,
+   "line": 1850,
+   "category": "来意",
+   "trio_verify": "partial",
+   "trio_prefix_ok": false,
+   "trio_partial_ok": true
+  },
+  {
+   "file": "hx_63_己巳戌丑.txt",
+   "no": "63",
+   "year": "戊寅",
+   "year_src": "年号",
+   "month": 3,
+   "month_zhi": "辰",
+   "day": "己巳",
+   "yuanjiang": "戌",
+   "hour": "丑",
+   "sc": [
+    "寅",
+    "亥",
+    "申"
+   ],
+   "trio_text": "寅申",
+   "trio_agree": null,
+   "line": 1910,
+   "category": "天时",
+   "trio_verify": "partial",
+   "trio_prefix_ok": false,
+   "trio_partial_ok": true
+  },
+  {
+   "file": "hx_69_己巳戌申.txt",
+   "no": "69",
+   "year": "乙巳",
+   "year_src": "干支年",
+   "month": 2,
+   "month_zhi": "卯",
+   "day": "己巳",
+   "yuanjiang": "戌",
+   "hour": "申",
+   "sc": [
+    "亥",
+    "丑",
+    "卯"
+   ],
+   "trio_text": "丑卯",
+   "trio_agree": null,
+   "line": 2002,
+   "category": "官讼",
+   "trio_verify": "partial",
+   "trio_prefix_ok": false,
+   "trio_partial_ok": true
+  },
+  {
+   "file": "hx_70_庚午亥卯.txt",
+   "no": "70",
+   "year": "庚午",
+   "year_src": "干支年",
+   "month": 2,
+   "month_zhi": "卯",
+   "day": "庚午",
+   "yuanjiang": "亥",
+   "hour": "卯",
+   "sc": [
+    "子",
+    "申",
+    "辰"
+   ],
+   "trio_text": "午寅",
+   "trio_agree": null,
+   "line": 2026,
+   "category": "其他",
+   "trio_verify": "partial",
+   "trio_prefix_ok": false,
+   "trio_partial_ok": false
+  },
+  {
+   "file": "hx_74_庚午午午.txt",
+   "no": "74",
+   "year": "壬寅",
+   "year_src": "干支年",
+   "month": 6,
+   "month_zhi": "未",
+   "day": "庚午",
+   "yuanjiang": "午",
+   "hour": "午",
+   "sc": [
+    "申",
+    "寅",
+    "巳"
+   ],
+   "trio_text": "申寅申",
+   "trio_agree": false,
+   "line": 2096,
+   "category": "官讼",
+   "trio_verify": "diff"
+  },
+  {
+   "file": "hx_76_辛未酉寅.txt",
+   "no": "76",
+   "year": "丙戌",
+   "year_src": "干支年",
+   "month": 4,
+   "month_zhi": "巳",
+   "day": "辛未",
+   "yuanjiang": "酉",
+   "hour": "寅",
+   "sc": [
+    "酉",
+    "辰",
+    "亥"
+   ],
+   "trio_text": "",
+   "trio_agree": null,
+   "line": 2132,
+   "category": "科名",
+   "trio_verify": "absent"
+  },
+  {
+   "file": "hx_078_辛未卯午.txt",
+   "no": "078",
+   "year": "丙寅",
+   "year_src": "干支年",
+   "month": 10,
+   "month_zhi": "亥",
+   "day": "辛未",
+   "yuanjiang": "卯",
+   "hour": "午",
+   "sc": [
+    "亥",
+    "未",
+    "未"
+   ],
+   "trio_text": "未",
+   "trio_agree": null,
+   "line": 2156,
+   "category": "官爵",
+   "trio_verify": "partial",
+   "trio_prefix_ok": false,
+   "trio_partial_ok": true
+  },
+  {
+   "file": "hx_87_癸酉丑申.txt",
+   "no": "87",
+   "year": "癸酉",
+   "year_src": "干支年",
+   "month": 12,
+   "month_zhi": "丑",
+   "day": "癸酉",
+   "yuanjiang": "丑",
+   "hour": "申",
+   "sc": [
+    "未",
+    "子",
+    "巳"
+   ],
+   "trio_text": "子巳",
+   "trio_agree": null,
+   "line": 2316,
+   "category": "出行",
+   "trio_verify": "partial",
+   "trio_prefix_ok": false,
+   "trio_partial_ok": true
+  },
+  {
+   "file": "hx_89_癸酉戌卯.txt",
+   "no": "89",
+   "year": "辛卯",
+   "year_src": "干支年",
+   "month": 3,
+   "month_zhi": "辰",
+   "day": "癸酉",
+   "yuanjiang": "戌",
+   "hour": "卯",
+   "sc": [
+    "亥",
+    "午",
+    "丑"
+   ],
+   "trio_text": "",
+   "trio_agree": null,
+   "line": 2350,
+   "category": "科名",
+   "trio_verify": "absent"
+  },
+  {
+   "file": "hx_090_癸酉巳申.txt",
+   "no": "090",
+   "year": "己酉",
+   "year_src": "干支年",
+   "month": 8,
+   "month_zhi": "酉",
+   "day": "癸酉",
+   "yuanjiang": "巳",
+   "hour": "申",
+   "sc": [
+    "午",
+    "卯",
+    "子"
+   ],
+   "trio_text": "午",
+   "trio_agree": null,
+   "line": 2366,
+   "category": "科名",
+   "trio_verify": "partial",
+   "trio_prefix_ok": true,
+   "trio_partial_ok": true
+  },
+  {
+   "file": "hx_093_甲戌申未.txt",
+   "no": "093",
+   "year": "庚寅",
+   "year_src": "干支年",
+   "month": 5,
+   "month_zhi": "午",
+   "day": "甲戌",
+   "yuanjiang": "申",
+   "hour": "未",
+   "sc": [
+    "辰",
+    "巳",
+    "午"
+   ],
+   "trio_text": "辰巳",
+   "trio_agree": null,
+   "line": 2426,
+   "category": "科名",
+   "trio_verify": "partial",
+   "trio_prefix_ok": true,
+   "trio_partial_ok": true
+  },
+  {
+   "file": "hx_95_甲戌巳辰.txt",
+   "no": "95",
+   "year": "辛巳",
+   "year_src": "干支年",
+   "month": 8,
+   "month_zhi": "酉",
+   "day": "甲戌",
+   "yuanjiang": "巳",
+   "hour": "辰",
+   "sc": [
+    "辰",
+    "巳",
+    "午"
+   ],
+   "trio_text": "",
+   "trio_agree": null,
+   "line": 2456,
+   "category": "流年",
+   "trio_verify": "absent"
+  },
+  {
+   "file": "hx_097_甲戌子戌.txt",
+   "no": "097",
+   "year": "甲戌",
+   "year_src": "干支年",
+   "month": 12,
+   "month_zhi": "丑",
+   "day": "甲戌",
+   "yuanjiang": "子",
+   "hour": "戌",
+   "sc": [
+    "辰",
+    "午",
+    "申"
+   ],
+   "trio_text": "辰午",
+   "trio_agree": null,
+   "line": 2474,
+   "category": "流年",
+   "trio_verify": "partial",
+   "trio_prefix_ok": true,
+   "trio_partial_ok": true
+  },
+  {
+   "file": "hx_105_甲戌辰未.txt",
+   "no": "105",
+   "year": "戊戌",
+   "year_src": "干支年",
+   "month": 8,
+   "month_zhi": "酉",
+   "day": "甲戌",
+   "yuanjiang": "辰",
+   "hour": "未",
+   "sc": [
+    "申",
+    "巳",
+    "寅"
+   ],
+   "trio_text": "",
+   "trio_agree": null,
+   "line": 2600,
+   "category": "来意",
+   "trio_verify": "absent"
+  },
+  {
+   "file": "hx_107_乙亥午戌.txt",
+   "no": "107",
+   "year": "戊寅",
+   "year_src": "干支年",
+   "month": 7,
+   "month_zhi": "申",
+   "day": "乙亥",
+   "yuanjiang": "午",
+   "hour": "戌",
+   "sc": [
+    "未",
+    "卯",
+    "亥"
+   ],
+   "trio_text": "未卯亥",
+   "trio_agree": true,
+   "line": 2624,
+   "category": "行人",
+   "trio_verify": "agree"
+  },
+  {
+   "file": "hx_111_乙亥巳辰.txt",
+   "no": "111",
+   "year": "戊寅",
+   "year_src": "干支年",
+   "month": 7,
+   "month_zhi": "申",
+   "day": "乙亥",
+   "yuanjiang": "巳",
+   "hour": "辰",
+   "sc": [
+    "丑",
+    "寅",
+    "卯"
+   ],
+   "trio_text": "",
+   "trio_agree": null,
+   "line": 209,
+   "category": "其他",
+   "trio_verify": "absent"
+  },
+  {
+   "file": "hx_112_乙亥未巳.txt",
+   "no": "112",
+   "year": "戊戌",
+   "year_src": "干支年",
+   "month": 6,
+   "month_zhi": "未",
+   "day": "乙亥",
+   "yuanjiang": "未",
+   "hour": "巳",
+   "sc": [
+    "申",
+    "戌",
+    "子"
+   ],
+   "trio_text": "子",
+   "trio_agree": null,
+   "line": 2698,
+   "category": "天时",
+   "trio_verify": "partial",
+   "trio_prefix_ok": false,
+   "trio_partial_ok": true
+  },
+  {
+   "file": "hx_113_乙亥戌午.txt",
+   "no": "113",
+   "year": "癸卯",
+   "year_src": "干支年",
+   "month": 3,
+   "month_zhi": "辰",
+   "day": "乙亥",
+   "yuanjiang": "戌",
+   "hour": "午",
+   "sc": [
+    "未",
+    "亥",
+    "卯"
+   ],
+   "trio_text": "亥卯",
+   "trio_agree": null,
+   "line": 2718,
+   "category": "终身",
+   "trio_verify": "partial",
+   "trio_prefix_ok": false,
+   "trio_partial_ok": true
+  },
+  {
+   "file": "hx_114_乙亥亥未.txt",
+   "no": "114",
+   "year": "戊子",
+   "year_src": "干支年",
+   "month": 2,
+   "month_zhi": "卯",
+   "day": "乙亥",
+   "yuanjiang": "亥",
+   "hour": "未",
+   "sc": [
+    "未",
+    "亥",
+    "卯"
+   ],
+   "trio_text": "",
+   "trio_agree": null,
+   "line": 2740,
+   "category": "兵战",
+   "trio_verify": "absent"
+  },
+  {
+   "file": "hx_119_丙子卯丑.txt",
+   "no": "119",
+   "year": "己酉",
+   "year_src": "干支年",
+   "month": 10,
+   "month_zhi": "亥",
+   "day": "丙子",
+   "yuanjiang": "卯",
+   "hour": "丑",
+   "sc": [
+    "辰",
+    "午",
+    "申"
+   ],
+   "trio_text": "午",
+   "trio_agree": null,
+   "line": 2826,
+   "category": "官爵",
+   "trio_verify": "partial",
+   "trio_prefix_ok": false,
+   "trio_partial_ok": true
+  },
+  {
+   "file": "hx_121_丙子卯戌.txt",
+   "no": "121",
+   "year": "己酉",
+   "year_src": "干支年",
+   "month": 10,
+   "month_zhi": "亥",
+   "day": "丙子",
+   "yuanjiang": "卯",
+   "hour": "戌",
+   "sc": [
+    "巳",
+    "戌",
+    "卯"
+   ],
+   "trio_text": "巳戌卯",
+   "trio_agree": true,
+   "line": 2864,
+   "category": "官爵",
+   "trio_verify": "agree"
+  },
+  {
+   "file": "hx_124_丁丑酉辰.txt",
+   "no": "124",
+   "year": "乙酉",
+   "year_src": "年号",
+   "month": 4,
+   "month_zhi": "巳",
+   "day": "丁丑",
+   "yuanjiang": "酉",
+   "hour": "辰",
+   "sc": [
+    "巳",
+    "戌",
+    "卯"
+   ],
+   "trio_text": "",
+   "trio_agree": null,
+   "line": 2920,
+   "category": "其他",
+   "trio_verify": "absent"
+  },
+  {
+   "file": "hx_126_丁丑巳酉.txt",
+   "no": "126",
+   "year": "己酉",
+   "year_src": "干支年",
+   "month": 8,
+   "month_zhi": "酉",
+   "day": "丁丑",
+   "yuanjiang": "巳",
+   "hour": "酉",
+   "sc": [
+    "巳",
+    "丑",
+    "酉"
+   ],
+   "trio_text": "巳丑",
+   "trio_agree": null,
+   "line": 2946,
+   "category": "官爵",
+   "trio_verify": "partial",
+   "trio_prefix_ok": true,
+   "trio_partial_ok": true
+  },
+  {
+   "file": "hx_129_丁丑午未.txt",
+   "no": "129",
+   "year": "己酉",
+   "year_src": "干支年",
+   "month": 6,
+   "month_zhi": "未",
+   "day": "丁丑",
+   "yuanjiang": "午",
+   "hour": "未",
+   "sc": [
+    "子",
+    "亥",
+    "戌"
+   ],
+   "trio_text": "亥戌",
+   "trio_agree": null,
+   "line": 2996,
+   "category": "其他",
+   "trio_verify": "partial",
+   "trio_prefix_ok": false,
+   "trio_partial_ok": true
+  },
+  {
+   "file": "hx_130_丁丑午巳.txt",
+   "no": "130",
+   "year": "庚寅",
+   "year_src": "干支年",
+   "month": 7,
+   "month_zhi": "申",
+   "day": "丁丑",
+   "yuanjiang": "午",
+   "hour": "巳",
+   "sc": [
+    "申",
+    "酉",
+    "戌"
+   ],
+   "trio_text": "戌",
+   "trio_agree": null,
+   "line": 3018,
+   "category": "行人",
+   "trio_verify": "partial",
+   "trio_prefix_ok": false,
+   "trio_partial_ok": true
+  },
+  {
+   "file": "hx_131_丁丑午辰.txt",
+   "no": "131",
+   "year": "己酉",
+   "year_src": "干支年",
+   "month": 6,
+   "month_zhi": "未",
+   "day": "丁丑",
+   "yuanjiang": "午",
+   "hour": "辰",
+   "sc": [
+    "酉",
+    "亥",
+    "丑"
+   ],
+   "trio_text": "亥丑",
+   "trio_agree": null,
+   "line": 3034,
+   "category": "官爵",
+   "trio_verify": "partial",
+   "trio_prefix_ok": false,
+   "trio_partial_ok": true
+  },
+  {
+   "file": "hx_132_丁丑巳卯.txt",
+   "no": "132",
+   "year": "己酉",
+   "year_src": "干支年",
+   "month": 8,
+   "month_zhi": "酉",
+   "day": "丁丑",
+   "yuanjiang": "巳",
+   "hour": "卯",
+   "sc": [
+    "酉",
+    "亥",
+    "丑"
+   ],
+   "trio_text": "",
+   "trio_agree": null,
+   "line": 3054,
+   "category": "田宅",
+   "trio_verify": "absent"
+  },
+  {
+   "file": "hx_141_戊寅申未.txt",
+   "no": "141",
+   "year": "己酉",
+   "year_src": "干支年",
+   "month": 5,
+   "month_zhi": "午",
+   "day": "戊寅",
+   "yuanjiang": "申",
+   "hour": "未",
+   "sc": [
+    "辰",
+    "巳",
+    "午"
+   ],
+   "trio_text": "辰巳",
+   "trio_agree": null,
+   "line": 3198,
+   "category": "官爵",
+   "trio_verify": "partial",
+   "trio_prefix_ok": true,
+   "trio_partial_ok": true
+  },
+  {
+   "file": "hx_142_戊寅寅丑.txt",
+   "no": "142",
+   "year": "乙卯",
+   "year_src": "干支年",
+   "month": 10,
+   "month_zhi": "亥",
+   "day": "戊寅",
+   "yuanjiang": "寅",
+   "hour": "丑",
+   "sc": [
+    "辰",
+    "巳",
+    "午"
+   ],
+   "trio_text": "辰午",
+   "trio_agree": null,
+   "line": 3220,
+   "category": "田宅",
+   "trio_verify": "partial",
+   "trio_prefix_ok": false,
+   "trio_partial_ok": true
+  },
+  {
+   "file": "hx_143_戊寅申辰.txt",
+   "no": "143",
+   "year": "己酉",
+   "year_src": "干支年",
+   "month": 5,
+   "month_zhi": "午",
+   "day": "戊寅",
+   "yuanjiang": "申",
+   "hour": "辰",
+   "sc": [
+    "丑",
+    "午",
+    "酉"
+   ],
+   "trio_text": "丑午",
+   "trio_agree": null,
+   "line": 3236,
+   "category": "官爵",
+   "trio_verify": "partial",
+   "trio_prefix_ok": true,
+   "trio_partial_ok": true
+  },
+  {
+   "file": "hx_144_戊寅午子.txt",
+   "no": "144",
+   "year": "戊申",
+   "year_src": "干支年",
+   "month": 6,
+   "month_zhi": "未",
+   "day": "戊寅",
+   "yuanjiang": "午",
+   "hour": "子",
+   "sc": [
+    "寅",
+    "申",
+    "寅"
+   ],
+   "trio_text": "寅",
+   "trio_agree": null,
+   "line": 3252,
+   "category": "官爵",
+   "trio_verify": "partial",
+   "trio_prefix_ok": true,
+   "trio_partial_ok": true
+  },
+  {
+   "file": "hx_146_己卯寅酉.txt",
+   "no": "146",
+   "year": "己酉",
+   "year_src": "年号",
+   "month": 11,
+   "month_zhi": "子",
+   "day": "己卯",
+   "yuanjiang": "寅",
+   "hour": "酉",
+   "sc": [
+    "巳",
+    "戌",
+    "卯"
+   ],
+   "trio_text": "巳卯",
+   "trio_agree": null,
+   "line": 3296,
+   "category": "天时",
+   "trio_verify": "partial",
+   "trio_prefix_ok": false,
+   "trio_partial_ok": true
+  },
+  {
+   "file": "hx_147_己卯午丑.txt",
+   "no": "147",
+   "year": "己酉",
+   "year_src": "干支年",
+   "month": 6,
+   "month_zhi": "未",
+   "day": "己卯",
+   "yuanjiang": "午",
+   "hour": "丑",
+   "sc": [
+    "巳",
+    "戌",
+    "卯"
+   ],
+   "trio_text": "",
+   "trio_agree": null,
+   "line": 3316,
+   "category": "官爵",
+   "trio_verify": "absent"
+  },
+  {
+   "file": "hx_148_己卯戌辰.txt",
+   "no": "148",
+   "year": "己酉",
+   "year_src": "干支年",
+   "month": 3,
+   "month_zhi": "辰",
+   "day": "己卯",
+   "yuanjiang": "戌",
+   "hour": "辰",
+   "sc": [
+    "卯",
+    "酉",
+    "卯"
+   ],
+   "trio_text": "卯",
+   "trio_agree": null,
+   "line": 3328,
+   "category": "婚姻",
+   "trio_verify": "partial",
+   "trio_prefix_ok": true,
+   "trio_partial_ok": true
+  },
+  {
+   "file": "hx_149_己卯午戌.txt",
+   "no": "149",
+   "year": "己酉",
+   "year_src": "干支年",
+   "month": 6,
+   "month_zhi": "未",
+   "day": "己卯",
+   "yuanjiang": "午",
+   "hour": "戌",
+   "sc": [
+    "未",
+    "卯",
+    "亥"
+   ],
+   "trio_text": "未卯亥",
+   "trio_agree": true,
+   "line": 3344,
+   "category": "科名",
+   "trio_verify": "agree"
+  },
+  {
+   "file": "hx_150_己卯戌寅.txt",
+   "no": "150",
+   "year": "己酉",
+   "year_src": "干支年",
+   "month": 3,
+   "month_zhi": "辰",
+   "day": "己卯",
+   "yuanjiang": "戌",
+   "hour": "寅",
+   "sc": [
+    "未",
+    "卯",
+    "亥"
+   ],
+   "trio_text": "",
+   "trio_agree": null,
+   "line": 3364,
+   "category": "其他",
+   "trio_verify": "absent"
+  },
+  {
+   "file": "hx_152_己卯巳酉.txt",
+   "no": "152",
+   "year": "戊辰",
+   "year_src": "干支年",
+   "month": 7,
+   "month_zhi": "申",
+   "day": "己卯",
+   "yuanjiang": "巳",
+   "hour": "酉",
+   "sc": [
+    "未",
+    "卯",
+    "亥"
+   ],
+   "trio_text": "",
+   "trio_agree": null,
+   "line": 3384,
+   "category": "胎产",
+   "trio_verify": "absent"
+  },
+  {
+   "file": "hx_153_己卯寅丑.txt",
+   "no": "153",
+   "year": "己酉",
+   "year_src": "干支年",
+   "month": 10,
+   "month_zhi": "亥",
+   "day": "己卯",
+   "yuanjiang": "寅",
+   "hour": "丑",
+   "sc": [
+    "辰",
+    "巳",
+    "午"
+   ],
+   "trio_text": "辰巳",
+   "trio_agree": null,
+   "line": 3400,
+   "category": "官爵",
+   "trio_verify": "partial",
+   "trio_prefix_ok": true,
+   "trio_partial_ok": true
+  },
+  {
+   "file": "hx_156_庚辰未卯.txt",
+   "no": "156",
+   "year": "辛未",
+   "year_src": "干支年",
+   "month": 5,
+   "month_zhi": "午",
+   "day": "庚辰",
+   "yuanjiang": "未",
+   "hour": "卯",
+   "sc": [
+    "辰",
+    "申",
+    "子"
+   ],
+   "trio_text": "辰子",
+   "trio_agree": null,
+   "line": 3458,
+   "category": "其他",
+   "trio_verify": "partial",
+   "trio_prefix_ok": false,
+   "trio_partial_ok": true
+  },
+  {
+   "file": "hx_157_庚辰午寅.txt",
+   "no": "157",
+   "year": "戊申",
+   "year_src": "干支年",
+   "month": 6,
+   "month_zhi": "未",
+   "day": "庚辰",
+   "yuanjiang": "午",
+   "hour": "寅",
+   "sc": [
+    "辰",
+    "申",
+    "子"
+   ],
+   "trio_text": "辰",
+   "trio_agree": null,
+   "line": 3476,
+   "category": "田宅",
+   "trio_verify": "partial",
+   "trio_prefix_ok": true,
+   "trio_partial_ok": true
+  },
+  {
+   "file": "hx_163_庚辰寅辰.txt",
+   "no": "163",
+   "year": "己酉",
+   "year_src": "干支年",
+   "month": 10,
+   "month_zhi": "亥",
+   "day": "庚辰",
+   "yuanjiang": "寅",
+   "hour": "辰",
+   "sc": [
+    "午",
+    "辰",
+    "寅"
+   ],
+   "trio_text": "辰寅",
+   "trio_agree": null,
+   "line": 3564,
+   "category": "谒见",
+   "trio_verify": "partial",
+   "trio_prefix_ok": false,
+   "trio_partial_ok": true
+  },
+  {
+   "file": "hx_171_辛巳亥申.txt",
+   "no": "171",
+   "year": "乙丑",
+   "year_src": "年号",
+   "month": 2,
+   "month_zhi": "卯",
+   "day": "辛巳",
+   "yuanjiang": "亥",
+   "hour": "申",
+   "sc": [
+    "申",
+    "亥",
+    "寅"
+   ],
+   "trio_text": "寅",
+   "trio_agree": null,
+   "line": 3726,
+   "category": "科名",
+   "trio_verify": "partial",
+   "trio_prefix_ok": false,
+   "trio_partial_ok": true
+  },
+  {
+   "file": "hx_174_辛巳寅酉.txt",
+   "no": "174",
+   "year": "戊申",
+   "year_src": "干支年",
+   "month": 11,
+   "month_zhi": "子",
+   "day": "辛巳",
+   "yuanjiang": "寅",
+   "hour": "酉",
+   "sc": [
+    "卯",
+    "申",
+    "丑"
+   ],
+   "trio_text": "卯丑",
+   "trio_agree": null,
+   "line": 3770,
+   "category": "田宅",
+   "trio_verify": "partial",
+   "trio_prefix_ok": false,
+   "trio_partial_ok": true
+  },
+  {
+   "file": "hx_175_辛巳申寅.txt",
+   "no": "175",
+   "year": "己酉",
+   "year_src": "干支年",
+   "month": 5,
+   "month_zhi": "午",
+   "day": "辛巳",
+   "yuanjiang": "申",
+   "hour": "寅",
+   "sc": [
+    "巳",
+    "亥",
+    "巳"
+   ],
+   "trio_text": "巳亥巳",
+   "trio_agree": true,
+   "line": 3790,
+   "category": "官爵",
+   "trio_verify": "agree"
+  },
+  {
+   "file": "hx_179_辛巳亥卯.txt",
+   "no": "179",
+   "year": "丙子",
+   "year_src": "干支年",
+   "month": 2,
+   "month_zhi": "卯",
+   "day": "辛巳",
+   "yuanjiang": "亥",
+   "hour": "卯",
+   "sc": [
+    "午",
+    "寅",
+    "戌"
+   ],
+   "trio_text": "",
+   "trio_agree": null,
+   "line": 3862,
+   "category": "兵战",
+   "trio_verify": "absent"
+  },
+  {
+   "file": "hx_185_辛巳丑寅.txt",
+   "no": "185",
+   "year": "己巳",
+   "year_src": "干支年",
+   "month": 12,
+   "month_zhi": "丑",
+   "day": "辛巳",
+   "yuanjiang": "丑",
+   "hour": "寅",
+   "sc": [
+    "卯",
+    "寅",
+    "丑"
+   ],
+   "trio_text": "卯寅",
+   "trio_agree": null,
+   "line": 3928,
+   "category": "官爵",
+   "trio_verify": "partial",
+   "trio_prefix_ok": true,
+   "trio_partial_ok": true
+  },
+  {
+   "file": "hx_187_辛巳辰卯.txt",
+   "no": "187",
+   "year": "辛卯",
+   "year_src": "干支年",
+   "month": 9,
+   "month_zhi": "戌",
+   "day": "辛巳",
+   "yuanjiang": "辰",
+   "hour": "卯",
+   "sc": [
+    "午",
+    "未",
+    "申"
+   ],
+   "trio_text": "午未",
+   "trio_agree": null,
+   "line": 3952,
+   "category": "行人",
+   "trio_verify": "partial",
+   "trio_prefix_ok": true,
+   "trio_partial_ok": true
+  },
+  {
+   "file": "hx_189_辛巳寅丑.txt",
+   "no": "189",
+   "year": "戊申",
+   "year_src": "干支年",
+   "month": 11,
+   "month_zhi": "子",
+   "day": "辛巳",
+   "yuanjiang": "寅",
+   "hour": "丑",
+   "sc": [
+    "午",
+    "未",
+    "申"
+   ],
+   "trio_text": "",
+   "trio_agree": null,
+   "line": 3988,
+   "category": "官爵",
+   "trio_verify": "absent"
+  },
+  {
+   "file": "hx_190_辛巳辰卯.txt",
+   "no": "190",
+   "year": "甲戌",
+   "year_src": "干支年",
+   "month": 9,
+   "month_zhi": "戌",
+   "day": "辛巳",
+   "yuanjiang": "辰",
+   "hour": "卯",
+   "sc": [
+    "午",
+    "未",
+    "申"
+   ],
+   "trio_text": "",
+   "trio_agree": null,
+   "line": 3998,
+   "category": "胎产",
+   "trio_verify": "absent"
+  },
+  {
+   "file": "hx_192_壬午寅戌.txt",
+   "no": "192",
+   "year": "己卯",
+   "year_src": "干支年",
+   "month": 10,
+   "month_zhi": "亥",
+   "day": "壬午",
+   "yuanjiang": "寅",
+   "hour": "戌",
+   "sc": [
+    "未",
+    "亥",
+    "卯"
+   ],
+   "trio_text": "亥卯",
+   "trio_agree": null,
+   "line": 4026,
+   "category": "谒见",
+   "trio_verify": "partial",
+   "trio_prefix_ok": false,
+   "trio_partial_ok": true
+  },
+  {
+   "file": "hx_195_壬午辰申.txt",
+   "no": "195",
+   "year": "己酉",
+   "year_src": "干支年",
+   "month": 8,
+   "month_zhi": "酉",
+   "day": "壬午",
+   "yuanjiang": "辰",
+   "hour": "申",
+   "sc": [
+    "戌",
+    "午",
+    "寅"
+   ],
+   "trio_text": "戌午寅",
+   "trio_agree": true,
+   "line": 4078,
+   "category": "田宅",
+   "trio_verify": "agree"
+  },
+  {
+   "file": "hx_196_壬午戌丑.txt",
+   "no": "196",
+   "year": "己酉",
+   "year_src": "干支年",
+   "month": 3,
+   "month_zhi": "辰",
+   "day": "壬午",
+   "yuanjiang": "戌",
+   "hour": "丑",
+   "sc": [
+    "巳",
+    "寅",
+    "亥"
+   ],
+   "trio_text": "巳寅亥",
+   "trio_agree": true,
+   "line": 4094,
+   "category": "疾病",
+   "trio_verify": "agree"
+  },
+  {
+   "file": "hx_206_癸未辰子.txt",
+   "no": "206",
+   "year": "己酉",
+   "year_src": "干支年",
+   "month": 8,
+   "month_zhi": "酉",
+   "day": "癸未",
+   "yuanjiang": "辰",
+   "hour": "子",
+   "sc": [
+    "酉",
+    "丑",
+    "巳"
+   ],
+   "trio_text": "丑",
+   "trio_agree": null,
+   "line": 4258,
+   "category": "疾病",
+   "trio_verify": "partial",
+   "trio_prefix_ok": false,
+   "trio_partial_ok": true
+  },
+  {
+   "file": "hx_207_癸未辰戌.txt",
+   "no": "207",
+   "year": "庚戌",
+   "year_src": "干支年",
+   "month": 8,
+   "month_zhi": "酉",
+   "day": "癸未",
+   "yuanjiang": "辰",
+   "hour": "戌",
+   "sc": [
+    "未",
+    "丑",
+    "未"
+   ],
+   "trio_text": "丑",
+   "trio_agree": null,
+   "line": 4276,
+   "category": "求财",
+   "trio_verify": "partial",
+   "trio_prefix_ok": false,
+   "trio_partial_ok": true
+  },
+  {
+   "file": "hx_208_癸未丑辰.txt",
+   "no": "208",
+   "year": "丁丑",
+   "year_src": "干支年",
+   "month": 11,
+   "month_zhi": "子",
+   "day": "癸未",
+   "yuanjiang": "丑",
+   "hour": "辰",
+   "sc": [
+    "戌",
+    "未",
+    "辰"
+   ],
+   "trio_text": "戌未辰",
+   "trio_agree": true,
+   "line": 4298,
+   "category": "官讼",
+   "trio_verify": "agree"
+  },
+  {
+   "file": "hx_210_甲申寅辰.txt",
+   "no": "210",
+   "year": "丙子",
+   "year_src": "干支年",
+   "month": 10,
+   "month_zhi": "亥",
+   "day": "甲申",
+   "yuanjiang": "寅",
+   "hour": "辰",
+   "sc": [
+    "午",
+    "辰",
+    "寅"
+   ],
+   "trio_text": "辰寅",
+   "trio_agree": null,
+   "line": 4340,
+   "category": "官讼",
+   "trio_verify": "partial",
+   "trio_prefix_ok": false,
+   "trio_partial_ok": true
+  },
+  {
+   "file": "hx_211_甲申未酉.txt",
+   "no": "211",
+   "year": "庚寅",
+   "year_src": "干支年",
+   "month": 5,
+   "month_zhi": "午",
+   "day": "甲申",
+   "yuanjiang": "未",
+   "hour": "酉",
+   "sc": [
+    "午",
+    "辰",
+    "寅"
+   ],
+   "trio_text": "",
+   "trio_agree": null,
+   "line": 4360,
+   "category": "射覆",
+   "trio_verify": "absent"
+  },
+  {
+   "file": "hx_213_甲申申巳.txt",
+   "no": "213",
+   "year": "戊申",
+   "year_src": "干支年",
+   "month": 5,
+   "month_zhi": "午",
+   "day": "甲申",
+   "yuanjiang": "申",
+   "hour": "巳",
+   "sc": [
+    "申",
+    "亥",
+    "寅"
+   ],
+   "trio_text": "寅",
+   "trio_agree": null,
+   "line": 4388,
+   "category": "官爵",
+   "trio_verify": "partial",
+   "trio_prefix_ok": false,
+   "trio_partial_ok": true
+  },
+  {
+   "file": "hx_215_甲申戌未.txt",
+   "no": "215",
+   "year": "辛未",
+   "year_src": "干支年",
+   "month": 3,
+   "month_zhi": "辰",
+   "day": "甲申",
+   "yuanjiang": "戌",
+   "hour": "未",
+   "sc": [
+    "申",
+    "亥",
+    "寅"
+   ],
+   "trio_text": "",
+   "trio_agree": null,
+   "line": 4432,
+   "category": "官爵",
+   "trio_verify": "absent"
+  },
+  {
+   "file": "hx_216_甲申巳寅.txt",
+   "no": "216",
+   "year": "庚寅",
+   "year_src": "干支年",
+   "month": 7,
+   "month_zhi": "申",
+   "day": "甲申",
+   "yuanjiang": "巳",
+   "hour": "寅",
+   "sc": [
+    "申",
+    "亥",
+    "寅"
+   ],
+   "trio_text": "",
+   "trio_agree": null,
+   "line": 4442,
+   "category": "科名",
+   "trio_verify": "absent"
+  },
+  {
+   "file": "hx_217_甲申子酉.txt",
+   "no": "217",
+   "year": "甲申",
+   "year_src": "干支年",
+   "month": 12,
+   "month_zhi": "丑",
+   "day": "甲申",
+   "yuanjiang": "子",
+   "hour": "酉",
+   "sc": [
+    "申",
+    "亥",
+    "寅"
+   ],
+   "trio_text": "申亥寅",
+   "trio_agree": true,
+   "line": 4450,
+   "category": "科名",
+   "trio_verify": "agree"
+  },
+  {
+   "file": "hx_218_甲申子申.txt",
+   "no": "218",
+   "year": "己丑",
+   "year_src": "干支年",
+   "month": 12,
+   "month_zhi": "丑",
+   "day": "甲申",
+   "yuanjiang": "子",
+   "hour": "申",
+   "sc": [
+    "辰",
+    "申",
+    "子"
+   ],
+   "trio_text": "辰子",
+   "trio_agree": null,
+   "line": 4472,
+   "category": "行人",
+   "trio_verify": "partial",
+   "trio_prefix_ok": false,
+   "trio_partial_ok": true
+  },
+  {
+   "file": "hx_219_甲申亥未.txt",
+   "no": "219",
+   "year": "丁丑",
+   "year_src": "干支年",
+   "month": 2,
+   "month_zhi": "卯",
+   "day": "甲申",
+   "yuanjiang": "亥",
+   "hour": "未",
+   "sc": [
+    "辰",
+    "申",
+    "子"
+   ],
+   "trio_text": "",
+   "trio_agree": null,
+   "line": 4488,
+   "category": "科名",
+   "trio_verify": "absent"
+  },
+  {
+   "file": "hx_220_甲申辰亥.txt",
+   "no": "220",
+   "year": "戊申",
+   "year_src": "干支年",
+   "month": 9,
+   "month_zhi": "戌",
+   "day": "甲申",
+   "yuanjiang": "辰",
+   "hour": "亥",
+   "sc": [
+    "子",
+    "巳",
+    "戌"
+   ],
+   "trio_text": "巳戌",
+   "trio_agree": null,
+   "line": 4498,
+   "category": "官爵",
+   "trio_verify": "partial",
+   "trio_prefix_ok": false,
+   "trio_partial_ok": true
+  },
+  {
+   "file": "hx_222_甲申亥午.txt",
+   "no": "222",
+   "year": "乙卯",
+   "year_src": "干支年",
+   "month": 2,
+   "month_zhi": "卯",
+   "day": "甲申",
+   "yuanjiang": "亥",
+   "hour": "午",
+   "sc": [
+    "子",
+    "巳",
+    "戌"
+   ],
+   "trio_text": "",
+   "trio_agree": null,
+   "line": 4526,
+   "category": "其他",
+   "trio_verify": "absent"
+  },
+  {
+   "file": "hx_223_甲申亥巳.txt",
+   "no": "223",
+   "year": "丁丑",
+   "year_src": "干支年",
+   "month": 2,
+   "month_zhi": "卯",
+   "day": "甲申",
+   "yuanjiang": "亥",
+   "hour": "巳",
+   "sc": [
+    "寅",
+    "申",
+    "寅"
+   ],
+   "trio_text": "寅",
+   "trio_agree": null,
+   "line": 4534,
+   "category": "科名",
+   "trio_verify": "partial",
+   "trio_prefix_ok": true,
+   "trio_partial_ok": true
+  },
+  {
+   "file": "hx_224_甲申申丑.txt",
+   "no": "224",
+   "year": "戊申",
+   "year_src": "干支年",
+   "month": 5,
+   "month_zhi": "午",
+   "day": "甲申",
+   "yuanjiang": "申",
+   "hour": "丑",
+   "sc": [
+    "戌",
+    "巳",
+    "子"
+   ],
+   "trio_text": "戌巳",
+   "trio_agree": null,
+   "line": 4550,
+   "category": "官爵",
+   "trio_verify": "partial",
+   "trio_prefix_ok": true,
+   "trio_partial_ok": true
+  },
+  {
+   "file": "hx_225_乙酉酉酉.txt",
+   "no": "225",
+   "year": "丁丑",
+   "year_src": "干支年",
+   "month": 4,
+   "month_zhi": "巳",
+   "day": "乙酉",
+   "yuanjiang": "酉",
+   "hour": "酉",
+   "sc": [
+    "辰",
+    "酉",
+    "卯"
+   ],
+   "trio_text": "辰酉",
+   "trio_agree": null,
+   "line": 4572,
+   "category": "胎产",
+   "trio_verify": "partial",
+   "trio_prefix_ok": true,
+   "trio_partial_ok": true
+  },
+  {
+   "file": "hx_226_乙酉辰卯.txt",
+   "no": "226",
+   "year": "己酉",
+   "year_src": "干支年",
+   "month": 8,
+   "month_zhi": "酉",
+   "day": "乙酉",
+   "yuanjiang": "辰",
+   "hour": "卯",
+   "sc": [
+    "亥",
+    "子",
+    "丑"
+   ],
+   "trio_text": "亥子丑",
+   "trio_agree": true,
+   "line": 4586,
+   "category": "官讼",
+   "trio_verify": "agree"
+  },
+  {
+   "file": "hx_228_乙酉酉巳.txt",
+   "no": "228",
+   "year": "庚寅",
+   "year_src": "干支年",
+   "month": 4,
+   "month_zhi": "巳",
+   "day": "乙酉",
+   "yuanjiang": "酉",
+   "hour": "巳",
+   "sc": [
+    "申",
+    "子",
+    "辰"
+   ],
+   "trio_text": "子巳",
+   "trio_agree": null,
+   "line": 4616,
+   "category": "官讼",
+   "trio_verify": "partial",
+   "trio_prefix_ok": false,
+   "trio_partial_ok": false
+  },
+  {
+   "file": "hx_233_乙酉未寅.txt",
+   "no": "233",
+   "year": "庚寅",
+   "year_src": "干支年",
+   "month": 5,
+   "month_zhi": "午",
+   "day": "乙酉",
+   "yuanjiang": "未",
+   "hour": "寅",
+   "sc": [
+    "未",
+    "子",
+    "巳"
+   ],
+   "trio_text": "",
+   "trio_agree": null,
+   "line": 4680,
+   "category": "天时",
+   "trio_verify": "absent"
+  },
+  {
+   "file": "hx_235_丙戌亥辰.txt",
+   "no": "235",
+   "year": "丁丑",
+   "year_src": "干支年",
+   "month": 2,
+   "month_zhi": "卯",
+   "day": "丙戌",
+   "yuanjiang": "亥",
+   "hour": "辰",
+   "sc": [
+    "子",
+    "未",
+    "寅"
+   ],
+   "trio_text": "",
+   "trio_agree": null,
+   "line": 4714,
+   "category": "科名",
+   "trio_verify": "absent"
+  },
+  {
+   "file": "hx_236_丙戌辰酉.txt",
+   "no": "236",
+   "year": "己酉",
+   "year_src": "干支年",
+   "month": 8,
+   "month_zhi": "酉",
+   "day": "丙戌",
+   "yuanjiang": "辰",
+   "hour": "酉",
+   "sc": [
+    "子",
+    "未",
+    "寅"
+   ],
+   "trio_text": "",
+   "trio_agree": null,
+   "line": 4724,
+   "category": "官爵",
+   "trio_verify": "absent"
+  },
+  {
+   "file": "hx_240_丙戌辰未.txt",
+   "no": "240",
+   "year": "癸酉",
+   "year_src": "干支年",
+   "month": 8,
+   "month_zhi": "酉",
+   "day": "丙戌",
+   "yuanjiang": "辰",
+   "hour": "未",
+   "sc": [
+    "亥",
+    "申",
+    "巳"
+   ],
+   "trio_text": "亥申巳",
+   "trio_agree": true,
+   "line": 4792,
+   "category": "科名",
+   "trio_verify": "agree"
+  },
+  {
+   "file": "hx_241_丙戌亥丑.txt",
+   "no": "241",
+   "year": "丁丑",
+   "year_src": "干支年",
+   "month": 2,
+   "month_zhi": "卯",
+   "day": "丙戌",
+   "yuanjiang": "亥",
+   "hour": "丑",
+   "sc": [
+    "丑",
+    "亥",
+    "酉"
+   ],
+   "trio_text": "丑酉",
+   "trio_agree": null,
+   "line": 4806,
+   "category": "科名",
+   "trio_verify": "partial",
+   "trio_prefix_ok": false,
+   "trio_partial_ok": true
+  },
+  {
+   "file": "hx_242_丙戌午未.txt",
+   "no": "242",
+   "year": "己酉",
+   "year_src": "干支年",
+   "month": 7,
+   "month_zhi": "申",
+   "day": "丙戌",
+   "yuanjiang": "午",
+   "hour": "未",
+   "sc": [
+    "卯",
+    "寅",
+    "丑"
+   ],
+   "trio_text": "卯寅",
+   "trio_agree": null,
+   "line": 4822,
+   "category": "科名",
+   "trio_verify": "partial",
+   "trio_prefix_ok": true,
+   "trio_partial_ok": true
+  },
+  {
+   "file": "hx_243_丙戌申未.txt",
+   "no": "243",
+   "year": "戊申",
+   "year_src": "干支年",
+   "month": 5,
+   "month_zhi": "午",
+   "day": "丙戌",
+   "yuanjiang": "申",
+   "hour": "未",
+   "sc": [
+    "亥",
+    "子",
+    "丑"
+   ],
+   "trio_text": "亥子丑",
+   "trio_agree": true,
+   "line": 4844,
+   "category": "官爵",
+   "trio_verify": "agree"
+  },
+  {
+   "file": "hx_244_丙戌辰寅.txt",
+   "no": "244",
+   "year": "己酉",
+   "year_src": "干支年",
+   "month": 8,
+   "month_zhi": "酉",
+   "day": "丙戌",
+   "yuanjiang": "辰",
+   "hour": "寅",
+   "sc": [
+    "子",
+    "寅",
+    "辰"
+   ],
+   "trio_text": "子寅辰",
+   "trio_agree": true,
+   "line": 4860,
+   "category": "求财",
+   "trio_verify": "agree"
+  },
+  {
+   "file": "hx_248_丁亥辰亥.txt",
+   "no": "248",
+   "year": "辛巳",
+   "year_src": "干支年",
+   "month": 9,
+   "month_zhi": "戌",
+   "day": "丁亥",
+   "yuanjiang": "辰",
+   "hour": "亥",
+   "sc": [
+    "巳",
+    "戌",
+    "卯"
+   ],
+   "trio_text": "巳戌卯",
+   "trio_agree": true,
+   "line": 4938,
+   "category": "疾病",
+   "trio_verify": "agree"
+  },
+  {
+   "file": "hx_249_丁亥辰亥.txt",
+   "no": "249",
+   "year": "己酉",
+   "year_src": "干支年",
+   "month": 8,
+   "month_zhi": "酉",
+   "day": "丁亥",
+   "yuanjiang": "辰",
+   "hour": "亥",
+   "sc": [
+    "巳",
+    "戌",
+    "卯"
+   ],
+   "trio_text": "巳戌卯",
+   "trio_agree": true,
+   "line": 4954,
+   "category": "疾病",
+   "trio_verify": "agree"
+  },
+  {
+   "file": "hx_252_丁亥亥巳.txt",
+   "no": "252",
+   "year": "丁丑",
+   "year_src": "干支年",
+   "month": 2,
+   "month_zhi": "卯",
+   "day": "丁亥",
+   "yuanjiang": "亥",
+   "hour": "巳",
+   "sc": [
+    "巳",
+    "亥",
+    "巳"
+   ],
+   "trio_text": "",
+   "trio_agree": null,
+   "line": 5000,
+   "category": "科名",
+   "trio_verify": "absent"
+  },
+  {
+   "file": "hx_254_丁亥寅未.txt",
+   "no": "254",
+   "year": "癸酉",
+   "year_src": "干支年",
+   "month": 10,
+   "month_zhi": "亥",
+   "day": "丁亥",
+   "yuanjiang": "寅",
+   "hour": "未",
+   "sc": [
+    "午",
+    "丑",
+    "申"
+   ],
+   "trio_text": "",
+   "trio_agree": null,
+   "line": 5026,
+   "category": "胎产",
+   "trio_verify": "absent"
+  },
+  {
+   "file": "hx_255_丁亥亥卯.txt",
+   "no": "255",
+   "year": "丁丑",
+   "year_src": "干支年",
+   "month": 2,
+   "month_zhi": "卯",
+   "day": "丁亥",
+   "yuanjiang": "亥",
+   "hour": "卯",
+   "sc": [
+    "未",
+    "卯",
+    "亥"
+   ],
+   "trio_text": "卯亥",
+   "trio_agree": null,
+   "line": 5036,
+   "category": "科名",
+   "trio_verify": "partial",
+   "trio_prefix_ok": false,
+   "trio_partial_ok": true
+  },
+  {
+   "file": "hx_256_丁亥辰未.txt",
+   "no": "256",
+   "year": "己酉",
+   "year_src": "干支年",
+   "month": 8,
+   "month_zhi": "酉",
+   "day": "丁亥",
+   "yuanjiang": "辰",
+   "hour": "未",
+   "sc": [
+    "巳",
+    "寅",
+    "亥"
+   ],
+   "trio_text": "巳寅亥",
+   "trio_agree": true,
+   "line": 5054,
+   "category": "谒见",
+   "trio_verify": "agree"
+  },
+  {
+   "file": "hx_258_丁亥亥寅.txt",
+   "no": "258",
+   "year": "丁丑",
+   "year_src": "干支年",
+   "month": 2,
+   "month_zhi": "卯",
+   "day": "丁亥",
+   "yuanjiang": "亥",
+   "hour": "寅",
+   "sc": [
+    "巳",
+    "寅",
+    "亥"
+   ],
+   "trio_text": "",
+   "trio_agree": null,
+   "line": 5094,
+   "category": "科名",
+   "trio_verify": "absent"
+  },
+  {
+   "file": "hx_263_丁亥巳辰.txt",
+   "no": "263",
+   "year": "丁丑",
+   "year_src": "干支年",
+   "month": 7,
+   "month_zhi": "申",
+   "day": "丁亥",
+   "yuanjiang": "巳",
+   "hour": "辰",
+   "sc": [
+    "申",
+    "酉",
+    "戌"
+   ],
+   "trio_text": "申戌",
+   "trio_agree": null,
+   "line": 5172,
+   "category": "其他",
+   "trio_verify": "partial",
+   "trio_prefix_ok": false,
+   "trio_partial_ok": true
+  },
+  {
+   "file": "hx_264_丁亥申午.txt",
+   "no": "264",
+   "year": "戊申",
+   "year_src": "干支年",
+   "month": 5,
+   "month_zhi": "午",
+   "day": "丁亥",
+   "yuanjiang": "申",
+   "hour": "午",
+   "sc": [
+    "酉",
+    "亥",
+    "丑"
+   ],
+   "trio_text": "亥丑",
+   "trio_agree": null,
+   "line": 5190,
+   "category": "官爵",
+   "trio_verify": "partial",
+   "trio_prefix_ok": false,
+   "trio_partial_ok": true
+  },
+  {
+   "file": "hx_266_丁亥辰丑.txt",
+   "no": "266",
+   "year": "己酉",
+   "year_src": "干支年",
+   "month": 8,
+   "month_zhi": "酉",
+   "day": "丁亥",
+   "yuanjiang": "辰",
+   "hour": "丑",
+   "sc": [
+    "午",
+    "戌",
+    "寅"
+   ],
+   "trio_text": "戌寅",
+   "trio_agree": null,
+   "line": 5232,
+   "category": "终身",
+   "trio_verify": "partial",
+   "trio_prefix_ok": false,
+   "trio_partial_ok": true
+  },
+  {
+   "file": "hx_271_戊子丑寅.txt",
+   "no": "271",
+   "year": "庚寅",
+   "year_src": "干支年",
+   "month": 11,
+   "month_zhi": "子",
+   "day": "戊子",
+   "yuanjiang": "丑",
+   "hour": "寅",
+   "sc": [
+    "戌",
+    "酉",
+    "申"
+   ],
+   "trio_text": "",
+   "trio_agree": null,
+   "line": 5316,
+   "category": "官讼",
+   "trio_verify": "absent"
+  },
+  {
+   "file": "hx_272_戊子亥子.txt",
+   "no": "272",
+   "year": "丁丑",
+   "year_src": "干支年",
+   "month": 2,
+   "month_zhi": "卯",
+   "day": "戊子",
+   "yuanjiang": "亥",
+   "hour": "子",
+   "sc": [
+    "戌",
+    "酉",
+    "申"
+   ],
+   "trio_text": "",
+   "trio_agree": null,
+   "line": 5326,
+   "category": "科名",
+   "trio_verify": "absent"
+  },
+  {
+   "file": "hx_274_戊子辰子.txt",
+   "no": "274",
+   "year": "己酉",
+   "year_src": "干支年",
+   "month": 8,
+   "month_zhi": "酉",
+   "day": "戊子",
+   "yuanjiang": "辰",
+   "hour": "子",
+   "sc": [
+    "辰",
+    "申",
+    "子"
+   ],
+   "trio_text": "辰申",
+   "trio_agree": null,
+   "line": 5350,
+   "category": "科名",
+   "trio_verify": "partial",
+   "trio_prefix_ok": true,
+   "trio_partial_ok": true
+  },
+  {
+   "file": "hx_275_戊子戌巳.txt",
+   "no": "275",
+   "year": "己酉",
+   "year_src": "干支年",
+   "month": 3,
+   "month_zhi": "辰",
+   "day": "戊子",
+   "yuanjiang": "戌",
+   "hour": "巳",
+   "sc": [
+    "巳",
+    "戌",
+    "卯"
+   ],
+   "trio_text": "巳戌卯",
+   "trio_agree": true,
+   "line": 5370,
+   "category": "田宅",
+   "trio_verify": "agree"
+  },
+  {
+   "file": "hx_276_戊子亥午.txt",
+   "no": "276",
+   "year": "辛卯",
+   "year_src": "干支年",
+   "month": 2,
+   "month_zhi": "卯",
+   "day": "戊子",
+   "yuanjiang": "亥",
+   "hour": "午",
+   "sc": [
+    "巳",
+    "戌",
+    "卯"
+   ],
+   "trio_text": "",
+   "trio_agree": null,
+   "line": 5388,
+   "category": "官爵",
+   "trio_verify": "absent"
+  },
+  {
+   "file": "hx_277_戊子亥巳.txt",
+   "no": "277",
+   "year": "丁丑",
+   "year_src": "干支年",
+   "month": 2,
+   "month_zhi": "卯",
+   "day": "戊子",
+   "yuanjiang": "亥",
+   "hour": "巳",
+   "sc": [
+    "午",
+    "子",
+    "午"
+   ],
+   "trio_text": "子",
+   "trio_agree": null,
+   "line": 5402,
+   "category": "科名",
+   "trio_verify": "partial",
+   "trio_prefix_ok": false,
+   "trio_partial_ok": true
+  },
+  {
+   "file": "hx_278_己丑亥午.txt",
+   "no": "278",
+   "year": "丁丑",
+   "year_src": "干支年",
+   "month": 2,
+   "month_zhi": "卯",
+   "day": "己丑",
+   "yuanjiang": "亥",
+   "hour": "午",
+   "sc": [
+    "巳",
+    "戌",
+    "卯"
+   ],
+   "trio_text": "巳卯",
+   "trio_agree": null,
+   "line": 5418,
+   "category": "科名",
+   "trio_verify": "partial",
+   "trio_prefix_ok": false,
+   "trio_partial_ok": true
+  },
+  {
+   "file": "hx_279_己丑寅未.txt",
+   "no": "279",
+   "year": "庚午",
+   "year_src": "干支年",
+   "month": 11,
+   "month_zhi": "子",
+   "day": "己丑",
+   "yuanjiang": "寅",
+   "hour": "未",
+   "sc": [
+    "卯",
+    "戌",
+    "巳"
+   ],
+   "trio_text": "卯巳",
+   "trio_agree": null,
+   "line": 5438,
+   "category": "科名",
+   "trio_verify": "partial",
+   "trio_prefix_ok": false,
+   "trio_partial_ok": true
+  },
+  {
+   "file": "hx_280_己丑亥寅.txt",
+   "no": "280",
+   "year": "丁丑",
+   "year_src": "干支年",
+   "month": 2,
+   "month_zhi": "卯",
+   "day": "己丑",
+   "yuanjiang": "亥",
+   "hour": "寅",
+   "sc": [
+    "子",
+    "辰",
+    "戌"
+   ],
+   "trio_text": "辰戌",
+   "trio_agree": null,
+   "line": 5454,
+   "category": "科名",
+   "trio_verify": "partial",
+   "trio_prefix_ok": false,
+   "trio_partial_ok": true
+  },
+  {
+   "file": "hx_281_己丑寅巳.txt",
+   "no": "281",
+   "year": "壬申",
+   "year_src": "干支年",
+   "month": 10,
+   "month_zhi": "亥",
+   "day": "己丑",
+   "yuanjiang": "寅",
+   "hour": "巳",
+   "sc": [
+    "子",
+    "辰",
+    "戌"
+   ],
+   "trio_text": "",
+   "trio_agree": null,
+   "line": 5472,
+   "category": "胎产",
+   "trio_verify": "absent"
+  },
+  {
+   "file": "hx_283_己丑亥子.txt",
+   "no": "283",
+   "year": "丁丑",
+   "year_src": "干支年",
+   "month": 2,
+   "month_zhi": "卯",
+   "day": "己丑",
+   "yuanjiang": "亥",
+   "hour": "子",
+   "sc": [
+    "子",
+    "亥",
+    "戌"
+   ],
+   "trio_text": "子亥戌",
+   "trio_agree": true,
+   "line": 5496,
+   "category": "科名",
+   "trio_verify": "agree"
+  },
+  {
+   "file": "hx_284_己丑巳午.txt",
+   "no": "284",
+   "year": "戊午",
+   "year_src": "干支年",
+   "month": 8,
+   "month_zhi": "酉",
+   "day": "己丑",
+   "yuanjiang": "巳",
+   "hour": "午",
+   "sc": [
+    "子",
+    "亥",
+    "戌"
+   ],
+   "trio_text": "",
+   "trio_agree": null,
+   "line": 5512,
+   "category": "其他",
+   "trio_verify": "absent"
+  },
+  {
+   "file": "hx_286_己丑亥戌.txt",
+   "no": "286",
+   "year": "丁丑",
+   "year_src": "干支年",
+   "month": 2,
+   "month_zhi": "卯",
+   "day": "己丑",
+   "yuanjiang": "亥",
+   "hour": "戌",
+   "sc": [
+    "寅",
+    "卯",
+    "辰"
+   ],
+   "trio_text": "",
+   "trio_agree": null,
+   "line": 5538,
+   "category": "科名",
+   "trio_verify": "absent"
+  },
+  {
+   "file": "hx_287_己丑申午.txt",
+   "no": "287",
+   "year": "甲申",
+   "year_src": "干支年",
+   "month": 5,
+   "month_zhi": "午",
+   "day": "己丑",
+   "yuanjiang": "申",
+   "hour": "午",
+   "sc": [
+    "卯",
+    "巳",
+    "未"
+   ],
+   "trio_text": "卯巳",
+   "trio_agree": null,
+   "line": 5550,
+   "category": "科名",
+   "trio_verify": "partial",
+   "trio_prefix_ok": true,
+   "trio_partial_ok": true
+  },
+  {
+   "file": "hx_288_己丑亥申.txt",
+   "no": "288",
+   "year": "丁丑",
+   "year_src": "干支年",
+   "month": 2,
+   "month_zhi": "卯",
+   "day": "己丑",
+   "yuanjiang": "亥",
+   "hour": "申",
+   "sc": [
+    "午",
+    "戌",
+    "辰"
+   ],
+   "trio_text": "辰",
+   "trio_agree": null,
+   "line": 5564,
+   "category": "科名",
+   "trio_verify": "partial",
+   "trio_prefix_ok": false,
+   "trio_partial_ok": true
+  },
+  {
+   "file": "hx_290_庚寅寅酉.txt",
+   "no": "290",
+   "year": "己酉",
+   "year_src": "干支年",
+   "month": 10,
+   "month_zhi": "亥",
+   "day": "庚寅",
+   "yuanjiang": "寅",
+   "hour": "酉",
+   "sc": [
+    "子",
+    "巳",
+    "戌"
+   ],
+   "trio_text": "巳戌",
+   "trio_agree": null,
+   "line": 5594,
+   "category": "田宅",
+   "trio_verify": "partial",
+   "trio_prefix_ok": false,
+   "trio_partial_ok": true
+  },
+  {
+   "file": "hx_292_庚寅亥巳.txt",
+   "no": "292",
+   "year": "丁丑",
+   "year_src": "干支年",
+   "month": 2,
+   "month_zhi": "卯",
+   "day": "庚寅",
+   "yuanjiang": "亥",
+   "hour": "巳",
+   "sc": [
+    "寅",
+    "申",
+    "寅"
+   ],
+   "trio_text": "寅申寅",
+   "trio_agree": true,
+   "line": 5630,
+   "category": "科名",
+   "trio_verify": "agree"
+  },
+  {
+   "file": "hx_294_庚寅辰未.txt",
+   "no": "294",
+   "year": "戊申",
+   "year_src": "干支年",
+   "month": 8,
+   "month_zhi": "酉",
+   "day": "庚寅",
+   "yuanjiang": "辰",
+   "hour": "未",
+   "sc": [
+    "巳",
+    "寅",
+    "亥"
+   ],
+   "trio_text": "巳寅亥",
+   "trio_agree": true,
+   "line": 5664,
+   "category": "田宅",
+   "trio_verify": "agree"
+  },
+  {
+   "file": "hx_296_庚寅亥丑.txt",
+   "no": "296",
+   "year": "丁丑",
+   "year_src": "干支年",
+   "month": 2,
+   "month_zhi": "卯",
+   "day": "庚寅",
+   "yuanjiang": "亥",
+   "hour": "丑",
+   "sc": [
+    "午",
+    "辰",
+    "寅"
+   ],
+   "trio_text": "",
+   "trio_agree": null,
+   "line": 5702,
+   "category": "科名",
+   "trio_verify": "absent"
+  },
+  {
+   "file": "hx_300_庚寅戌申.txt",
+   "no": "300",
+   "year": "丁巳",
+   "year_src": "干支年",
+   "month": 3,
+   "month_zhi": "辰",
+   "day": "庚寅",
+   "yuanjiang": "戌",
+   "hour": "申",
+   "sc": [
+    "辰",
+    "午",
+    "申"
+   ],
+   "trio_text": "辰申",
+   "trio_agree": null,
+   "line": 5774,
+   "category": "其他",
+   "trio_verify": "partial",
+   "trio_prefix_ok": false,
+   "trio_partial_ok": true
+  },
+  {
+   "file": "hx_301_庚寅未巳.txt",
+   "no": "301",
+   "year": "戊寅",
+   "year_src": "干支年",
+   "month": 5,
+   "month_zhi": "午",
+   "day": "庚寅",
+   "yuanjiang": "未",
+   "hour": "巳",
+   "sc": [
+    "辰",
+    "午",
+    "申"
+   ],
+   "trio_text": "",
+   "trio_agree": null,
+   "line": 5796,
+   "category": "行人",
+   "trio_verify": "absent"
+  },
+  {
+   "file": "hx_302_庚寅辰丑.txt",
+   "no": "302",
+   "year": "戊申",
+   "year_src": "干支年",
+   "month": 9,
+   "month_zhi": "戌",
+   "day": "庚寅",
+   "yuanjiang": "辰",
+   "hour": "丑",
+   "sc": [
+    "申",
+    "亥",
+    "寅"
+   ],
+   "trio_text": "申亥寅",
+   "trio_agree": true,
+   "line": 5806,
+   "category": "其他",
+   "trio_verify": "agree"
+  },
+  {
+   "file": "hx_3055_辛卯午辰.txt",
+   "no": "3055",
+   "year": "己酉",
+   "year_src": "干支年",
+   "month": 7,
+   "month_zhi": "申",
+   "day": "辛卯",
+   "yuanjiang": "午",
+   "hour": "辰",
+   "sc": [
+    "巳",
+    "未",
+    "酉"
+   ],
+   "trio_text": "巳酉",
+   "trio_agree": null,
+   "line": 5844,
+   "category": "终身",
+   "trio_verify": "partial",
+   "trio_prefix_ok": false,
+   "trio_partial_ok": true
+  },
+  {
+   "file": "hx_306_辛卯午寅.txt",
+   "no": "306",
+   "year": "癸酉",
+   "year_src": "干支年",
+   "month": 7,
+   "month_zhi": "申",
+   "day": "辛卯",
+   "yuanjiang": "午",
+   "hour": "寅",
+   "sc": [
+    "亥",
+    "卯",
+    "未"
+   ],
+   "trio_text": "卯",
+   "trio_agree": null,
+   "line": 5864,
+   "category": "终身",
+   "trio_verify": "partial",
+   "trio_prefix_ok": false,
+   "trio_partial_ok": true
+  },
+  {
+   "file": "hx_311_辛卯丑巳.txt",
+   "no": "311",
+   "year": "戊申",
+   "year_src": "干支年",
+   "month": 12,
+   "month_zhi": "丑",
+   "day": "辛卯",
+   "yuanjiang": "丑",
+   "hour": "巳",
+   "sc": [
+    "未",
+    "卯",
+    "亥"
+   ],
+   "trio_text": "卯亥",
+   "trio_agree": null,
+   "line": 5952,
+   "category": "其他",
+   "trio_verify": "partial",
+   "trio_prefix_ok": false,
+   "trio_partial_ok": true
+  },
+  {
+   "file": "hx_312_辛卯午戌.txt",
+   "no": "312",
+   "year": "戊申",
+   "year_src": "干支年",
+   "month": 7,
+   "month_zhi": "申",
+   "day": "辛卯",
+   "yuanjiang": "午",
+   "hour": "戌",
+   "sc": [
+    "未",
+    "卯",
+    "亥"
+   ],
+   "trio_text": "卯亥",
+   "trio_agree": null,
+   "line": 5972,
+   "category": "官讼",
+   "trio_verify": "partial",
+   "trio_prefix_ok": false,
+   "trio_partial_ok": true
+  },
+  {
+   "file": "hx_313_辛卯亥卯.txt",
+   "no": "313",
+   "year": "丁丑",
+   "year_src": "干支年",
+   "month": 2,
+   "month_zhi": "卯",
+   "day": "辛卯",
+   "yuanjiang": "亥",
+   "hour": "卯",
+   "sc": [
+    "未",
+    "卯",
+    "亥"
+   ],
+   "trio_text": "",
+   "trio_agree": null,
+   "line": 5990,
+   "category": "科名",
+   "trio_verify": "absent"
+  },
+  {
+   "file": "hx_316_辛卯亥丑.txt",
+   "no": "316",
+   "year": "丁丑",
+   "year_src": "干支年",
+   "month": 2,
+   "month_zhi": "卯",
+   "day": "辛卯",
+   "yuanjiang": "亥",
+   "hour": "丑",
+   "sc": [
+    "亥",
+    "酉",
+    "未"
+   ],
+   "trio_text": "亥酉",
+   "trio_agree": null,
+   "line": 6036,
+   "category": "科名",
+   "trio_verify": "partial",
+   "trio_prefix_ok": true,
+   "trio_partial_ok": true
+  },
+  {
+   "file": "hx_317_辛卯亥子.txt",
+   "no": "317",
+   "year": "丁丑",
+   "year_src": "干支年",
+   "month": 2,
+   "month_zhi": "卯",
+   "day": "辛卯",
+   "yuanjiang": "亥",
+   "hour": "子",
+   "sc": [
+    "丑",
+    "子",
+    "亥"
+   ],
+   "trio_text": "子亥",
+   "trio_agree": null,
+   "line": 6054,
+   "category": "科名",
+   "trio_verify": "partial",
+   "trio_prefix_ok": false,
+   "trio_partial_ok": true
+  },
+  {
+   "file": "hx_318_辛卯丑寅.txt",
+   "no": "318",
+   "year": "戊申",
+   "year_src": "干支年",
+   "month": 12,
+   "month_zhi": "丑",
+   "day": "辛卯",
+   "yuanjiang": "丑",
+   "hour": "寅",
+   "sc": [
+    "丑",
+    "子",
+    "亥"
+   ],
+   "trio_text": "丑子亥",
+   "trio_agree": true,
+   "line": 6070,
+   "category": "终身",
+   "trio_verify": "agree"
+  },
+  {
+   "file": "hx_319_辛卯戌戌.txt",
+   "no": "319",
+   "year": "庚辰",
+   "year_src": "干支年",
+   "month": 3,
+   "month_zhi": "辰",
+   "day": "辛卯",
+   "yuanjiang": "戌",
+   "hour": "戌",
+   "sc": [
+    "卯",
+    "子",
+    "午"
+   ],
+   "trio_text": "卯子卯",
+   "trio_agree": false,
+   "line": 6090,
+   "category": "终身",
+   "trio_verify": "diff"
+  },
+  {
+   "file": "hx_320_壬辰午巳.txt",
+   "no": "320",
+   "year": "庚戌",
+   "year_src": "干支年",
+   "month": 6,
+   "month_zhi": "未",
+   "day": "壬辰",
+   "yuanjiang": "午",
+   "hour": "巳",
+   "sc": [
+    "丑",
+    "寅",
+    "卯"
+   ],
+   "trio_text": "丑寅卯",
+   "trio_agree": true,
+   "line": 6110,
+   "category": "疾病",
+   "trio_verify": "agree"
+  },
+  {
+   "file": "hx_322_壬辰丑申.txt",
+   "no": "322",
+   "year": "庚辰",
+   "year_src": "干支年",
+   "month": 11,
+   "month_zhi": "子",
+   "day": "壬辰",
+   "yuanjiang": "丑",
+   "hour": "申",
+   "sc": [
+    "寅",
+    "未",
+    "子"
+   ],
+   "trio_text": "寅子",
+   "trio_agree": null,
+   "line": 6146,
+   "category": "其他",
+   "trio_verify": "partial",
+   "trio_prefix_ok": false,
+   "trio_partial_ok": true
+  },
+  {
+   "file": "hx_324_壬辰寅未.txt",
+   "no": "324",
+   "year": "戊申",
+   "year_src": "干支年",
+   "month": 11,
+   "month_zhi": "子",
+   "day": "壬辰",
+   "yuanjiang": "寅",
+   "hour": "未",
+   "sc": [
+    "午",
+    "丑",
+    "申"
+   ],
+   "trio_text": "丑申",
+   "trio_agree": null,
+   "line": 6182,
+   "category": "官爵",
+   "trio_verify": "partial",
+   "trio_prefix_ok": false,
+   "trio_partial_ok": true
+  },
+  {
+   "file": "hx_327_壬辰巳申.txt",
+   "no": "327",
+   "year": "甲戌",
+   "year_src": "干支年",
+   "month": 7,
+   "month_zhi": "申",
+   "day": "壬辰",
+   "yuanjiang": "巳",
+   "hour": "申",
+   "sc": [
+    "巳",
+    "寅",
+    "亥"
+   ],
+   "trio_text": "巳寅亥",
+   "trio_agree": true,
+   "line": 6230,
+   "category": "其他",
+   "trio_verify": "agree"
+  },
+  {
+   "file": "hx_329_壬辰午申.txt",
+   "no": "329",
+   "year": "辛巳",
+   "year_src": "干支年",
+   "month": 6,
+   "month_zhi": "未",
+   "day": "壬辰",
+   "yuanjiang": "午",
+   "hour": "申",
+   "sc": [
+    "寅",
+    "子",
+    "戌"
+   ],
+   "trio_text": "",
+   "trio_agree": null,
+   "line": 6266,
+   "category": "其他",
+   "trio_verify": "absent"
+  },
+  {
+   "file": "hx_330_壬辰亥丑.txt",
+   "no": "330",
+   "year": "丁丑",
+   "year_src": "干支年",
+   "month": 2,
+   "month_zhi": "卯",
+   "day": "壬辰",
+   "yuanjiang": "亥",
+   "hour": "丑",
+   "sc": [
+    "寅",
+    "子",
+    "戌"
+   ],
+   "trio_text": "寅戌",
+   "trio_agree": null,
+   "line": 6274,
+   "category": "科名",
+   "trio_verify": "partial",
+   "trio_prefix_ok": false,
+   "trio_partial_ok": true
+  },
+  {
+   "file": "hx_331_癸巳辰巳.txt",
+   "no": "331",
+   "year": "辛酉",
+   "year_src": "干支年",
+   "month": 8,
+   "month_zhi": "酉",
+   "day": "癸巳",
+   "yuanjiang": "辰",
+   "hour": "巳",
+   "sc": [
+    "卯",
+    "寅",
+    "丑"
+   ],
+   "trio_text": "寅丑",
+   "trio_agree": null,
+   "line": 6294,
+   "category": "终身",
+   "trio_verify": "partial",
+   "trio_prefix_ok": false,
+   "trio_partial_ok": true
+  },
+  {
+   "file": "hx_332_癸巳戌酉.txt",
+   "no": "332",
+   "year": "己酉",
+   "year_src": "干支年",
+   "month": 3,
+   "month_zhi": "辰",
+   "day": "癸巳",
+   "yuanjiang": "戌",
+   "hour": "酉",
+   "sc": [
+    "未",
+    "申",
+    "酉"
+   ],
+   "trio_text": "酉",
+   "trio_agree": null,
+   "line": 6314,
+   "category": "其他",
+   "trio_verify": "partial",
+   "trio_prefix_ok": false,
+   "trio_partial_ok": true
+  },
+  {
+   "file": "hx_333_癸巳寅丑.txt",
+   "no": "333",
+   "year": "己酉",
+   "year_src": "干支年",
+   "month": 10,
+   "month_zhi": "亥",
+   "day": "癸巳",
+   "yuanjiang": "寅",
+   "hour": "丑",
+   "sc": [
+    "未",
+    "申",
+    "酉"
+   ],
+   "trio_text": "",
+   "trio_agree": null,
+   "line": 6340,
+   "category": "求财",
+   "trio_verify": "absent"
+  },
+  {
+   "file": "hx_335_癸巳戌未.txt",
+   "no": "335",
+   "year": "己酉",
+   "year_src": "干支年",
+   "month": 3,
+   "month_zhi": "辰",
+   "day": "癸巳",
+   "yuanjiang": "戌",
+   "hour": "未",
+   "sc": [
+    "申",
+    "亥",
+    "寅"
+   ],
+   "trio_text": "申亥寅",
+   "trio_agree": true,
+   "line": 6366,
+   "category": "田宅",
+   "trio_verify": "agree"
+  },
+  {
+   "file": "hx_336_癸巳寅亥.txt",
+   "no": "336",
+   "year": "己酉",
+   "year_src": "干支年",
+   "month": 10,
+   "month_zhi": "亥",
+   "day": "癸巳",
+   "yuanjiang": "寅",
+   "hour": "亥",
+   "sc": [
+    "申",
+    "亥",
+    "寅"
+   ],
+   "trio_text": "亥寅",
+   "trio_agree": null,
+   "line": 6382,
+   "category": "婚姻",
+   "trio_verify": "partial",
+   "trio_prefix_ok": false,
+   "trio_partial_ok": true
+  },
+  {
+   "file": "hx_337_癸巳申卯.txt",
+   "no": "337",
+   "year": "戊申",
+   "year_src": "干支年",
+   "month": 5,
+   "month_zhi": "午",
+   "day": "癸巳",
+   "yuanjiang": "申",
+   "hour": "卯",
+   "sc": [
+    "午",
+    "亥",
+    "辰"
+   ],
+   "trio_text": "亥辰",
+   "trio_agree": null,
+   "line": 6400,
+   "category": "疾病",
+   "trio_verify": "partial",
+   "trio_prefix_ok": false,
+   "trio_partial_ok": true
+  },
+  {
+   "file": "hx_338_癸巳亥巳.txt",
+   "no": "338",
+   "year": "丁丑",
+   "year_src": "干支年",
+   "month": 2,
+   "month_zhi": "卯",
+   "day": "癸巳",
+   "yuanjiang": "亥",
+   "hour": "巳",
+   "sc": [
+    "巳",
+    "亥",
+    "巳"
+   ],
+   "trio_text": "巳亥巳",
+   "trio_agree": true,
+   "line": 6422,
+   "category": "科名",
+   "trio_verify": "agree"
+  },
+  {
+   "file": "hx_339_癸巳亥卯.txt",
+   "no": "339",
+   "year": "丁丑",
+   "year_src": "干支年",
+   "month": 2,
+   "month_zhi": "卯",
+   "day": "癸巳",
+   "yuanjiang": "亥",
+   "hour": "卯",
+   "sc": [
+    "巳",
+    "丑",
+    "酉"
+   ],
+   "trio_text": "巳丑酉",
+   "trio_agree": true,
+   "line": 6438,
+   "category": "科名",
+   "trio_verify": "agree"
+  },
+  {
+   "file": "hx_340_甲午巳午.txt",
+   "no": "340",
+   "year": "壬午",
+   "year_src": "干支年",
+   "month": 7,
+   "month_zhi": "申",
+   "day": "甲午",
+   "yuanjiang": "巳",
+   "hour": "午",
+   "sc": [
+    "子",
+    "亥",
+    "戌"
+   ],
+   "trio_text": "亥戌",
+   "trio_agree": null,
+   "line": 6458,
+   "category": "科名",
+   "trio_verify": "partial",
+   "trio_prefix_ok": false,
+   "trio_partial_ok": true
+  },
+  {
+   "file": "hx_341_甲午丑寅.txt",
+   "no": "341",
+   "year": "丁亥",
+   "year_src": "干支年",
+   "month": 11,
+   "month_zhi": "子",
+   "day": "甲午",
+   "yuanjiang": "丑",
+   "hour": "寅",
+   "sc": [
+    "子",
+    "亥",
+    "戌"
+   ],
+   "trio_text": "子亥戌",
+   "trio_agree": true,
+   "line": 6476,
+   "category": "科名",
+   "trio_verify": "agree"
+  },
+  {
+   "file": "hx_343_甲午寅戌.txt",
+   "no": "343",
+   "year": "己酉",
+   "year_src": "干支年",
+   "month": 10,
+   "month_zhi": "亥",
+   "day": "甲午",
+   "yuanjiang": "寅",
+   "hour": "戌",
+   "sc": [
+    "寅",
+    "午",
+    "戌"
+   ],
+   "trio_text": "寅午戌",
+   "trio_agree": true,
+   "line": 6508,
+   "category": "谒见",
+   "trio_verify": "agree"
+  },
+  {
+   "file": "hx_344_甲午子未.txt",
+   "no": "344",
+   "year": "壬午",
+   "year_src": "干支年",
+   "month": 12,
+   "month_zhi": "丑",
+   "day": "甲午",
+   "yuanjiang": "子",
+   "hour": "未",
+   "sc": [
+    "子",
+    "巳",
+    "戌"
+   ],
+   "trio_text": "子戌",
+   "trio_agree": null,
+   "line": 6524,
+   "category": "谒见",
+   "trio_verify": "partial",
+   "trio_prefix_ok": false,
+   "trio_partial_ok": true
+  },
+  {
+   "file": "hx_350_乙未未亥.txt",
+   "no": "350",
+   "year": "己丑",
+   "year_src": "干支年",
+   "month": 6,
+   "month_zhi": "未",
+   "day": "乙未",
+   "yuanjiang": "未",
+   "hour": "亥",
+   "sc": [
+    "卯",
+    "亥",
+    "未"
+   ],
+   "trio_text": "卯亥未",
+   "trio_agree": true,
+   "line": 6620,
+   "category": "其他",
+   "trio_verify": "agree"
+  },
+  {
+   "file": "hx_351_乙未戌丑.txt",
+   "no": "351",
+   "year": "戊申",
+   "year_src": "干支年",
+   "month": 3,
+   "month_zhi": "辰",
+   "day": "乙未",
+   "yuanjiang": "戌",
+   "hour": "丑",
+   "sc": [
+    "丑",
+    "戌",
+    "未"
+   ],
+   "trio_text": "未",
+   "trio_agree": null,
+   "line": 6636,
+   "category": "田宅",
+   "trio_verify": "partial",
+   "trio_prefix_ok": false,
+   "trio_partial_ok": true
+  },
+  {
+   "file": "hx_354_乙未未申.txt",
+   "no": "354",
+   "year": "丁丑",
+   "year_src": "干支年",
+   "month": 6,
+   "month_zhi": "未",
+   "day": "乙未",
+   "yuanjiang": "未",
+   "hour": "申",
+   "sc": [
+    "戌",
+    "卯",
+    "午"
+   ],
+   "trio_text": "戌卯午",
+   "trio_agree": true,
+   "line": 6692,
+   "category": "其他",
+   "trio_verify": "agree"
+  },
+  {
+   "file": "hx_355_乙未亥戌.txt",
+   "no": "355",
+   "year": "丁丑",
+   "year_src": "干支年",
+   "month": 2,
+   "month_zhi": "卯",
+   "day": "乙未",
+   "yuanjiang": "亥",
+   "hour": "戌",
+   "sc": [
+    "酉",
+    "戌",
+    "亥"
+   ],
+   "trio_text": "酉戌亥",
+   "trio_agree": true,
+   "line": 6710,
+   "category": "科名",
+   "trio_verify": "agree"
+  },
+  {
+   "file": "hx_356_乙未申未.txt",
+   "no": "356",
+   "year": "甲申",
+   "year_src": "干支年",
+   "month": 5,
+   "month_zhi": "午",
+   "day": "乙未",
+   "yuanjiang": "申",
+   "hour": "未",
+   "sc": [
+    "酉",
+    "戌",
+    "亥"
+   ],
+   "trio_text": "酉戌亥",
+   "trio_agree": true,
+   "line": 6726,
+   "category": "其他",
+   "trio_verify": "agree"
+  },
+  {
+   "file": "hx_359_乙未亥酉.txt",
+   "no": "359",
+   "year": "丁丑",
+   "year_src": "干支年",
+   "month": 2,
+   "month_zhi": "卯",
+   "day": "乙未",
+   "yuanjiang": "亥",
+   "hour": "酉",
+   "sc": [
+    "申",
+    "戌",
+    "子"
+   ],
+   "trio_text": "申子",
+   "trio_agree": null,
+   "line": 6770,
+   "category": "科名",
+   "trio_verify": "partial",
+   "trio_prefix_ok": false,
+   "trio_partial_ok": true
+  },
+  {
+   "file": "hx_360_乙未亥申.txt",
+   "no": "360",
+   "year": "丁丑",
+   "year_src": "干支年",
+   "month": 2,
+   "month_zhi": "卯",
+   "day": "乙未",
+   "yuanjiang": "亥",
+   "hour": "申",
+   "sc": [
+    "未",
+    "戌",
+    "丑"
+   ],
+   "trio_text": "丑",
+   "trio_agree": null,
+   "line": 6786,
+   "category": "科名",
+   "trio_verify": "partial",
+   "trio_prefix_ok": false,
+   "trio_partial_ok": true
+  },
+  {
+   "file": "hx_362_乙未未卯.txt",
+   "no": "362",
+   "year": "戊子",
+   "year_src": "干支年",
+   "month": 6,
+   "month_zhi": "未",
+   "day": "乙未",
+   "yuanjiang": "未",
+   "hour": "卯",
+   "sc": [
+    "亥",
+    "卯",
+    "未"
+   ],
+   "trio_text": "亥卯未",
+   "trio_agree": true,
+   "line": 6818,
+   "category": "官爵",
+   "trio_verify": "agree"
+  },
+  {
+   "file": "hx_364_乙未戌巳.txt",
+   "no": "364",
+   "year": "己酉",
+   "year_src": "干支年",
+   "month": 3,
+   "month_zhi": "辰",
+   "day": "乙未",
+   "yuanjiang": "戌",
+   "hour": "巳",
+   "sc": [
+    "巳",
+    "戌",
+    "卯"
+   ],
+   "trio_text": "卯",
+   "trio_agree": null,
+   "line": 6844,
+   "category": "官爵",
+   "trio_verify": "partial",
+   "trio_prefix_ok": false,
+   "trio_partial_ok": true
+  },
+  {
+   "file": "hx_365_乙未亥巳.txt",
+   "no": "365",
+   "year": "丁丑",
+   "year_src": "干支年",
+   "month": 2,
+   "month_zhi": "卯",
+   "day": "乙未",
+   "yuanjiang": "亥",
+   "hour": "巳",
+   "sc": [
+    "戌",
+    "辰",
+    "戌"
+   ],
+   "trio_text": "",
+   "trio_agree": null,
+   "line": 6866,
+   "category": "科名",
+   "trio_verify": "absent"
+  },
+  {
+   "file": "hx_366_乙未寅未.txt",
+   "no": "366",
+   "year": "戊申",
+   "year_src": "干支年",
+   "month": 11,
+   "month_zhi": "子",
+   "day": "乙未",
+   "yuanjiang": "寅",
+   "hour": "未",
+   "sc": [
+    "午",
+    "丑",
+    "申"
+   ],
+   "trio_text": "午丑申",
+   "trio_agree": true,
+   "line": 6878,
+   "category": "官爵",
+   "trio_verify": "agree"
+  },
+  {
+   "file": "hx_367_乙未戌卯.txt",
+   "no": "367",
+   "year": "丙子",
+   "year_src": "干支年",
+   "month": 2,
+   "month_zhi": "卯",
+   "day": "乙未",
+   "yuanjiang": "戌",
+   "hour": "卯",
+   "sc": [
+    "午",
+    "丑",
+    "申"
+   ],
+   "trio_text": "午丑申",
+   "trio_agree": true,
+   "line": 6896,
+   "category": "其他",
+   "trio_verify": "agree"
+  },
+  {
+   "file": "hx_369_丙申巳巳.txt",
+   "no": "369",
+   "year": "丁丑",
+   "year_src": "干支年",
+   "month": 8,
+   "month_zhi": "酉",
+   "day": "丙申",
+   "yuanjiang": "巳",
+   "hour": "巳",
+   "sc": [
+    "巳",
+    "申",
+    "寅"
+   ],
+   "trio_text": "申寅",
+   "trio_agree": null,
+   "line": 6928,
+   "category": "其他",
+   "trio_verify": "partial",
+   "trio_prefix_ok": false,
+   "trio_partial_ok": true
+  },
+  {
+   "file": "hx_370_丙申寅寅.txt",
+   "no": "370",
+   "year": "己酉",
+   "year_src": "干支年",
+   "month": 10,
+   "month_zhi": "亥",
+   "day": "丙申",
+   "yuanjiang": "寅",
+   "hour": "寅",
+   "sc": [
+    "巳",
+    "申",
+    "寅"
+   ],
+   "trio_text": "申寅",
+   "trio_agree": null,
+   "line": 6950,
+   "category": "其他",
+   "trio_verify": "partial",
+   "trio_prefix_ok": false,
+   "trio_partial_ok": true
+  },
+  {
+   "file": "hx_372_丙申酉酉.txt",
+   "no": "372",
+   "year": "丁丑",
+   "year_src": "干支年",
+   "month": 4,
+   "month_zhi": "巳",
+   "day": "丙申",
+   "yuanjiang": "酉",
+   "hour": "酉",
+   "sc": [
+    "巳",
+    "申",
+    "寅"
+   ],
+   "trio_text": "",
+   "trio_agree": null,
+   "line": 6998,
+   "category": "其他",
+   "trio_verify": "absent"
+  },
+  {
+   "file": "hx_373_丙申辰丑.txt",
+   "no": "373",
+   "year": "戊申",
+   "year_src": "干支年",
+   "month": 9,
+   "month_zhi": "戌",
+   "day": "丙申",
+   "yuanjiang": "辰",
+   "hour": "丑",
+   "sc": [
+    "申",
+    "亥",
+    "寅"
+   ],
+   "trio_text": "申亥寅",
+   "trio_agree": true,
+   "line": 7012,
+   "category": "官爵",
+   "trio_verify": "agree"
+  },
+  {
+   "file": "hx_375_丁酉丑卯.txt",
+   "no": "375",
+   "year": "丁丑",
+   "year_src": "干支年",
+   "month": 12,
+   "month_zhi": "丑",
+   "day": "丁酉",
+   "yuanjiang": "丑",
+   "hour": "卯",
+   "sc": [
+    "丑",
+    "巳",
+    "巳"
+   ],
+   "trio_text": "",
+   "trio_agree": null,
+   "line": 7046,
+   "category": "天时",
+   "trio_verify": "absent"
+  },
+  {
+   "file": "hx_377_丁酉申未.txt",
+   "no": "377",
+   "year": "丙辰",
+   "year_src": "干支年",
+   "month": 5,
+   "month_zhi": "午",
+   "day": "丁酉",
+   "yuanjiang": "申",
+   "hour": "未",
+   "sc": [
+    "亥",
+    "子",
+    "丑"
+   ],
+   "trio_text": "亥子丑",
+   "trio_agree": true,
+   "line": 7068,
+   "category": "求财",
+   "trio_verify": "agree"
+  },
+  {
+   "file": "hx_378_丁酉午辰.txt",
+   "no": "378",
+   "year": "戊申",
+   "year_src": "干支年",
+   "month": 7,
+   "month_zhi": "申",
+   "day": "丁酉",
+   "yuanjiang": "午",
+   "hour": "辰",
+   "sc": [
+    "酉",
+    "亥",
+    "丑"
+   ],
+   "trio_text": "亥丑",
+   "trio_agree": null,
+   "line": 7082,
+   "category": "田宅",
+   "trio_verify": "partial",
+   "trio_prefix_ok": false,
+   "trio_partial_ok": true
+  },
+  {
+   "file": "hx_381_丁酉寅子.txt",
+   "no": "381",
+   "year": "己酉",
+   "year_src": "干支年",
+   "month": 10,
+   "month_zhi": "亥",
+   "day": "丁酉",
+   "yuanjiang": "寅",
+   "hour": "子",
+   "sc": [
+    "酉",
+    "亥",
+    "丑"
+   ],
+   "trio_text": "酉亥丑",
+   "trio_agree": true,
+   "line": 7122,
+   "category": "其他",
+   "trio_verify": "agree"
+  },
+  {
+   "file": "hx_383_丁酉丑戌.txt",
+   "no": "383",
+   "year": "己巳",
+   "year_src": "干支年",
+   "month": 11,
+   "month_zhi": "子",
+   "day": "丁酉",
+   "yuanjiang": "丑",
+   "hour": "戌",
+   "sc": [
+    "子",
+    "卯",
+    "午"
+   ],
+   "trio_text": "卯午",
+   "trio_agree": null,
+   "line": 7146,
+   "category": "来意",
+   "trio_verify": "partial",
+   "trio_prefix_ok": false,
+   "trio_partial_ok": true
+  },
+  {
+   "file": "hx_384_丁酉申辰.txt",
+   "no": "384",
+   "year": "戊申",
+   "year_src": "干支年",
+   "month": 5,
+   "month_zhi": "午",
+   "day": "丁酉",
+   "yuanjiang": "申",
+   "hour": "辰",
+   "sc": [
+    "亥",
+    "卯",
+    "未"
+   ],
+   "trio_text": "亥卯未",
+   "trio_agree": true,
+   "line": 7168,
+   "category": "官爵",
+   "trio_verify": "agree"
+  },
+  {
+   "file": "hx_386_丁酉酉巳.txt",
+   "no": "386",
+   "year": "丁丑",
+   "year_src": "干支年",
+   "month": 4,
+   "month_zhi": "巳",
+   "day": "丁酉",
+   "yuanjiang": "酉",
+   "hour": "巳",
+   "sc": [
+    "亥",
+    "卯",
+    "未"
+   ],
+   "trio_text": "",
+   "trio_agree": null,
+   "line": 7202,
+   "category": "其他",
+   "trio_verify": "absent"
+  },
+  {
+   "file": "hx_388_戊戌寅午.txt",
+   "no": "388",
+   "year": "癸酉",
+   "year_src": "干支年",
+   "month": 11,
+   "month_zhi": "子",
+   "day": "戊戌",
+   "yuanjiang": "寅",
+   "hour": "午",
+   "sc": [
+    "寅",
+    "戌",
+    "午"
+   ],
+   "trio_text": "寅戌午",
+   "trio_agree": true,
+   "line": 7228,
+   "category": "其他",
+   "trio_verify": "agree"
+  },
+  {
+   "file": "hx_390_戊戌丑卯.txt",
+   "no": "390",
+   "year": "戊申",
+   "year_src": "干支年",
+   "month": 11,
+   "month_zhi": "子",
+   "day": "戊戌",
+   "yuanjiang": "丑",
+   "hour": "卯",
+   "sc": [
+    "丑",
+    "亥",
+    "酉"
+   ],
+   "trio_text": "丑亥酉",
+   "trio_agree": true,
+   "line": 7260,
+   "category": "终身",
+   "trio_verify": "agree"
+  },
+  {
+   "file": "hx_391_戊戌戌午.txt",
+   "no": "391",
+   "year": "丁巳",
+   "year_src": "干支年",
+   "month": 3,
+   "month_zhi": "辰",
+   "day": "戊戌",
+   "yuanjiang": "戌",
+   "hour": "午",
+   "sc": [
+    "寅",
+    "午",
+    "戌"
+   ],
+   "trio_text": "寅午戌",
+   "trio_agree": true,
+   "line": 7282,
+   "category": "其他",
+   "trio_verify": "agree"
+  },
+  {
+   "file": "hx_395_己亥寅酉.txt",
+   "no": "395",
+   "year": "己酉",
+   "year_src": "干支年",
+   "month": 10,
+   "month_zhi": "亥",
+   "day": "己亥",
+   "yuanjiang": "寅",
+   "hour": "酉",
+   "sc": [
+    "巳",
+    "戌",
+    "卯"
+   ],
+   "trio_text": "卯",
+   "trio_agree": null,
+   "line": 7358,
+   "category": "求财",
+   "trio_verify": "partial",
+   "trio_prefix_ok": false,
+   "trio_partial_ok": true
+  },
+  {
+   "file": "hx_399_己亥卯未.txt",
+   "no": "399",
+   "year": "壬午",
+   "year_src": "干支年",
+   "month": 10,
+   "month_zhi": "亥",
+   "day": "己亥",
+   "yuanjiang": "卯",
+   "hour": "未",
+   "sc": [
+    "未",
+    "卯",
+    "亥"
+   ],
+   "trio_text": "未卯亥",
+   "trio_agree": true,
+   "line": 7414,
+   "category": "求财",
+   "trio_verify": "agree"
+  },
+  {
+   "file": "hx_400_己亥午未.txt",
+   "no": "400",
+   "year": "庚戌",
+   "year_src": "干支年",
+   "month": 7,
+   "month_zhi": "申",
+   "day": "己亥",
+   "yuanjiang": "午",
+   "hour": "未",
+   "sc": [
+    "戌",
+    "酉",
+    "申"
+   ],
+   "trio_text": "戌酉申",
+   "trio_agree": true,
+   "line": 7436,
+   "category": "疾病",
+   "trio_verify": "agree"
+  },
+  {
+   "file": "hx_402_庚子寅未.txt",
+   "no": "402",
+   "year": "己酉",
+   "year_src": "干支年",
+   "month": 10,
+   "month_zhi": "亥",
+   "day": "庚子",
+   "yuanjiang": "寅",
+   "hour": "未",
+   "sc": [
+    "戌",
+    "巳",
+    "子"
+   ],
+   "trio_text": "戌子",
+   "trio_agree": null,
+   "line": 7470,
+   "category": "田宅",
+   "trio_verify": "partial",
+   "trio_prefix_ok": false,
+   "trio_partial_ok": true
+  },
+  {
+   "file": "hx_405_庚子申子.txt",
+   "no": "405",
+   "year": "丁卯",
+   "year_src": "干支年",
+   "month": 4,
+   "month_zhi": "巳",
+   "day": "庚子",
+   "yuanjiang": "申",
+   "hour": "子",
+   "sc": [
+    "子",
+    "申",
+    "辰"
+   ],
+   "trio_text": "申",
+   "trio_agree": null,
+   "line": 7516,
+   "category": "行人",
+   "trio_verify": "partial",
+   "trio_prefix_ok": false,
+   "trio_partial_ok": true
+  },
+  {
+   "file": "hx_406_庚子午戌.txt",
+   "no": "406",
+   "year": "癸酉",
+   "year_src": "干支年",
+   "month": 7,
+   "month_zhi": "申",
+   "day": "庚子",
+   "yuanjiang": "午",
+   "hour": "戌",
+   "sc": [
+    "子",
+    "申",
+    "辰"
+   ],
+   "trio_text": "申",
+   "trio_agree": null,
+   "line": 7532,
+   "category": "行人",
+   "trio_verify": "partial",
+   "trio_prefix_ok": false,
+   "trio_partial_ok": true
+  },
+  {
+   "file": "hx_408_庚子申巳.txt",
+   "no": "408",
+   "year": "甲申",
+   "year_src": "干支年",
+   "month": 5,
+   "month_zhi": "午",
+   "day": "庚子",
+   "yuanjiang": "申",
+   "hour": "巳",
+   "sc": [
+    "午",
+    "酉",
+    "子"
+   ],
+   "trio_text": "午酉子",
+   "trio_agree": true,
+   "line": 7572,
+   "category": "其他",
+   "trio_verify": "agree"
+  },
+  {
+   "file": "hx_409_辛丑戌巳.txt",
+   "no": "409",
+   "year": "戊申",
+   "year_src": "干支年",
+   "month": 3,
+   "month_zhi": "辰",
+   "day": "辛丑",
+   "yuanjiang": "戌",
+   "hour": "巳",
+   "sc": [
+    "卯",
+    "申",
+    "丑"
+   ],
+   "trio_text": "卯丑",
+   "trio_agree": null,
+   "line": 7592,
+   "category": "官讼",
+   "trio_verify": "partial",
+   "trio_prefix_ok": false,
+   "trio_partial_ok": true
+  },
+  {
+   "file": "hx_411_辛丑戌巳.txt",
+   "no": "411",
+   "year": "戊寅",
+   "year_src": "干支年",
+   "month": 2,
+   "month_zhi": "卯",
+   "day": "辛丑",
+   "yuanjiang": "戌",
+   "hour": "巳",
+   "sc": [
+    "卯",
+    "申",
+    "丑"
+   ],
+   "trio_text": "",
+   "trio_agree": null,
+   "line": 7618,
+   "category": "官讼",
+   "trio_verify": "absent"
+  },
+  {
+   "file": "hx_414_辛丑戌亥.txt",
+   "no": "414",
+   "year": "己丑",
+   "year_src": "干支年",
+   "month": 2,
+   "month_zhi": "卯",
+   "day": "辛丑",
+   "yuanjiang": "戌",
+   "hour": "亥",
+   "sc": [
+    "子",
+    "亥",
+    "戌"
+   ],
+   "trio_text": "亥戌",
+   "trio_agree": null,
+   "line": 7656,
+   "category": "官讼",
+   "trio_verify": "partial",
+   "trio_prefix_ok": false,
+   "trio_partial_ok": true
+  },
+  {
+   "file": "hx_415_辛丑午巳.txt",
+   "no": "415",
+   "year": "庚辰",
+   "year_src": "干支年",
+   "month": 7,
+   "month_zhi": "申",
+   "day": "辛丑",
+   "yuanjiang": "午",
+   "hour": "巳",
+   "sc": [
+    "寅",
+    "卯",
+    "辰"
+   ],
+   "trio_text": "寅卯",
+   "trio_agree": null,
+   "line": 7674,
+   "category": "官讼",
+   "trio_verify": "partial",
+   "trio_prefix_ok": true,
+   "trio_partial_ok": true
+  },
+  {
+   "file": "hx_417_壬寅申午.txt",
+   "no": "417",
+   "year": "乙亥",
+   "year_src": "干支年",
+   "month": 4,
+   "month_zhi": "巳",
+   "day": "壬寅",
+   "yuanjiang": "申",
+   "hour": "午",
+   "sc": [
+    "辰",
+    "午",
+    "申"
+   ],
+   "trio_text": "",
+   "trio_agree": null,
+   "line": 7716,
+   "category": "胎产",
+   "trio_verify": "absent"
+  },
+  {
+   "file": "hx_418_壬寅丑酉.txt",
+   "no": "418",
+   "year": "辛巳",
+   "year_src": "干支年",
+   "month": 12,
+   "month_zhi": "丑",
+   "day": "壬寅",
+   "yuanjiang": "丑",
+   "hour": "酉",
+   "sc": [
+    "未",
+    "亥",
+    "卯"
+   ],
+   "trio_text": "未亥卯",
+   "trio_agree": true,
+   "line": 7720,
+   "category": "胎产",
+   "trio_verify": "agree"
+  },
+  {
+   "file": "hx_420_壬寅丑申.txt",
+   "no": "420",
+   "year": "戊申",
+   "year_src": "干支年",
+   "month": 11,
+   "month_zhi": "子",
+   "day": "壬寅",
+   "yuanjiang": "丑",
+   "hour": "申",
+   "sc": [
+    "子",
+    "巳",
+    "戌"
+   ],
+   "trio_text": "子",
+   "trio_agree": null,
+   "line": 7744,
+   "category": "田宅",
+   "trio_verify": "partial",
+   "trio_prefix_ok": true,
+   "trio_partial_ok": true
+  },
+  {
+   "file": "hx_421_壬寅申卯.txt",
+   "no": "421",
+   "year": "乙亥",
+   "year_src": "干支年",
+   "month": 4,
+   "month_zhi": "巳",
+   "day": "壬寅",
+   "yuanjiang": "申",
+   "hour": "卯",
+   "sc": [
+    "子",
+    "巳",
+    "戌"
+   ],
+   "trio_text": "",
+   "trio_agree": null,
+   "line": 7760,
+   "category": "胎产",
+   "trio_verify": "absent"
+  },
+  {
+   "file": "hx_422_壬寅寅申.txt",
+   "no": "422",
+   "year": "己酉",
+   "year_src": "干支年",
+   "month": 10,
+   "month_zhi": "亥",
+   "day": "壬寅",
+   "yuanjiang": "寅",
+   "hour": "申",
+   "sc": [
+    "寅",
+    "申",
+    "寅"
+   ],
+   "trio_text": "寅申寅",
+   "trio_agree": true,
+   "line": 7768,
+   "category": "求财",
+   "trio_verify": "agree"
+  },
+  {
+   "file": "hx_423_壬寅辰酉.txt",
+   "no": "423",
+   "year": "戊申",
+   "year_src": "干支年",
+   "month": 9,
+   "month_zhi": "戌",
+   "day": "壬寅",
+   "yuanjiang": "辰",
+   "hour": "酉",
+   "sc": [
+    "午",
+    "丑",
+    "申"
+   ],
+   "trio_text": "午申",
+   "trio_agree": null,
+   "line": 7782,
+   "category": "官爵",
+   "trio_verify": "partial",
+   "trio_prefix_ok": false,
+   "trio_partial_ok": true
+  },
+  {
+   "file": "hx_425_壬寅辰未.txt",
+   "no": "425",
+   "year": "戊申",
+   "year_src": "干支年",
+   "month": 9,
+   "month_zhi": "戌",
+   "day": "壬寅",
+   "yuanjiang": "辰",
+   "hour": "未",
+   "sc": [
+    "巳",
+    "寅",
+    "亥"
+   ],
+   "trio_text": "寅亥",
+   "trio_agree": null,
+   "line": 7814,
+   "category": "官爵",
+   "trio_verify": "partial",
+   "trio_prefix_ok": false,
+   "trio_partial_ok": true
+  },
+  {
+   "file": "hx_426_壬寅未戌.txt",
+   "no": "426",
+   "year": "己未",
+   "year_src": "干支年",
+   "month": 6,
+   "month_zhi": "未",
+   "day": "壬寅",
+   "yuanjiang": "未",
+   "hour": "戌",
+   "sc": [
+    "巳",
+    "寅",
+    "亥"
+   ],
+   "trio_text": "",
+   "trio_agree": null,
+   "line": 7832,
+   "category": "官爵",
+   "trio_verify": "absent"
+  },
+  {
+   "file": "hx_430_癸卯子丑.txt",
+   "no": "430",
+   "year": "丙子",
+   "year_src": "干支年",
+   "month": 11,
+   "month_zhi": "子",
+   "day": "癸卯",
+   "yuanjiang": "子",
+   "hour": "丑",
+   "sc": [
+    "丑",
+    "子",
+    "亥"
+   ],
+   "trio_text": "丑子亥",
+   "trio_agree": true,
+   "line": 7892,
+   "category": "来意",
+   "trio_verify": "agree"
+  },
+  {
+   "file": "hx_431_癸卯辰卯.txt",
+   "no": "431",
+   "year": "己酉",
+   "year_src": "干支年",
+   "month": 9,
+   "month_zhi": "戌",
+   "day": "癸卯",
+   "yuanjiang": "辰",
+   "hour": "卯",
+   "sc": [
+    "辰",
+    "巳",
+    "午"
+   ],
+   "trio_text": "午",
+   "trio_agree": null,
+   "line": 7912,
+   "category": "田宅",
+   "trio_verify": "partial",
+   "trio_prefix_ok": false,
+   "trio_partial_ok": true
+  },
+  {
+   "file": "hx_432_癸卯申午.txt",
+   "no": "432",
+   "year": "甲子",
+   "year_src": "干支年",
+   "month": 4,
+   "month_zhi": "巳",
+   "day": "癸卯",
+   "yuanjiang": "申",
+   "hour": "午",
+   "sc": [
+    "未",
+    "酉",
+    "亥"
+   ],
+   "trio_text": "酉亥",
+   "trio_agree": null,
+   "line": 7930,
+   "category": "胎产",
+   "trio_verify": "partial",
+   "trio_prefix_ok": false,
+   "trio_partial_ok": true
+  },
+  {
+   "file": "hx_435_癸卯未卯.txt",
+   "no": "435",
+   "year": "辛未",
+   "year_src": "干支年",
+   "month": 6,
+   "month_zhi": "未",
+   "day": "癸卯",
+   "yuanjiang": "未",
+   "hour": "卯",
+   "sc": [
+    "酉",
+    "丑",
+    "巳"
+   ],
+   "trio_text": "酉丑",
+   "trio_agree": null,
+   "line": 7976,
+   "category": "逃亡",
+   "trio_verify": "partial",
+   "trio_prefix_ok": true,
+   "trio_partial_ok": true
+  },
+  {
+   "file": "hx_438_癸卯卯申.txt",
+   "no": "438",
+   "year": "庚寅",
+   "year_src": "干支年",
+   "month": 10,
+   "month_zhi": "亥",
+   "day": "癸卯",
+   "yuanjiang": "卯",
+   "hour": "申",
+   "sc": [
+    "卯",
+    "戌",
+    "巳"
+   ],
+   "trio_text": "戌",
+   "trio_agree": null,
+   "line": 8022,
+   "category": "来意",
+   "trio_verify": "partial",
+   "trio_prefix_ok": false,
+   "trio_partial_ok": true
+  },
+  {
+   "file": "hx_439_癸卯寅辰.txt",
+   "no": "439",
+   "year": "己酉",
+   "year_src": "干支年",
+   "month": 10,
+   "month_zhi": "亥",
+   "day": "癸卯",
+   "yuanjiang": "寅",
+   "hour": "辰",
+   "sc": [
+    "亥",
+    "酉",
+    "未"
+   ],
+   "trio_text": "丑亥酉",
+   "trio_agree": false,
+   "line": 8042,
+   "category": "官爵",
+   "trio_verify": "diff"
+  },
+  {
+   "file": "hx_444_甲辰未丑.txt",
+   "no": "444",
+   "year": "丁卯",
+   "year_src": "干支年",
+   "month": 5,
+   "month_zhi": "午",
+   "day": "甲辰",
+   "yuanjiang": "未",
+   "hour": "丑",
+   "sc": [
+    "寅",
+    "申",
+    "寅"
+   ],
+   "trio_text": "",
+   "trio_agree": null,
+   "line": 8132,
+   "category": "胎产",
+   "trio_verify": "absent"
+  },
+  {
+   "file": "hx_448_乙巳戌亥.txt",
+   "no": "448",
+   "year": "己酉",
+   "year_src": "干支年",
+   "month": 3,
+   "month_zhi": "辰",
+   "day": "乙巳",
+   "yuanjiang": "戌",
+   "hour": "亥",
+   "sc": [
+    "卯",
+    "寅",
+    "丑"
+   ],
+   "trio_text": "辰",
+   "trio_agree": null,
+   "line": 8192,
+   "category": "田宅",
+   "trio_verify": "partial",
+   "trio_prefix_ok": false,
+   "trio_partial_ok": false
+  },
+  {
+   "file": "hx_455_丙午卯申.txt",
+   "no": "455",
+   "year": "己酉",
+   "year_src": "干支年",
+   "month": 9,
+   "month_zhi": "戌",
+   "day": "丙午",
+   "yuanjiang": "卯",
+   "hour": "申",
+   "sc": [
+    "子",
+    "未",
+    "寅"
+   ],
+   "trio_text": "子未",
+   "trio_agree": null,
+   "line": 8310,
+   "category": "田宅",
+   "trio_verify": "partial",
+   "trio_prefix_ok": true,
+   "trio_partial_ok": true
+  },
+  {
+   "file": "hx_457_丙午戌子.txt",
+   "no": "457",
+   "year": "己巳",
+   "year_src": "干支年",
+   "month": 2,
+   "month_zhi": "卯",
+   "day": "丙午",
+   "yuanjiang": "戌",
+   "hour": "子",
+   "sc": [
+    "丑",
+    "亥",
+    "酉"
+   ],
+   "trio_text": "丑酉",
+   "trio_agree": null,
+   "line": 8346,
+   "category": "其他",
+   "trio_verify": "partial",
+   "trio_prefix_ok": false,
+   "trio_partial_ok": true
+  },
+  {
+   "file": "hx_463_丙午戌巳.txt",
+   "no": "463",
+   "year": "戊寅",
+   "year_src": "干支年",
+   "month": 2,
+   "month_zhi": "卯",
+   "day": "丙午",
+   "yuanjiang": "戌",
+   "hour": "巳",
+   "sc": [
+    "辰",
+    "酉",
+    "寅"
+   ],
+   "trio_text": "辰",
+   "trio_agree": null,
+   "line": 8446,
+   "category": "官爵",
+   "trio_verify": "partial",
+   "trio_prefix_ok": true,
+   "trio_partial_ok": true
+  },
+  {
+   "file": "hx_465_丁未卯戌.txt",
+   "no": "465",
+   "year": "辛丑",
+   "year_src": "干支年",
+   "month": 9,
+   "month_zhi": "戌",
+   "day": "丁未",
+   "yuanjiang": "卯",
+   "hour": "戌",
+   "sc": [
+    "巳",
+    "子",
+    "子"
+   ],
+   "trio_text": "巳戌",
+   "trio_agree": null,
+   "line": 8480,
+   "category": "盗贼",
+   "trio_verify": "partial",
+   "trio_prefix_ok": false,
+   "trio_partial_ok": false
+  },
+  {
+   "file": "hx_467_丁未戌卯.txt",
+   "no": "467",
+   "year": "辛卯",
+   "year_src": "干支年",
+   "month": 2,
+   "month_zhi": "卯",
+   "day": "丁未",
+   "yuanjiang": "戌",
+   "hour": "卯",
+   "sc": [
+    "酉",
+    "寅",
+    "寅"
+   ],
+   "trio_text": "酉亥",
+   "trio_agree": null,
+   "line": 8512,
+   "category": "官爵",
+   "trio_verify": "partial",
+   "trio_prefix_ok": false,
+   "trio_partial_ok": false
+  },
+  {
+   "file": "hx_469_丁未辰未.txt",
+   "no": "469",
+   "year": "己卯",
+   "year_src": "干支年",
+   "month": 8,
+   "month_zhi": "酉",
+   "day": "丁未",
+   "yuanjiang": "辰",
+   "hour": "未",
+   "sc": [
+    "亥",
+    "辰",
+    "辰"
+   ],
+   "trio_text": "",
+   "trio_agree": null,
+   "line": 8548,
+   "category": "科名",
+   "trio_verify": "absent"
+  },
+  {
+   "file": "hx_471_丁未卯寅.txt",
+   "no": "471",
+   "year": "己酉",
+   "year_src": "干支年",
+   "month": 9,
+   "month_zhi": "戌",
+   "day": "丁未",
+   "yuanjiang": "卯",
+   "hour": "寅",
+   "sc": [
+    "申",
+    "申",
+    "申"
+   ],
+   "trio_text": "申酉戌",
+   "trio_agree": false,
+   "line": 8576,
+   "category": "官爵",
+   "trio_verify": "diff"
+  },
+  {
+   "file": "hx_472_丁未子戌.txt",
+   "no": "472",
+   "year": "己丑",
+   "year_src": "干支年",
+   "month": 12,
+   "month_zhi": "丑",
+   "day": "丁未",
+   "yuanjiang": "子",
+   "hour": "戌",
+   "sc": [
+    "酉",
+    "酉",
+    "酉"
+   ],
+   "trio_text": "酉亥丑",
+   "trio_agree": false,
+   "line": 8592,
+   "category": "官爵",
+   "trio_verify": "diff"
+  },
+  {
+   "file": "hx_474_丁未丑戌.txt",
+   "no": "474",
+   "year": "庚午",
+   "year_src": "干支年",
+   "month": 12,
+   "month_zhi": "丑",
+   "day": "丁未",
+   "yuanjiang": "丑",
+   "hour": "戌",
+   "sc": [
+    "亥",
+    "戌",
+    "戌"
+   ],
+   "trio_text": "亥戌",
+   "trio_agree": null,
+   "line": 8620,
+   "category": "官爵",
+   "trio_verify": "partial",
+   "trio_prefix_ok": true,
+   "trio_partial_ok": true
+  },
+  {
+   "file": "hx_476_戊申酉丑.txt",
+   "no": "476",
+   "year": "己酉",
+   "year_src": "干支年",
+   "month": 4,
+   "month_zhi": "巳",
+   "day": "戊申",
+   "yuanjiang": "酉",
+   "hour": "丑",
+   "sc": [
+    "子",
+    "申",
+    "辰"
+   ],
+   "trio_text": "申辰",
+   "trio_agree": null,
+   "line": 8650,
+   "category": "科名",
+   "trio_verify": "partial",
+   "trio_prefix_ok": false,
+   "trio_partial_ok": true
+  },
+  {
+   "file": "hx_477_戊申酉子.txt",
+   "no": "477",
+   "year": "己酉",
+   "year_src": "干支年",
+   "month": 4,
+   "month_zhi": "巳",
+   "day": "戊申",
+   "yuanjiang": "酉",
+   "hour": "子",
+   "sc": [
+    "寅",
+    "亥",
+    "申"
+   ],
+   "trio_text": "亥申",
+   "trio_agree": null,
+   "line": 8672,
+   "category": "官爵",
+   "trio_verify": "partial",
+   "trio_prefix_ok": false,
+   "trio_partial_ok": true
+  },
+  {
+   "file": "hx_478_戊申未酉.txt",
+   "no": "478",
+   "year": "己酉",
+   "year_src": "干支年",
+   "month": 6,
+   "month_zhi": "未",
+   "day": "戊申",
+   "yuanjiang": "未",
+   "hour": "酉",
+   "sc": [
+    "丑",
+    "亥",
+    "酉"
+   ],
+   "trio_text": "丑亥酉",
+   "trio_agree": true,
+   "line": 8688,
+   "category": "田宅",
+   "trio_verify": "agree"
+  },
+  {
+   "file": "hx_479_戊申酉申.txt",
+   "no": "479",
+   "year": "己酉",
+   "year_src": "干支年",
+   "month": 4,
+   "month_zhi": "巳",
+   "day": "戊申",
+   "yuanjiang": "酉",
+   "hour": "申",
+   "sc": [
+    "戌",
+    "酉",
+    "午"
+   ],
+   "trio_text": "戌酉",
+   "trio_agree": null,
+   "line": 8706,
+   "category": "科名",
+   "trio_verify": "partial",
+   "trio_prefix_ok": true,
+   "trio_partial_ok": true
+  },
+  {
+   "file": "hx_481_戊申巳卯.txt",
+   "no": "481",
+   "year": "己酉",
+   "year_src": "干支年",
+   "month": 8,
+   "month_zhi": "酉",
+   "day": "戊申",
+   "yuanjiang": "巳",
+   "hour": "卯",
+   "sc": [
+    "子",
+    "寅",
+    "辰"
+   ],
+   "trio_text": "辰",
+   "trio_agree": null,
+   "line": 8734,
+   "category": "田宅",
+   "trio_verify": "partial",
+   "trio_prefix_ok": false,
+   "trio_partial_ok": true
+  },
+  {
+   "file": "hx_485_戊申卯子.txt",
+   "no": "485",
+   "year": "丁丑",
+   "year_src": "干支年",
+   "month": 10,
+   "month_zhi": "亥",
+   "day": "戊申",
+   "yuanjiang": "卯",
+   "hour": "子",
+   "sc": [
+    "寅",
+    "巳",
+    "申"
+   ],
+   "trio_text": "巳申",
+   "trio_agree": null,
+   "line": 8818,
+   "category": "占梦",
+   "trio_verify": "partial",
+   "trio_prefix_ok": false,
+   "trio_partial_ok": true
+  },
+  {
+   "file": "hx_487_戊申未卯.txt",
+   "no": "487",
+   "year": "己酉",
+   "year_src": "干支年",
+   "month": 6,
+   "month_zhi": "未",
+   "day": "戊申",
+   "yuanjiang": "未",
+   "hour": "卯",
+   "sc": [
+    "辰",
+    "申",
+    "子"
+   ],
+   "trio_text": "",
+   "trio_agree": null,
+   "line": 8852,
+   "category": "田宅",
+   "trio_verify": "absent"
+  },
+  {
+   "file": "hx_489_戊申丑申.txt",
+   "no": "489",
+   "year": "戊辰",
+   "year_src": "干支年",
+   "month": 12,
+   "month_zhi": "丑",
+   "day": "戊申",
+   "yuanjiang": "丑",
+   "hour": "申",
+   "sc": [
+    "卯",
+    "申",
+    "丑"
+   ],
+   "trio_text": "丑",
+   "trio_agree": null,
+   "line": 8872,
+   "category": "科名",
+   "trio_verify": "partial",
+   "trio_prefix_ok": false,
+   "trio_partial_ok": true
+  },
+  {
+   "file": "hx_490_戊申未寅.txt",
+   "no": "490",
+   "year": "己酉",
+   "year_src": "干支年",
+   "month": 6,
+   "month_zhi": "未",
+   "day": "戊申",
+   "yuanjiang": "未",
+   "hour": "寅",
+   "sc": [
+    "卯",
+    "申",
+    "丑"
+   ],
+   "trio_text": "申丑",
+   "trio_agree": null,
+   "line": 8890,
+   "category": "科名",
+   "trio_verify": "partial",
+   "trio_prefix_ok": false,
+   "trio_partial_ok": true
+  },
+  {
+   "file": "hx_491_己酉戌辰.txt",
+   "no": "491",
+   "year": "己巳",
+   "year_src": "干支年",
+   "month": 3,
+   "month_zhi": "辰",
+   "day": "己酉",
+   "yuanjiang": "戌",
+   "hour": "辰",
+   "sc": [
+    "卯",
+    "酉",
+    "卯"
+   ],
+   "trio_text": "酉",
+   "trio_agree": null,
+   "line": 8912,
+   "category": "其他",
+   "trio_verify": "partial",
+   "trio_prefix_ok": false,
+   "trio_partial_ok": true
+  },
+  {
+   "file": "hx_492_己酉戌卯.txt",
+   "no": "492",
+   "year": "丙子",
+   "year_src": "干支年",
+   "month": 3,
+   "month_zhi": "辰",
+   "day": "己酉",
+   "yuanjiang": "戌",
+   "hour": "卯",
+   "sc": [
+    "亥",
+    "午",
+    "丑"
+   ],
+   "trio_text": "亥午丑",
+   "trio_agree": true,
+   "line": 8932,
+   "category": "官讼",
+   "trio_verify": "agree"
+  },
+  {
+   "file": "hx_495_己酉申午.txt",
+   "no": "495",
+   "year": "己巳",
+   "year_src": "干支年",
+   "month": 5,
+   "month_zhi": "午",
+   "day": "己酉",
+   "yuanjiang": "申",
+   "hour": "午",
+   "sc": [
+    "丑",
+    "卯",
+    "巳"
+   ],
+   "trio_text": "",
+   "trio_agree": null,
+   "line": 8982,
+   "category": "其他",
+   "trio_verify": "absent"
+  },
+  {
+   "file": "hx_496_己酉卯丑.txt",
+   "no": "496",
+   "year": "己酉",
+   "year_src": "干支年",
+   "month": 9,
+   "month_zhi": "戌",
+   "day": "己酉",
+   "yuanjiang": "卯",
+   "hour": "丑",
+   "sc": [
+    "丑",
+    "卯",
+    "巳"
+   ],
+   "trio_text": "丑巳",
+   "trio_agree": null,
+   "line": 8992,
+   "category": "其他",
+   "trio_verify": "partial",
+   "trio_prefix_ok": false,
+   "trio_partial_ok": true
+  },
+  {
+   "file": "hx_497_己酉未辰.txt",
+   "no": "497",
+   "year": "己卯",
+   "year_src": "干支年",
+   "month": 6,
+   "month_zhi": "未",
+   "day": "己酉",
+   "yuanjiang": "未",
+   "hour": "辰",
+   "sc": [
+    "卯",
+    "午",
+    "酉"
+   ],
+   "trio_text": "午酉",
+   "trio_agree": null,
+   "line": 9010,
+   "category": "其他",
+   "trio_verify": "partial",
+   "trio_prefix_ok": false,
+   "trio_partial_ok": true
+  },
+  {
+   "file": "hx_498_己酉卯子.txt",
+   "no": "498",
+   "year": "己酉",
+   "year_src": "干支年",
+   "month": 9,
+   "month_zhi": "戌",
+   "day": "己酉",
+   "yuanjiang": "卯",
+   "hour": "子",
+   "sc": [
+    "卯",
+    "午",
+    "酉"
+   ],
+   "trio_text": "酉",
+   "trio_agree": null,
+   "line": 9028,
+   "category": "官爵",
+   "trio_verify": "partial",
+   "trio_prefix_ok": false,
+   "trio_partial_ok": true
+  },
+  {
+   "file": "hx_499_庚戌巳丑.txt",
+   "no": "499",
+   "year": "己酉",
+   "year_src": "干支年",
+   "month": 7,
+   "month_zhi": "申",
+   "day": "庚戌",
+   "yuanjiang": "巳",
+   "hour": "丑",
+   "sc": [
+    "辰",
+    "申",
+    "子"
+   ],
+   "trio_text": "辰申",
+   "trio_agree": null,
+   "line": 9046,
+   "category": "田宅",
+   "trio_verify": "partial",
+   "trio_prefix_ok": true,
+   "trio_partial_ok": true
+  },
+  {
+   "file": "hx_500_庚戌亥辰.txt",
+   "no": "500",
+   "year": "己酉",
+   "year_src": "干支年",
+   "month": 2,
+   "month_zhi": "卯",
+   "day": "庚戌",
+   "yuanjiang": "亥",
+   "hour": "辰",
+   "sc": [
+    "戌",
+    "巳",
+    "子"
+   ],
+   "trio_text": "戌巳子",
+   "trio_agree": true,
+   "line": 9068,
+   "category": "官爵",
+   "trio_verify": "agree"
+  },
+  {
+   "file": "hx_501_庚戌巳酉.txt",
+   "no": "501",
+   "year": "己酉",
+   "year_src": "干支年",
+   "month": 8,
+   "month_zhi": "酉",
+   "day": "庚戌",
+   "yuanjiang": "巳",
+   "hour": "酉",
+   "sc": [
+    "子",
+    "申",
+    "辰"
+   ],
+   "trio_text": "申辰",
+   "trio_agree": null,
+   "line": 9086,
+   "category": "官爵",
+   "trio_verify": "partial",
+   "trio_prefix_ok": false,
+   "trio_partial_ok": true
+  },
+  {
+   "file": "hx_504_庚戌午午.txt",
+   "no": "504",
+   "year": "己丑",
+   "year_src": "年号",
+   "month": 6,
+   "month_zhi": "未",
+   "day": "庚戌",
+   "yuanjiang": "午",
+   "hour": "午",
+   "sc": [
+    "申",
+    "寅",
+    "巳"
+   ],
+   "trio_text": "",
+   "trio_agree": null,
+   "line": 9146,
+   "category": "疾病",
+   "trio_verify": "absent"
+  },
+  {
+   "file": "hx_505_庚戌未未.txt",
+   "no": "505",
+   "year": "己亥",
+   "year_src": "干支年",
+   "month": 6,
+   "month_zhi": "未",
+   "day": "庚戌",
+   "yuanjiang": "未",
+   "hour": "未",
+   "sc": [
+    "申",
+    "寅",
+    "巳"
+   ],
+   "trio_text": "",
+   "trio_agree": null,
+   "line": 9154,
+   "category": "天时",
+   "trio_verify": "absent"
+  },
+  {
+   "file": "hx_506_庚戌辰辰.txt",
+   "no": "506",
+   "year": "庚辰",
+   "year_src": "干支年",
+   "month": 9,
+   "month_zhi": "戌",
+   "day": "庚戌",
+   "yuanjiang": "辰",
+   "hour": "辰",
+   "sc": [
+    "申",
+    "寅",
+    "巳"
+   ],
+   "trio_text": "",
+   "trio_agree": null,
+   "line": 9166,
+   "category": "天时",
+   "trio_verify": "absent"
+  },
+  {
+   "file": "hx_508_庚戌亥酉.txt",
+   "no": "508",
+   "year": "己酉",
+   "year_src": "干支年",
+   "month": 2,
+   "month_zhi": "卯",
+   "day": "庚戌",
+   "yuanjiang": "亥",
+   "hour": "酉",
+   "sc": [
+    "子",
+    "寅",
+    "辰"
+   ],
+   "trio_text": "辰",
+   "trio_agree": null,
+   "line": 9192,
+   "category": "天时",
+   "trio_verify": "partial",
+   "trio_prefix_ok": false,
+   "trio_partial_ok": true
+  },
+  {
+   "file": "hx_509_庚戌申午.txt",
+   "no": "509",
+   "year": "辛巳",
+   "year_src": "干支年",
+   "month": 5,
+   "month_zhi": "午",
+   "day": "庚戌",
+   "yuanjiang": "申",
+   "hour": "午",
+   "sc": [
+    "子",
+    "寅",
+    "辰"
+   ],
+   "trio_text": "",
+   "trio_agree": null,
+   "line": 9214,
+   "category": "胎产",
+   "trio_verify": "absent"
+  },
+  {
+   "file": "hx_510_庚戌戌申.txt",
+   "no": "510",
+   "year": "己巳",
+   "year_src": "干支年",
+   "month": 3,
+   "month_zhi": "辰",
+   "day": "庚戌",
+   "yuanjiang": "戌",
+   "hour": "申",
+   "sc": [
+    "子",
+    "寅",
+    "辰"
+   ],
+   "trio_text": "",
+   "trio_agree": null,
+   "line": 9224,
+   "category": "疾病",
+   "trio_verify": "absent"
+  },
+  {
+   "file": "hx_513_辛亥丑酉.txt",
+   "no": "513",
+   "year": "甲申",
+   "year_src": "干支年",
+   "month": 11,
+   "month_zhi": "子",
+   "day": "辛亥",
+   "yuanjiang": "丑",
+   "hour": "酉",
+   "sc": [
+    "未",
+    "亥",
+    "卯"
+   ],
+   "trio_text": "未亥",
+   "trio_agree": null,
+   "line": 9266,
+   "category": "科名",
+   "trio_verify": "partial",
+   "trio_prefix_ok": true,
+   "trio_partial_ok": true
+  },
+  {
+   "file": "hx_516_辛亥卯巳.txt",
+   "no": "516",
+   "year": "己酉",
+   "year_src": "干支年",
+   "month": 9,
+   "month_zhi": "戌",
+   "day": "辛亥",
+   "yuanjiang": "卯",
+   "hour": "巳",
+   "sc": [
+    "午",
+    "辰",
+    "寅"
+   ],
+   "trio_text": "午",
+   "trio_agree": null,
+   "line": 9314,
+   "category": "官爵",
+   "trio_verify": "partial",
+   "trio_prefix_ok": true,
+   "trio_partial_ok": true
+  },
+  {
+   "file": "hx_519_壬子卯丑.txt",
+   "no": "519",
+   "year": "戊申",
+   "year_src": "干支年",
+   "month": 10,
+   "month_zhi": "亥",
+   "day": "壬子",
+   "yuanjiang": "卯",
+   "hour": "丑",
+   "sc": [
+    "辰",
+    "午",
+    "申"
+   ],
+   "trio_text": "辰午",
+   "trio_agree": null,
+   "line": 9368,
+   "category": "终身",
+   "trio_verify": "partial",
+   "trio_prefix_ok": true,
+   "trio_partial_ok": true
+  },
+  {
+   "file": "hx_521_壬子卯戌.txt",
+   "no": "521",
+   "year": "丁未",
+   "year_src": "干支年",
+   "month": 9,
+   "month_zhi": "戌",
+   "day": "壬子",
+   "yuanjiang": "卯",
+   "hour": "戌",
+   "sc": [
+    "巳",
+    "戌",
+    "卯"
+   ],
+   "trio_text": "巳",
+   "trio_agree": null,
+   "line": 9404,
+   "category": "胎产",
+   "trio_verify": "partial",
+   "trio_prefix_ok": true,
+   "trio_partial_ok": true
+  },
+  {
+   "file": "hx_522_壬子未子.txt",
+   "no": "522",
+   "year": "己酉",
+   "year_src": "干支年",
+   "month": 6,
+   "month_zhi": "未",
+   "day": "壬子",
+   "yuanjiang": "未",
+   "hour": "子",
+   "sc": [
+    "午",
+    "丑",
+    "申"
+   ],
+   "trio_text": "午申",
+   "trio_agree": null,
+   "line": 9420,
+   "category": "官爵",
+   "trio_verify": "partial",
+   "trio_prefix_ok": false,
+   "trio_partial_ok": true
+  },
+  {
+   "file": "hx_523_壬子卯申.txt",
+   "no": "523",
+   "year": "甲戌",
+   "year_src": "干支年",
+   "month": 10,
+   "month_zhi": "亥",
+   "day": "壬子",
+   "yuanjiang": "卯",
+   "hour": "申",
+   "sc": [
+    "午",
+    "丑",
+    "申"
+   ],
+   "trio_text": "",
+   "trio_agree": null,
+   "line": 9440,
+   "category": "流年",
+   "trio_verify": "absent"
+  },
+  {
+   "file": "hx_524_壬子午酉.txt",
+   "no": "524",
+   "year": "甲寅",
+   "year_src": "干支年",
+   "month": 7,
+   "month_zhi": "申",
+   "day": "壬子",
+   "yuanjiang": "午",
+   "hour": "酉",
+   "sc": [
+    "午",
+    "卯",
+    "子"
+   ],
+   "trio_text": "午",
+   "trio_agree": null,
+   "line": 9450,
+   "category": "疾病",
+   "trio_verify": "partial",
+   "trio_prefix_ok": true,
+   "trio_partial_ok": true
+  },
+  {
+   "file": "hx_526_壬子卯卯.txt",
+   "no": "526",
+   "year": "戊申",
+   "year_src": "干支年",
+   "month": 10,
+   "month_zhi": "亥",
+   "day": "壬子",
+   "yuanjiang": "卯",
+   "hour": "卯",
+   "sc": [
+    "亥",
+    "子",
+    "卯"
+   ],
+   "trio_text": "亥",
+   "trio_agree": null,
+   "line": 9484,
+   "category": "田宅",
+   "trio_verify": "partial",
+   "trio_prefix_ok": true,
+   "trio_partial_ok": true
+  },
+  {
+   "file": "hx_527_癸丑酉戌.txt",
+   "no": "527",
+   "year": "己丑",
+   "year_src": "干支年",
+   "month": 3,
+   "month_zhi": "辰",
+   "day": "癸丑",
+   "yuanjiang": "酉",
+   "hour": "戌",
+   "sc": [
+    "子",
+    "子",
+    "子"
+   ],
+   "trio_text": "亥戌",
+   "trio_agree": null,
+   "line": 9510,
+   "category": "其他",
+   "trio_verify": "partial",
+   "trio_prefix_ok": false,
+   "trio_partial_ok": false
+  },
+  {
+   "file": "hx_528_癸丑辰辰.txt",
+   "no": "528",
+   "year": "庚辰",
+   "year_src": "干支年",
+   "month": 8,
+   "month_zhi": "酉",
+   "day": "癸丑",
+   "yuanjiang": "辰",
+   "hour": "辰",
+   "sc": [
+    "丑",
+    "戌",
+    "未"
+   ],
+   "trio_text": "丑戌未",
+   "trio_agree": true,
+   "line": 9526,
+   "category": "天时",
+   "trio_verify": "agree"
+  },
+  {
+   "file": "hx_530_癸丑巳丑.txt",
+   "no": "530",
+   "year": "戊申",
+   "year_src": "干支年",
+   "month": 8,
+   "month_zhi": "酉",
+   "day": "癸丑",
+   "yuanjiang": "巳",
+   "hour": "丑",
+   "sc": [
+    "酉",
+    "巳",
+    "巳"
+   ],
+   "trio_text": "酉丑",
+   "trio_agree": null,
+   "line": 9554,
+   "category": "天时",
+   "trio_verify": "partial",
+   "trio_prefix_ok": false,
+   "trio_partial_ok": false
+  },
+  {
+   "file": "hx_531_癸丑亥午.txt",
+   "no": "531",
+   "year": "己酉",
+   "year_src": "干支年",
+   "month": 2,
+   "month_zhi": "卯",
+   "day": "癸丑",
+   "yuanjiang": "亥",
+   "hour": "午",
+   "sc": [
+    "午",
+    "午",
+    "午"
+   ],
+   "trio_text": "午亥辰",
+   "trio_agree": false,
+   "line": 9574,
+   "category": "官爵",
+   "trio_verify": "diff"
+  },
+  {
+   "file": "hx_532_癸丑未寅.txt",
+   "no": "532",
+   "year": "己酉",
+   "year_src": "干支年",
+   "month": 6,
+   "month_zhi": "未",
+   "day": "癸丑",
+   "yuanjiang": "未",
+   "hour": "寅",
+   "sc": [
+    "午",
+    "午",
+    "午"
+   ],
+   "trio_text": "午亥辰",
+   "trio_agree": false,
+   "line": 9594,
+   "category": "官爵",
+   "trio_verify": "diff"
+  },
+  {
+   "file": "hx_533_癸丑丑申.txt",
+   "no": "533",
+   "year": "丙子",
+   "year_src": "干支年",
+   "month": 12,
+   "month_zhi": "丑",
+   "day": "癸丑",
+   "yuanjiang": "丑",
+   "hour": "申",
+   "sc": [
+    "午",
+    "午",
+    "午"
+   ],
+   "trio_text": "",
+   "trio_agree": null,
+   "line": 9616,
+   "category": "婚姻",
+   "trio_verify": "absent"
+  },
+  {
+   "file": "hx_534_癸丑丑未.txt",
+   "no": "534",
+   "year": "戊申",
+   "year_src": "干支年",
+   "month": 12,
+   "month_zhi": "丑",
+   "day": "癸丑",
+   "yuanjiang": "丑",
+   "hour": "未",
+   "sc": [
+    "未",
+    "丑",
+    "未"
+   ],
+   "trio_text": "丑",
+   "trio_agree": null,
+   "line": 9626,
+   "category": "官爵",
+   "trio_verify": "partial",
+   "trio_prefix_ok": false,
+   "trio_partial_ok": true
+  },
+  {
+   "file": "hx_538_癸丑午酉.txt",
+   "no": "538",
+   "year": "丙子",
+   "year_src": "干支年",
+   "month": 7,
+   "month_zhi": "申",
+   "day": "癸丑",
+   "yuanjiang": "午",
+   "hour": "酉",
+   "sc": [
+    "戌",
+    "戌",
+    "戌"
+   ],
+   "trio_text": "戌未辰",
+   "trio_agree": false,
+   "line": 9704,
+   "category": "兵战",
+   "trio_verify": "diff"
+  },
+  {
+   "file": "hx_541_甲寅未午.txt",
+   "no": "541",
+   "year": "己酉",
+   "year_src": "干支年",
+   "month": 6,
+   "month_zhi": "未",
+   "day": "甲寅",
+   "yuanjiang": "未",
+   "hour": "午",
+   "sc": [
+    "辰",
+    "卯",
+    "卯"
+   ],
+   "trio_text": "辰巳",
+   "trio_agree": null,
+   "line": 9754,
+   "category": "田宅",
+   "trio_verify": "partial",
+   "trio_prefix_ok": false,
+   "trio_partial_ok": false
+  },
+  {
+   "file": "hx_542_甲寅申未.txt",
+   "no": "542",
+   "year": "己巳",
+   "year_src": "干支年",
+   "month": 5,
+   "month_zhi": "午",
+   "day": "甲寅",
+   "yuanjiang": "申",
+   "hour": "未",
+   "sc": [
+    "辰",
+    "卯",
+    "卯"
+   ],
+   "trio_text": "",
+   "trio_agree": null,
+   "line": 9772,
+   "category": "其他",
+   "trio_verify": "absent"
+  },
+  {
+   "file": "hx_544_甲寅未辰.txt",
+   "no": "544",
+   "year": "癸酉",
+   "year_src": "干支年",
+   "month": 6,
+   "month_zhi": "未",
+   "day": "甲寅",
+   "yuanjiang": "未",
+   "hour": "辰",
+   "sc": [
+    "申",
+    "巳",
+    "巳"
+   ],
+   "trio_text": "寅",
+   "trio_agree": null,
+   "line": 9798,
+   "category": "天时",
+   "trio_verify": "partial",
+   "trio_prefix_ok": false,
+   "trio_partial_ok": false
+  },
+  {
+   "file": "hx_545_甲寅巳寅.txt",
+   "no": "545",
+   "year": "己卯",
+   "year_src": "干支年",
+   "month": 7,
+   "month_zhi": "申",
+   "day": "甲寅",
+   "yuanjiang": "巳",
+   "hour": "寅",
+   "sc": [
+    "申",
+    "巳",
+    "巳"
+   ],
+   "trio_text": "",
+   "trio_agree": null,
+   "line": 9818,
+   "category": "胎产",
+   "trio_verify": "absent"
+  },
+  {
+   "file": "hx_546_甲寅未卯.txt",
+   "no": "546",
+   "year": "戊申",
+   "year_src": "干支年",
+   "month": 6,
+   "month_zhi": "未",
+   "day": "甲寅",
+   "yuanjiang": "未",
+   "hour": "卯",
+   "sc": [
+    "申",
+    "午",
+    "午"
+   ],
+   "trio_text": "午",
+   "trio_agree": null,
+   "line": 9826,
+   "category": "疾病",
+   "trio_verify": "partial",
+   "trio_prefix_ok": false,
+   "trio_partial_ok": true
+  },
+  {
+   "file": "hx_547_甲寅申卯.txt",
+   "no": "547",
+   "year": "庚寅",
+   "year_src": "干支年",
+   "month": 5,
+   "month_zhi": "午",
+   "day": "甲寅",
+   "yuanjiang": "申",
+   "hour": "卯",
+   "sc": [
+    "子",
+    "未",
+    "未"
+   ],
+   "trio_text": "巳戌",
+   "trio_agree": null,
+   "line": 9846,
+   "category": "天时",
+   "trio_verify": "partial",
+   "trio_prefix_ok": false,
+   "trio_partial_ok": false
+  },
+  {
+   "file": "hx_549_甲寅未寅.txt",
+   "no": "549",
+   "year": "己酉",
+   "year_src": "干支年",
+   "month": 6,
+   "month_zhi": "未",
+   "day": "甲寅",
+   "yuanjiang": "未",
+   "hour": "寅",
+   "sc": [
+    "子",
+    "未",
+    "未"
+   ],
+   "trio_text": "巳戌",
+   "trio_agree": null,
+   "line": 9878,
+   "category": "田宅",
+   "trio_verify": "partial",
+   "trio_prefix_ok": false,
+   "trio_partial_ok": false
+  },
+  {
+   "file": "hx_550_甲寅巳亥.txt",
+   "no": "550",
+   "year": "丙辰",
+   "year_src": "干支年",
+   "month": 8,
+   "month_zhi": "酉",
+   "day": "甲寅",
+   "yuanjiang": "巳",
+   "hour": "亥",
+   "sc": [
+    "寅",
+    "申",
+    "寅"
+   ],
+   "trio_text": "寅申寅",
+   "trio_agree": true,
+   "line": 9896,
+   "category": "求财",
+   "trio_verify": "agree"
+  },
+  {
+   "file": "hx_551_甲寅丑午.txt",
+   "no": "551",
+   "year": "辛巳",
+   "year_src": "干支年",
+   "month": 12,
+   "month_zhi": "丑",
+   "day": "甲寅",
+   "yuanjiang": "丑",
+   "hour": "午",
+   "sc": [
+    "酉",
+    "酉",
+    "酉"
+   ],
+   "trio_text": "酉辰",
+   "trio_agree": null,
+   "line": 9914,
+   "category": "其他",
+   "trio_verify": "partial",
+   "trio_prefix_ok": false,
+   "trio_partial_ok": false
+  },
+  {
+   "file": "hx_552_甲寅巳申.txt",
+   "no": "552",
+   "year": "辛巳",
+   "year_src": "干支年",
+   "month": 8,
+   "month_zhi": "酉",
+   "day": "甲寅",
+   "yuanjiang": "巳",
+   "hour": "申",
+   "sc": [
+    "丑",
+    "亥",
+    "亥"
+   ],
+   "trio_text": "亥",
+   "trio_agree": null,
+   "line": 9928,
+   "category": "射覆",
+   "trio_verify": "partial",
+   "trio_prefix_ok": false,
+   "trio_partial_ok": true
+  },
+  {
+   "file": "hx_553_甲寅未戌.txt",
+   "no": "553",
+   "year": "戊申",
+   "year_src": "干支年",
+   "month": 6,
+   "month_zhi": "未",
+   "day": "甲寅",
+   "yuanjiang": "未",
+   "hour": "戌",
+   "sc": [
+    "丑",
+    "亥",
+    "亥"
+   ],
+   "trio_text": "亥",
+   "trio_agree": null,
+   "line": 9942,
+   "category": "官爵",
+   "trio_verify": "partial",
+   "trio_prefix_ok": false,
+   "trio_partial_ok": true
+  },
+  {
+   "file": "hx_554_乙卯卯未.txt",
+   "no": "554",
+   "year": "戊申",
+   "year_src": "干支年",
+   "month": 10,
+   "month_zhi": "亥",
+   "day": "乙卯",
+   "yuanjiang": "卯",
+   "hour": "未",
+   "sc": [
+    "未",
+    "卯",
+    "亥"
+   ],
+   "trio_text": "未卯亥",
+   "trio_agree": true,
+   "line": 9964,
+   "category": "官爵",
+   "trio_verify": "agree"
+  },
+  {
+   "file": "hx_558_乙卯卯辰.txt",
+   "no": "558",
+   "year": "戊申",
+   "year_src": "干支年",
+   "month": 10,
+   "month_zhi": "亥",
+   "day": "乙卯",
+   "yuanjiang": "卯",
+   "hour": "辰",
+   "sc": [
+    "丑",
+    "子",
+    "亥"
+   ],
+   "trio_text": "亥",
+   "trio_agree": null,
+   "line": 10028,
+   "category": "官爵",
+   "trio_verify": "partial",
+   "trio_prefix_ok": false,
+   "trio_partial_ok": true
+  },
+  {
+   "file": "hx_562_丙辰寅午.txt",
+   "no": "562",
+   "year": "甲戌",
+   "year_src": "干支年",
+   "month": 10,
+   "month_zhi": "亥",
+   "day": "丙辰",
+   "yuanjiang": "寅",
+   "hour": "午",
+   "sc": [
+    "子",
+    "申",
+    "辰"
+   ],
+   "trio_text": "申",
+   "trio_agree": null,
+   "line": 10098,
+   "category": "其他",
+   "trio_verify": "partial",
+   "trio_prefix_ok": false,
+   "trio_partial_ok": true
+  },
+  {
+   "file": "hx_563_丙辰寅巳.txt",
+   "no": "563",
+   "year": "甲戌",
+   "year_src": "干支年",
+   "month": 10,
+   "month_zhi": "亥",
+   "day": "丙辰",
+   "yuanjiang": "寅",
+   "hour": "巳",
+   "sc": [
+    "亥",
+    "申",
+    "巳"
+   ],
+   "trio_text": "亥申巳",
+   "trio_agree": true,
+   "line": 10118,
+   "category": "其他",
+   "trio_verify": "agree"
+  },
+  {
+   "file": "hx_565_丙辰寅辰.txt",
+   "no": "565",
+   "year": "丙子",
+   "year_src": "干支年",
+   "month": 11,
+   "month_zhi": "子",
+   "day": "丙辰",
+   "yuanjiang": "寅",
+   "hour": "辰",
+   "sc": [
+    "丑",
+    "亥",
+    "酉"
+   ],
+   "trio_text": "",
+   "trio_agree": null,
+   "line": 10154,
+   "category": "胎产",
+   "trio_verify": "absent"
+  },
+  {
+   "file": "hx_568_丙辰辰卯.txt",
+   "no": "568",
+   "year": "己酉",
+   "year_src": "干支年",
+   "month": 9,
+   "month_zhi": "戌",
+   "day": "丙辰",
+   "yuanjiang": "辰",
+   "hour": "卯",
+   "sc": [
+    "亥",
+    "午",
+    "午"
+   ],
+   "trio_text": "亥",
+   "trio_agree": null,
+   "line": 10188,
+   "category": "田宅",
+   "trio_verify": "partial",
+   "trio_prefix_ok": true,
+   "trio_partial_ok": true
+  },
+  {
+   "file": "hx_569_丙辰卯子.txt",
+   "no": "569",
+   "year": "戊申",
+   "year_src": "干支年",
+   "month": 10,
+   "month_zhi": "亥",
+   "day": "丙辰",
+   "yuanjiang": "卯",
+   "hour": "子",
+   "sc": [
+    "申",
+    "亥",
+    "寅"
+   ],
+   "trio_text": "申亥寅",
+   "trio_agree": true,
+   "line": 10204,
+   "category": "其他",
+   "trio_verify": "agree"
+  },
+  {
+   "file": "hx_570_丙辰酉午.txt",
+   "no": "570",
+   "year": "辛未",
+   "year_src": "干支年",
+   "month": 4,
+   "month_zhi": "巳",
+   "day": "丙辰",
+   "yuanjiang": "酉",
+   "hour": "午",
+   "sc": [
+    "申",
+    "亥",
+    "寅"
+   ],
+   "trio_text": "申亥寅",
+   "trio_agree": true,
+   "line": 10226,
+   "category": "官讼",
+   "trio_verify": "agree"
+  },
+  {
+   "file": "hx_571_丙辰午卯.txt",
+   "no": "571",
+   "year": "辛巳",
+   "year_src": "干支年",
+   "month": 7,
+   "month_zhi": "申",
+   "day": "丙辰",
+   "yuanjiang": "午",
+   "hour": "卯",
+   "sc": [
+    "申",
+    "亥",
+    "寅"
+   ],
+   "trio_text": "",
+   "trio_agree": null,
+   "line": 10244,
+   "category": "天时",
+   "trio_verify": "absent"
+  },
+  {
+   "file": "hx_572_丙辰巳子.txt",
+   "no": "572",
+   "year": "丁未",
+   "year_src": "年号",
+   "month": 8,
+   "month_zhi": "酉",
+   "day": "丙辰",
+   "yuanjiang": "巳",
+   "hour": "子",
+   "sc": [
+    "寅",
+    "未",
+    "子"
+   ],
+   "trio_text": "未",
+   "trio_agree": null,
+   "line": 10256,
+   "category": "胎产",
+   "trio_verify": "partial",
+   "trio_prefix_ok": false,
+   "trio_partial_ok": true
+  },
+  {
+   "file": "hx_575_丁巳未酉.txt",
+   "no": "575",
+   "year": "戊申",
+   "year_src": "干支年",
+   "month": 6,
+   "month_zhi": "未",
+   "day": "丁巳",
+   "yuanjiang": "未",
+   "hour": "酉",
+   "sc": [
+    "丑",
+    "亥",
+    "酉"
+   ],
+   "trio_text": "酉",
+   "trio_agree": null,
+   "line": 10310,
+   "category": "田宅",
+   "trio_verify": "partial",
+   "trio_prefix_ok": false,
+   "trio_partial_ok": true
+  },
+  {
+   "file": "hx_577_丁巳未未.txt",
+   "no": "577",
+   "year": "戊申",
+   "year_src": "干支年",
+   "month": 6,
+   "month_zhi": "未",
+   "day": "丁巳",
+   "yuanjiang": "未",
+   "hour": "未",
+   "sc": [
+    "巳",
+    "申",
+    "寅"
+   ],
+   "trio_text": "巳申寅",
+   "trio_agree": true,
+   "line": 10346,
+   "category": "官爵",
+   "trio_verify": "agree"
+  },
+  {
+   "file": "hx_578_丁巳酉申.txt",
+   "no": "578",
+   "year": "甲寅",
+   "year_src": "干支年",
+   "month": 4,
+   "month_zhi": "巳",
+   "day": "丁巳",
+   "yuanjiang": "酉",
+   "hour": "申",
+   "sc": [
+    "申",
+    "酉",
+    "戌"
+   ],
+   "trio_text": "申戌",
+   "trio_agree": null,
+   "line": 10364,
+   "category": "官爵",
+   "trio_verify": "partial",
+   "trio_prefix_ok": false,
+   "trio_partial_ok": true
+  },
+  {
+   "file": "hx_579_丁巳子申.txt",
+   "no": "579",
+   "year": "辛丑",
+   "year_src": "干支年",
+   "month": 12,
+   "month_zhi": "丑",
+   "day": "丁巳",
+   "yuanjiang": "子",
+   "hour": "申",
+   "sc": [
+    "酉",
+    "丑",
+    "巳"
+   ],
+   "trio_text": "巳",
+   "trio_agree": null,
+   "line": 10384,
+   "category": "终身",
+   "trio_verify": "partial",
+   "trio_prefix_ok": false,
+   "trio_partial_ok": true
+  },
+  {
+   "file": "hx_580_丁巳亥未.txt",
+   "no": "580",
+   "year": "戊申",
+   "year_src": "干支年",
+   "month": 2,
+   "month_zhi": "卯",
+   "day": "丁巳",
+   "yuanjiang": "亥",
+   "hour": "未",
+   "sc": [
+    "酉",
+    "丑",
+    "巳"
+   ],
+   "trio_text": "巳",
+   "trio_agree": null,
+   "line": 10410,
+   "category": "终身",
+   "trio_verify": "partial",
+   "trio_prefix_ok": false,
+   "trio_partial_ok": true
+  },
+  {
+   "file": "hx_583_戊午卯卯.txt",
+   "no": "583",
+   "year": "甲寅",
+   "year_src": "年号",
+   "month": 10,
+   "month_zhi": "亥",
+   "day": "戊午",
+   "yuanjiang": "卯",
+   "hour": "卯",
+   "sc": [
+    "巳",
+    "申",
+    "寅"
+   ],
+   "trio_text": "",
+   "trio_agree": null,
+   "line": 10488,
+   "category": "天时",
+   "trio_verify": "absent"
+  },
+  {
+   "file": "hx_584_戊午酉酉.txt",
+   "no": "584",
+   "year": "辛未",
+   "year_src": "干支年",
+   "month": 4,
+   "month_zhi": "巳",
+   "day": "戊午",
+   "yuanjiang": "酉",
+   "hour": "酉",
+   "sc": [
+    "巳",
+    "申",
+    "寅"
+   ],
+   "trio_text": "申",
+   "trio_agree": null,
+   "line": 10496,
+   "category": "官爵",
+   "trio_verify": "partial",
+   "trio_prefix_ok": false,
+   "trio_partial_ok": true
+  },
+  {
+   "file": "hx_585_戊午卯寅.txt",
+   "no": "585",
+   "year": "戊申",
+   "year_src": "干支年",
+   "month": 10,
+   "month_zhi": "亥",
+   "day": "戊午",
+   "yuanjiang": "卯",
+   "hour": "寅",
+   "sc": [
+    "寅",
+    "午",
+    "午"
+   ],
+   "trio_text": "寅",
+   "trio_agree": null,
+   "line": 10516,
+   "category": "官爵",
+   "trio_verify": "partial",
+   "trio_prefix_ok": true,
+   "trio_partial_ok": true
+  },
+  {
+   "file": "hx_587_戊午亥戌.txt",
+   "no": "587",
+   "year": "戊申",
+   "year_src": "干支年",
+   "month": 2,
+   "month_zhi": "卯",
+   "day": "戊午",
+   "yuanjiang": "亥",
+   "hour": "戌",
+   "sc": [
+    "寅",
+    "午",
+    "午"
+   ],
+   "trio_text": "午",
+   "trio_agree": null,
+   "line": 10538,
+   "category": "求财",
+   "trio_verify": "partial",
+   "trio_prefix_ok": false,
+   "trio_partial_ok": true
+  },
+  {
+   "file": "hx_591_己未酉辰.txt",
+   "no": "591",
+   "year": "辛未",
+   "year_src": "干支年",
+   "month": 4,
+   "month_zhi": "巳",
+   "day": "己未",
+   "yuanjiang": "酉",
+   "hour": "辰",
+   "sc": [
+    "巳",
+    "子",
+    "子"
+   ],
+   "trio_text": "巳卯",
+   "trio_agree": null,
+   "line": 10622,
+   "category": "官爵",
+   "trio_verify": "partial",
+   "trio_prefix_ok": false,
+   "trio_partial_ok": false
+  },
+  {
+   "file": "hx_594_己未午戌.txt",
+   "no": "594",
+   "year": "丁丑",
+   "year_src": "干支年",
+   "month": 6,
+   "month_zhi": "未",
+   "day": "己未",
+   "yuanjiang": "午",
+   "hour": "戌",
+   "sc": [
+    "卯",
+    "卯",
+    "卯"
+   ],
+   "trio_text": "卯亥未",
+   "trio_agree": false,
+   "line": 10664,
+   "category": "官爵",
+   "trio_verify": "diff"
+  },
+  {
+   "file": "hx_595_己未丑巳.txt",
+   "no": "595",
+   "year": "辛巳",
+   "year_src": "干支年",
+   "month": 12,
+   "month_zhi": "丑",
+   "day": "己未",
+   "yuanjiang": "丑",
+   "hour": "巳",
+   "sc": [
+    "卯",
+    "卯",
+    "卯"
+   ],
+   "trio_text": "",
+   "trio_agree": null,
+   "line": 10682,
+   "category": "其他",
+   "trio_verify": "absent"
+  },
+  {
+   "file": "hx_598_己未未未.txt",
+   "no": "598",
+   "year": "甲子",
+   "year_src": "干支年",
+   "month": 6,
+   "month_zhi": "未",
+   "day": "己未",
+   "yuanjiang": "未",
+   "hour": "未",
+   "sc": [
+    "未",
+    "丑",
+    "戌"
+   ],
+   "trio_text": "",
+   "trio_agree": null,
+   "line": 10732,
+   "category": "天时",
+   "trio_verify": "absent"
+  },
+  {
+   "file": "hx_600_己未申未.txt",
+   "no": "600",
+   "year": "庚申",
+   "year_src": "干支年",
+   "month": 5,
+   "month_zhi": "午",
+   "day": "己未",
+   "yuanjiang": "申",
+   "hour": "未",
+   "sc": [
+    "未",
+    "申",
+    "申"
+   ],
+   "trio_text": "",
+   "trio_agree": null,
+   "line": 10764,
+   "category": "天时",
+   "trio_verify": "absent"
+  },
+  {
+   "file": "hx_601_己未卯寅.txt",
+   "no": "601",
+   "year": "己酉",
+   "year_src": "干支年",
+   "month": 9,
+   "month_zhi": "戌",
+   "day": "己未",
+   "yuanjiang": "卯",
+   "hour": "寅",
+   "sc": [
+    "未",
+    "申",
+    "申"
+   ],
+   "trio_text": "未申",
+   "trio_agree": null,
+   "line": 10772,
+   "category": "天时",
+   "trio_verify": "partial",
+   "trio_prefix_ok": true,
+   "trio_partial_ok": true
+  },
+  {
+   "file": "hx_603_己未巳卯.txt",
+   "no": "603",
+   "year": "戊申",
+   "year_src": "干支年",
+   "month": 8,
+   "month_zhi": "酉",
+   "day": "己未",
+   "yuanjiang": "巳",
+   "hour": "卯",
+   "sc": [
+    "酉",
+    "酉",
+    "酉"
+   ],
+   "trio_text": "酉",
+   "trio_agree": null,
+   "line": 10804,
+   "category": "其他",
+   "trio_verify": "partial",
+   "trio_prefix_ok": true,
+   "trio_partial_ok": true
+  },
+  {
+   "file": "hx_607_己未卯丑.txt",
+   "no": "607",
+   "year": "己酉",
+   "year_src": "干支年",
+   "month": 9,
+   "month_zhi": "戌",
+   "day": "己未",
+   "yuanjiang": "卯",
+   "hour": "丑",
+   "sc": [
+    "酉",
+    "酉",
+    "酉"
+   ],
+   "trio_text": "酉",
+   "trio_agree": null,
+   "line": 10852,
+   "category": "官讼",
+   "trio_verify": "partial",
+   "trio_prefix_ok": true,
+   "trio_partial_ok": true
+  },
+  {
+   "file": "hx_610_庚申酉辰.txt",
+   "no": "610",
+   "year": "甲申",
+   "year_src": "干支年",
+   "month": 4,
+   "month_zhi": "巳",
+   "day": "庚申",
+   "yuanjiang": "酉",
+   "hour": "辰",
+   "sc": [
+    "卯",
+    "丑",
+    "丑"
+   ],
+   "trio_text": "卯",
+   "trio_agree": null,
+   "line": 10898,
+   "category": "其他",
+   "trio_verify": "partial",
+   "trio_prefix_ok": true,
+   "trio_partial_ok": true
+  },
+  {
+   "file": "hx_611_庚申申丑.txt",
+   "no": "611",
+   "year": "庚寅",
+   "year_src": "干支年",
+   "month": 5,
+   "month_zhi": "午",
+   "day": "庚申",
+   "yuanjiang": "申",
+   "hour": "丑",
+   "sc": [
+    "戌",
+    "卯",
+    "卯"
+   ],
+   "trio_text": "戌巳",
+   "trio_agree": null,
+   "line": 10916,
+   "category": "出行",
+   "trio_verify": "partial",
+   "trio_prefix_ok": false,
+   "trio_partial_ok": false
+  },
+  {
+   "file": "hx_612_庚申未子.txt",
+   "no": "612",
+   "year": "己巳",
+   "year_src": "干支年",
+   "month": 5,
+   "month_zhi": "午",
+   "day": "庚申",
+   "yuanjiang": "未",
+   "hour": "子",
+   "sc": [
+    "戌",
+    "卯",
+    "卯"
+   ],
+   "trio_text": "戌巳",
+   "trio_agree": null,
+   "line": 10934,
+   "category": "流年",
+   "trio_verify": "partial",
+   "trio_prefix_ok": false,
+   "trio_partial_ok": false
+  },
+  {
+   "file": "hx_614_庚申卯巳.txt",
+   "no": "614",
+   "year": "己酉",
+   "year_src": "干支年",
+   "month": 9,
+   "month_zhi": "戌",
+   "day": "庚申",
+   "yuanjiang": "卯",
+   "hour": "巳",
+   "sc": [
+    "午",
+    "午",
+    "午"
+   ],
+   "trio_text": "辰寅",
+   "trio_agree": null,
+   "line": 10966,
+   "category": "占梦",
+   "trio_verify": "partial",
+   "trio_prefix_ok": false,
+   "trio_partial_ok": false
+  },
+  {
+   "file": "hx_615_庚申酉亥.txt",
+   "no": "615",
+   "year": "乙卯",
+   "year_src": "干支年",
+   "month": 3,
+   "month_zhi": "辰",
+   "day": "庚申",
+   "yuanjiang": "酉",
+   "hour": "亥",
+   "sc": [
+    "午",
+    "午",
+    "午"
+   ],
+   "trio_text": "午辰",
+   "trio_agree": null,
+   "line": 10980,
+   "category": "占梦",
+   "trio_verify": "partial",
+   "trio_prefix_ok": false,
+   "trio_partial_ok": false
+  },
+  {
+   "file": "hx_616_庚申寅卯.txt",
+   "no": "616",
+   "year": "甲戌",
+   "year_src": "干支年",
+   "month": 10,
+   "month_zhi": "亥",
+   "day": "庚申",
+   "yuanjiang": "寅",
+   "hour": "卯",
+   "sc": [
+    "酉",
+    "未",
+    "未"
+   ],
+   "trio_text": "酉未",
+   "trio_agree": null,
+   "line": 10998,
+   "category": "占梦",
+   "trio_verify": "partial",
+   "trio_prefix_ok": true,
+   "trio_partial_ok": true
+  },
+  {
+   "file": "hx_617_庚申卯寅.txt",
+   "no": "617",
+   "year": "己酉",
+   "year_src": "干支年",
+   "month": 9,
+   "month_zhi": "戌",
+   "day": "庚申",
+   "yuanjiang": "卯",
+   "hour": "寅",
+   "sc": [
+    "亥",
+    "酉",
+    "酉"
+   ],
+   "trio_text": "亥酉",
+   "trio_agree": null,
+   "line": 11016,
+   "category": "胎产",
+   "trio_verify": "partial",
+   "trio_prefix_ok": true,
+   "trio_partial_ok": true
+  },
+  {
+   "file": "hx_619_辛酉巳寅.txt",
+   "no": "619",
+   "year": "己酉",
+   "year_src": "干支年",
+   "month": 8,
+   "month_zhi": "酉",
+   "day": "辛酉",
+   "yuanjiang": "巳",
+   "hour": "寅",
+   "sc": [
+    "卯",
+    "午",
+    "酉"
+   ],
+   "trio_text": "卯午酉",
+   "trio_agree": true,
+   "line": 11056,
+   "category": "疾病",
+   "trio_verify": "agree"
+  },
+  {
+   "file": "hx_620_辛酉丑申.txt",
+   "no": "620",
+   "year": "戊申",
+   "year_src": "干支年",
+   "month": 11,
+   "month_zhi": "子",
+   "day": "辛酉",
+   "yuanjiang": "丑",
+   "hour": "申",
+   "sc": [
+    "未",
+    "子",
+    "巳"
+   ],
+   "trio_text": "未巳",
+   "trio_agree": null,
+   "line": 11074,
+   "category": "官讼",
+   "trio_verify": "partial",
+   "trio_prefix_ok": false,
+   "trio_partial_ok": true
+  },
+  {
+   "file": "hx_622_辛酉卯未.txt",
+   "no": "622",
+   "year": "戊申",
+   "year_src": "干支年",
+   "month": 10,
+   "month_zhi": "亥",
+   "day": "辛酉",
+   "yuanjiang": "卯",
+   "hour": "未",
+   "sc": [
+    "巳",
+    "丑",
+    "酉"
+   ],
+   "trio_text": "巳酉",
+   "trio_agree": null,
+   "line": 11106,
+   "category": "官爵",
+   "trio_verify": "partial",
+   "trio_prefix_ok": false,
+   "trio_partial_ok": true
+  },
+  {
+   "file": "hx_624_辛酉卯午.txt",
+   "no": "624",
+   "year": "己酉",
+   "year_src": "干支年",
+   "month": 9,
+   "month_zhi": "戌",
+   "day": "辛酉",
+   "yuanjiang": "卯",
+   "hour": "午",
+   "sc": [
+    "午",
+    "卯",
+    "子"
+   ],
+   "trio_text": "午卯",
+   "trio_agree": null,
+   "line": 11132,
+   "category": "胎产",
+   "trio_verify": "partial",
+   "trio_prefix_ok": true,
+   "trio_partial_ok": true
+  },
+  {
+   "file": "hx_625_辛酉巳申.txt",
+   "no": "625",
+   "year": "己酉",
+   "year_src": "干支年",
+   "month": 8,
+   "month_zhi": "酉",
+   "day": "辛酉",
+   "yuanjiang": "巳",
+   "hour": "申",
+   "sc": [
+    "午",
+    "卯",
+    "子"
+   ],
+   "trio_text": "午卯",
+   "trio_agree": null,
+   "line": 11150,
+   "category": "疾病",
+   "trio_verify": "partial",
+   "trio_prefix_ok": true,
+   "trio_partial_ok": true
+  },
+  {
+   "file": "hx_628_辛酉丑丑.txt",
+   "no": "628",
+   "year": "丙戌",
+   "year_src": "干支年",
+   "month": 12,
+   "month_zhi": "丑",
+   "day": "辛酉",
+   "yuanjiang": "丑",
+   "hour": "丑",
+   "sc": [
+    "酉",
+    "戌",
+    "未"
+   ],
+   "trio_text": "酉戌",
+   "trio_agree": null,
+   "line": 11192,
+   "category": "官讼",
+   "trio_verify": "partial",
+   "trio_prefix_ok": true,
+   "trio_partial_ok": true
+  },
+  {
+   "file": "hx_629_辛酉酉申.txt",
+   "no": "629",
+   "year": "乙酉",
+   "year_src": "干支年",
+   "month": 4,
+   "month_zhi": "巳",
+   "day": "辛酉",
+   "yuanjiang": "酉",
+   "hour": "申",
+   "sc": [
+    "亥",
+    "子",
+    "丑"
+   ],
+   "trio_text": "亥",
+   "trio_agree": null,
+   "line": 11206,
+   "category": "兵战",
+   "trio_verify": "partial",
+   "trio_prefix_ok": true,
+   "trio_partial_ok": true
+  },
+  {
+   "file": "hx_631_壬戌卯寅.txt",
+   "no": "631",
+   "year": "己卯",
+   "year_src": "干支年",
+   "month": 9,
+   "month_zhi": "戌",
+   "day": "壬戌",
+   "yuanjiang": "卯",
+   "hour": "寅",
+   "sc": [
+    "亥",
+    "子",
+    "丑"
+   ],
+   "trio_text": "",
+   "trio_agree": null,
+   "line": 11242,
+   "category": "其他",
+   "trio_verify": "absent"
+  },
+  {
+   "file": "hx_632_壬戌未巳.txt",
+   "no": "632",
+   "year": "己酉",
+   "year_src": "干支年",
+   "month": 6,
+   "month_zhi": "未",
+   "day": "壬戌",
+   "yuanjiang": "未",
+   "hour": "巳",
+   "sc": [
+    "子",
+    "寅",
+    "辰"
+   ],
+   "trio_text": "寅辰",
+   "trio_agree": null,
+   "line": 11254,
+   "category": "终身",
+   "trio_verify": "partial",
+   "trio_prefix_ok": false,
+   "trio_partial_ok": true
+  },
+  {
+   "file": "hx_633_壬戌巳卯.txt",
+   "no": "633",
+   "year": "己酉",
+   "year_src": "干支年",
+   "month": 8,
+   "month_zhi": "酉",
+   "day": "壬戌",
+   "yuanjiang": "巳",
+   "hour": "卯",
+   "sc": [
+    "子",
+    "寅",
+    "辰"
+   ],
+   "trio_text": "",
+   "trio_agree": null,
+   "line": 11272,
+   "category": "官爵",
+   "trio_verify": "absent"
+  },
+  {
+   "file": "hx_634_壬戌亥申.txt",
+   "no": "634",
+   "year": "己酉",
+   "year_src": "干支年",
+   "month": 2,
+   "month_zhi": "卯",
+   "day": "壬戌",
+   "yuanjiang": "亥",
+   "hour": "申",
+   "sc": [
+    "辰",
+    "未",
+    "戌"
+   ],
+   "trio_text": "辰",
+   "trio_agree": null,
+   "line": 11284,
+   "category": "科名",
+   "trio_verify": "partial",
+   "trio_prefix_ok": true,
+   "trio_partial_ok": true
+  },
+  {
+   "file": "hx_635_壬戌巳寅.txt",
+   "no": "635",
+   "year": "甲寅",
+   "year_src": "干支年",
+   "month": 8,
+   "month_zhi": "酉",
+   "day": "壬戌",
+   "yuanjiang": "巳",
+   "hour": "寅",
+   "sc": [
+    "辰",
+    "未",
+    "戌"
+   ],
+   "trio_text": "",
+   "trio_agree": null,
+   "line": 11302,
+   "category": "终身",
+   "trio_verify": "absent"
+  },
+  {
+   "file": "hx_636_壬戌未丑.txt",
+   "no": "636",
+   "year": "己酉",
+   "year_src": "干支年",
+   "month": 6,
+   "month_zhi": "未",
+   "day": "壬戌",
+   "yuanjiang": "未",
+   "hour": "丑",
+   "sc": [
+    "巳",
+    "亥",
+    "巳"
+   ],
+   "trio_text": "巳亥巳",
+   "trio_agree": true,
+   "line": 11312,
+   "category": "田宅",
+   "trio_verify": "agree"
+  },
+  {
+   "file": "hx_639_壬戌寅巳.txt",
+   "no": "639",
+   "year": "戊辰",
+   "year_src": "干支年",
+   "month": 11,
+   "month_zhi": "子",
+   "day": "壬戌",
+   "yuanjiang": "寅",
+   "hour": "巳",
+   "sc": [
+    "巳",
+    "寅",
+    "亥"
+   ],
+   "trio_text": "",
+   "trio_agree": null,
+   "line": 11374,
+   "category": "行人",
+   "trio_verify": "absent"
+  },
+  {
+   "file": "hx_640_癸亥卯辰.txt",
+   "no": "640",
+   "year": "己酉",
+   "year_src": "干支年",
+   "month": 9,
+   "month_zhi": "戌",
+   "day": "癸亥",
+   "yuanjiang": "卯",
+   "hour": "辰",
+   "sc": [
+    "戌",
+    "酉",
+    "申"
+   ],
+   "trio_text": "戌酉申",
+   "trio_agree": true,
+   "line": 11386,
+   "category": "其他",
+   "trio_verify": "agree"
+  },
+  {
+   "file": "hx_642_癸亥未巳.txt",
+   "no": "642",
+   "year": "戊申",
+   "year_src": "干支年",
+   "month": 6,
+   "month_zhi": "未",
+   "day": "癸亥",
+   "yuanjiang": "未",
+   "hour": "巳",
+   "sc": [
+    "丑",
+    "卯",
+    "巳"
+   ],
+   "trio_text": "卯",
+   "trio_agree": null,
+   "line": 11426,
+   "category": "科名",
+   "trio_verify": "partial",
+   "trio_prefix_ok": false,
+   "trio_partial_ok": true
+  },
+  {
+   "file": "hx_644_癸亥酉午.txt",
+   "no": "644",
+   "year": "乙酉",
+   "year_src": "干支年",
+   "month": 4,
+   "month_zhi": "巳",
+   "day": "癸亥",
+   "yuanjiang": "酉",
+   "hour": "午",
+   "sc": [
+    "辰",
+    "未",
+    "戌"
+   ],
+   "trio_text": "辰",
+   "trio_agree": null,
+   "line": 11462,
+   "category": "其他",
+   "trio_verify": "partial",
+   "trio_prefix_ok": true,
+   "trio_partial_ok": true
+  },
+  {
+   "file": "hx_645_癸亥酉午.txt",
+   "no": "645",
+   "year": "辛未",
+   "year_src": "干支年",
+   "month": 4,
+   "month_zhi": "巳",
+   "day": "癸亥",
+   "yuanjiang": "酉",
+   "hour": "午",
+   "sc": [
+    "辰",
+    "未",
+    "戌"
+   ],
+   "trio_text": "",
+   "trio_agree": null,
+   "line": 11482,
+   "category": "官讼",
+   "trio_verify": "absent"
+  },
+  {
+   "file": "hx_648_癸亥酉辰.txt",
+   "no": "648",
+   "year": "癸酉",
+   "year_src": "干支年",
+   "month": 4,
+   "month_zhi": "巳",
+   "day": "癸亥",
+   "yuanjiang": "酉",
+   "hour": "辰",
+   "sc": [
+    "午",
+    "亥",
+    "辰"
+   ],
+   "trio_text": "午亥辰",
+   "trio_agree": true,
+   "line": 11516,
+   "category": "科名",
+   "trio_verify": "agree"
+  },
+  {
+   "file": "hx_649_癸亥卯酉.txt",
+   "no": "649",
+   "year": "己酉",
+   "year_src": "干支年",
+   "month": 9,
+   "month_zhi": "戌",
+   "day": "癸亥",
+   "yuanjiang": "卯",
+   "hour": "酉",
+   "sc": [
+    "巳",
+    "亥",
+    "巳"
+   ],
+   "trio_text": "巳亥巳",
+   "trio_agree": true,
+   "line": 11534,
+   "category": "出行",
+   "trio_verify": "agree"
+  },
+  {
+   "file": "hx_650_癸亥未亥.txt",
+   "no": "650",
+   "year": "己酉",
+   "year_src": "干支年",
+   "month": 6,
+   "month_zhi": "未",
+   "day": "癸亥",
+   "yuanjiang": "未",
+   "hour": "亥",
+   "sc": [
+    "未",
+    "卯",
+    "亥"
+   ],
+   "trio_text": "未卯亥",
+   "trio_agree": true,
+   "line": 11554,
+   "category": "官爵",
+   "trio_verify": "agree"
+  },
+  {
+   "file": "hx_651_癸亥未酉.txt",
+   "no": "651",
+   "year": "戊申",
+   "year_src": "干支年",
+   "month": 6,
+   "month_zhi": "未",
+   "day": "癸亥",
+   "yuanjiang": "未",
+   "hour": "酉",
+   "sc": [
+    "未",
+    "巳",
+    "卯"
+   ],
+   "trio_text": "未巳",
+   "trio_agree": null,
+   "line": 11572,
+   "category": "田宅",
+   "trio_verify": "partial",
+   "trio_prefix_ok": true,
+   "trio_partial_ok": true
+  },
+  {
+   "file": "hx_652_癸亥卯亥.txt",
+   "no": "652",
+   "year": "己酉",
+   "year_src": "干支年",
+   "month": 9,
+   "month_zhi": "戌",
+   "day": "癸亥",
+   "yuanjiang": "卯",
+   "hour": "亥",
+   "sc": [
+    "酉",
+    "丑",
+    "巳"
+   ],
+   "trio_text": "酉",
+   "trio_agree": null,
+   "line": 11588,
+   "category": "其他",
+   "trio_verify": "partial",
+   "trio_prefix_ok": true,
+   "trio_partial_ok": true
+  }
+ ],
+ "rejects": [
+  {
+   "no": 3,
+   "why": "无月将"
+  },
+  {
+   "no": 4,
+   "why": "无年"
+  },
+  {
+   "no": "005",
+   "why": "无年"
+  },
+  {
+   "no": "008",
+   "why": "无月将"
+  },
+  {
+   "no": 9,
+   "why": "月将与月建不合"
+  },
+  {
+   "no": "011",
+   "why": "无年"
+  },
+  {
+   "no": 12,
+   "why": "月将与月建不合"
+  },
+  {
+   "no": "017",
+   "why": "无月"
+  },
+  {
+   "no": 18,
+   "why": "无年"
+  },
+  {
+   "no": 19,
+   "why": "无月"
+  },
+  {
+   "no": "022",
+   "why": "无年"
+  },
+  {
+   "no": "024",
+   "why": "无年"
+  },
+  {
+   "no": "027",
+   "why": "无月"
+  },
+  {
+   "no": 32,
+   "why": "无日干支"
+  },
+  {
+   "no": 34,
+   "why": "无月将"
+  },
+  {
+   "no": 36,
+   "why": "月将与月建不合"
+  },
+  {
+   "no": "038",
+   "why": "无年"
+  },
+  {
+   "no": "043",
+   "why": "无月"
+  },
+  {
+   "no": "044",
+   "why": "无年"
+  },
+  {
+   "no": 46,
+   "why": "无年"
+  },
+  {
+   "no": 48,
+   "why": "月将与月建不合"
+  },
+  {
+   "no": 52,
+   "why": "无月"
+  },
+  {
+   "no": 58,
+   "why": "无年"
+  },
+  {
+   "no": 61,
+   "why": "无月将"
+  },
+  {
+   "no": "062",
+   "why": "无月将"
+  },
+  {
+   "no": "064",
+   "why": "无月"
+  },
+  {
+   "no": 65,
+   "why": "无月"
+  },
+  {
+   "no": "066",
+   "why": "无月"
+  },
+  {
+   "no": "067",
+   "why": "月将与月建不合"
+  },
+  {
+   "no": 68,
+   "why": "无年"
+  },
+  {
+   "no": 71,
+   "why": "无月"
+  },
+  {
+   "no": 72,
+   "why": "无月"
+  },
+  {
+   "no": "073",
+   "why": "无月"
+  },
+  {
+   "no": "075",
+   "why": "无年"
+  },
+  {
+   "no": 77,
+   "why": "无月将"
+  },
+  {
+   "no": "079",
+   "why": "无月"
+  },
+  {
+   "no": "080",
+   "why": "无月"
+  },
+  {
+   "no": 81,
+   "why": "无年"
+  },
+  {
+   "no": 82,
+   "why": "无年"
+  },
+  {
+   "no": "083",
+   "why": "无月"
+  },
+  {
+   "no": "084",
+   "why": "无年"
+  },
+  {
+   "no": "085",
+   "why": "无月将"
+  },
+  {
+   "no": "086",
+   "why": "无年"
+  },
+  {
+   "no": "088",
+   "why": "月将与月建不合"
+  },
+  {
+   "no": "091",
+   "why": "无年"
+  },
+  {
+   "no": "092",
+   "why": "无年"
+  },
+  {
+   "no": 94,
+   "why": "无月将"
+  },
+  {
+   "no": "096",
+   "why": "无月"
+  },
+  {
+   "no": "098",
+   "why": "无月"
+  },
+  {
+   "no": 99,
+   "why": "无年"
+  },
+  {
+   "no": "100",
+   "why": "无年"
+  },
+  {
+   "no": 101,
+   "why": "无年"
+  },
+  {
+   "no": "102",
+   "why": "无年"
+  },
+  {
+   "no": 103,
+   "why": "无月将"
+  },
+  {
+   "no": 104,
+   "why": "无月将"
+  },
+  {
+   "no": 106,
+   "why": "月将与月建不合"
+  },
+  {
+   "no": 108,
+   "why": "无年"
+  },
+  {
+   "no": "109",
+   "why": "无月"
+  },
+  {
+   "no": 110,
+   "why": "无年"
+  },
+  {
+   "no": 115,
+   "why": "无年"
+  },
+  {
+   "no": 116,
+   "why": "无年"
+  },
+  {
+   "no": 117,
+   "why": "无年"
+  },
+  {
+   "no": "118",
+   "why": "无月将"
+  },
+  {
+   "no": "120",
+   "why": "无年"
+  },
+  {
+   "no": 122,
+   "why": "无月将"
+  },
+  {
+   "no": 123,
+   "why": "无月将"
+  },
+  {
+   "no": 125,
+   "why": "无月将"
+  },
+  {
+   "no": 127,
+   "why": "无年"
+  },
+  {
+   "no": 128,
+   "why": "无月将"
+  },
+  {
+   "no": 133,
+   "why": "月将与月建不合"
+  },
+  {
+   "no": 134,
+   "why": "无月"
+  },
+  {
+   "no": 135,
+   "why": "月将与月建不合"
+  },
+  {
+   "no": 136,
+   "why": "无年"
+  },
+  {
+   "no": 137,
+   "why": "无年"
+  },
+  {
+   "no": 138,
+   "why": "无年"
+  },
+  {
+   "no": "139",
+   "why": "无月将"
+  },
+  {
+   "no": 140,
+   "why": "无月"
+  },
+  {
+   "no": 145,
+   "why": "无年"
+  },
+  {
+   "no": 151,
+   "why": "无月"
+  },
+  {
+   "no": 154,
+   "why": "无年"
+  },
+  {
+   "no": "155",
+   "why": "月将与月建不合"
+  },
+  {
+   "no": 158,
+   "why": "无年"
+  },
+  {
+   "no": 159,
+   "why": "无年"
+  },
+  {
+   "no": 160,
+   "why": "月将与月建不合"
+  },
+  {
+   "no": 161,
+   "why": "无年"
+  },
+  {
+   "no": 162,
+   "why": "无年"
+  },
+  {
+   "no": 164,
+   "why": "月将与月建不合"
+  },
+  {
+   "no": 165,
+   "why": "月将与月建不合"
+  },
+  {
+   "no": 166,
+   "why": "无月"
+  },
+  {
+   "no": 167,
+   "why": "月将与月建不合"
+  },
+  {
+   "no": 168,
+   "why": "月将与月建不合"
+  },
+  {
+   "no": 170,
+   "why": "无年"
+  },
+  {
+   "no": "172",
+   "why": "月将与月建不合"
+  },
+  {
+   "no": 173,
+   "why": "月将与月建不合"
+  },
+  {
+   "no": 176,
+   "why": "月将与月建不合"
+  },
+  {
+   "no": 177,
+   "why": "月将与月建不合"
+  },
+  {
+   "no": 178,
+   "why": "月将与月建不合"
+  },
+  {
+   "no": "180",
+   "why": "月将与月建不合"
+  },
+  {
+   "no": "181",
+   "why": "无年"
+  },
+  {
+   "no": 182,
+   "why": "无日干支"
+  },
+  {
+   "no": 183,
+   "why": "无年"
+  },
+  {
+   "no": 184,
+   "why": "无年"
+  },
+  {
+   "no": "186",
+   "why": "无月"
+  },
+  {
+   "no": 188,
+   "why": "月将与月建不合"
+  },
+  {
+   "no": 191,
+   "why": "无年"
+  },
+  {
+   "no": 193,
+   "why": "无月"
+  },
+  {
+   "no": 194,
+   "why": "无年"
+  },
+  {
+   "no": 197,
+   "why": "无年"
+  },
+  {
+   "no": 198,
+   "why": "无月"
+  },
+  {
+   "no": 203,
+   "why": "无日干支"
+  },
+  {
+   "no": 204,
+   "why": "无日干支"
+  },
+  {
+   "no": 205,
+   "why": "无月将"
+  },
+  {
+   "no": "209",
+   "why": "无月"
+  },
+  {
+   "no": 212,
+   "why": "无月"
+  },
+  {
+   "no": "214",
+   "why": "无月"
+  },
+  {
+   "no": 221,
+   "why": "重复占例"
+  },
+  {
+   "no": "227",
+   "why": "无日干支"
+  },
+  {
+   "no": "230",
+   "why": "无年"
+  },
+  {
+   "no": 231,
+   "why": "月将与月建不合"
+  },
+  {
+   "no": 232,
+   "why": "无月将"
+  },
+  {
+   "no": 234,
+   "why": "月将与月建不合"
+  },
+  {
+   "no": 237,
+   "why": "月将与月建不合"
+  },
+  {
+   "no": "238",
+   "why": "无年"
+  },
+  {
+   "no": 239,
+   "why": "无年"
+  },
+  {
+   "no": 245,
+   "why": "无年"
+  },
+  {
+   "no": 246,
+   "why": "月将与月建不合"
+  },
+  {
+   "no": 247,
+   "why": "无月"
+  },
+  {
+   "no": 250,
+   "why": "无月将"
+  },
+  {
+   "no": 251,
+   "why": "月将与月建不合"
+  },
+  {
+   "no": 253,
+   "why": "无年"
+  },
+  {
+   "no": 257,
+   "why": "无日干支"
+  },
+  {
+   "no": 259,
+   "why": "月将与月建不合"
+  },
+  {
+   "no": 260,
+   "why": "无日干支"
+  },
+  {
+   "no": "261",
+   "why": "无年"
+  },
+  {
+   "no": "262",
+   "why": "无年"
+  },
+  {
+   "no": 265,
+   "why": "无年"
+  },
+  {
+   "no": 267,
+   "why": "月将与月建不合"
+  },
+  {
+   "no": "268",
+   "why": "无年"
+  },
+  {
+   "no": "269",
+   "why": "无月"
+  },
+  {
+   "no": 270,
+   "why": "无年"
+  },
+  {
+   "no": 273,
+   "why": "月将与月建不合"
+  },
+  {
+   "no": 282,
+   "why": "无年"
+  },
+  {
+   "no": "285",
+   "why": "无年"
+  },
+  {
+   "no": "289",
+   "why": "无年"
+  },
+  {
+   "no": 291,
+   "why": "无月将"
+  },
+  {
+   "no": 293,
+   "why": "无年"
+  },
+  {
+   "no": "295",
+   "why": "无月将"
+  },
+  {
+   "no": "297",
+   "why": "无月"
+  },
+  {
+   "no": "298",
+   "why": "无月"
+  },
+  {
+   "no": 299,
+   "why": "无月"
+  },
+  {
+   "no": 303,
+   "why": "无月"
+  },
+  {
+   "no": "304",
+   "why": "月将与月建不合"
+  },
+  {
+   "no": "307",
+   "why": "无月将"
+  },
+  {
+   "no": 308,
+   "why": "月将与月建不合"
+  },
+  {
+   "no": 309,
+   "why": "无年"
+  },
+  {
+   "no": 310,
+   "why": "无月"
+  },
+  {
+   "no": "314",
+   "why": "无年"
+  },
+  {
+   "no": 315,
+   "why": "无年"
+  },
+  {
+   "no": 321,
+   "why": "无年"
+  },
+  {
+   "no": "323",
+   "why": "无月"
+  },
+  {
+   "no": 325,
+   "why": "无年"
+  },
+  {
+   "no": 326,
+   "why": "无年"
+  },
+  {
+   "no": 328,
+   "why": "无月"
+  },
+  {
+   "no": 334,
+   "why": "无年"
+  },
+  {
+   "no": "342",
+   "why": "无年"
+  },
+  {
+   "no": 345,
+   "why": "月将与月建不合"
+  },
+  {
+   "no": 346,
+   "why": "无日干支"
+  },
+  {
+   "no": "347",
+   "why": "月将与月建不合"
+  },
+  {
+   "no": 348,
+   "why": "月将与月建不合"
+  },
+  {
+   "no": "349",
+   "why": "无月"
+  },
+  {
+   "no": "352",
+   "why": "无月"
+  },
+  {
+   "no": 353,
+   "why": "无年"
+  },
+  {
+   "no": "357",
+   "why": "无月将"
+  },
+  {
+   "no": 358,
+   "why": "重复占例"
+  },
+  {
+   "no": 361,
+   "why": "无年"
+  },
+  {
+   "no": 368,
+   "why": "无日干支"
+  },
+  {
+   "no": "371",
+   "why": "无月将"
+  },
+  {
+   "no": 374,
+   "why": "无月将"
+  },
+  {
+   "no": 376,
+   "why": "无月"
+  },
+  {
+   "no": "379",
+   "why": "无月"
+  },
+  {
+   "no": 380,
+   "why": "无年"
+  },
+  {
+   "no": 382,
+   "why": "月将与月建不合"
+  },
+  {
+   "no": "385",
+   "why": "无月"
+  },
+  {
+   "no": "387",
+   "why": "月将与月建不合"
+  },
+  {
+   "no": "389",
+   "why": "无年"
+  },
+  {
+   "no": "392",
+   "why": "月将与月建不合"
+  },
+  {
+   "no": 393,
+   "why": "无月将"
+  },
+  {
+   "no": 394,
+   "why": "月将与月建不合"
+  },
+  {
+   "no": "396",
+   "why": "无年"
+  },
+  {
+   "no": "397",
+   "why": "月将与月建不合"
+  },
+  {
+   "no": "398",
+   "why": "无月"
+  },
+  {
+   "no": "401",
+   "why": "月将与月建不合"
+  },
+  {
+   "no": 403,
+   "why": "无月"
+  },
+  {
+   "no": 404,
+   "why": "无年"
+  },
+  {
+   "no": 407,
+   "why": "无月"
+  },
+  {
+   "no": 410,
+   "why": "无年"
+  },
+  {
+   "no": 412,
+   "why": "月将与月建不合"
+  },
+  {
+   "no": 413,
+   "why": "无月"
+  },
+  {
+   "no": 4166,
+   "why": "无月将"
+  },
+  {
+   "no": 419,
+   "why": "无月"
+  }
+ ]
+}

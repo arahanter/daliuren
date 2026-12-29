@@ -1,0 +1,31 @@
+Documentation, prompt files and generated data — CC BY 4.0
+=========================================================
+
+Copyright (c) 2026 arahanter
+
+The documentation (README*.md, NOTICE.md, daliuren-bifa/docs/, VERSION.md), the
+V10.3 prompt (大六壬提示词V10.3.md and its copies under 提示词存档/ and
+daliuren-bifa/skill/), and the generated data in this repository — the rule
+base (bifa_rules.json, data/*.json), indexes and corpora (out/*.json, out/*.jsonl,
+cases/), and the build tooling outputs — are licensed under the Creative Commons
+Attribution 4.0 International License (CC BY 4.0).
+
+You are free to:
+  - Share — copy and redistribute the material in any medium or format
+  - Adapt — remix, transform, and build upon the material for any purpose,
+    even commercially
+
+Under the following terms:
+  - Attribution — You must give appropriate credit ("arahanter / daliuren",
+    https://github.com/arahanter/daliuren), provide a link to the license, and
+    indicate if changes were made.
+  - No additional restrictions — You may not apply legal terms or technological
+    measures that legally restrict others from doing anything the license permits.
+  - No warranties — The license is provided "as is", without warranties of any kind.
+
+Full license text: https://creativecommons.org/licenses/by/4.0/legalcode
+
+NOTE: This license covers only the original work of this repository. Third-party
+texts (the classical volumes and the modern commentaries under 古籍/) are NOT
+re-licensed by this file — see NOTICE.md. Code files (*.py, *.ps1, etc.) are
+licensed under the MIT License (see LICENSE).

@@ -1,0 +1,234 @@
+{
+ "cases": 567,
+ "occ_all": 1338,
+ "miss_all": 190,
+ "rate_all": 0.858,
+ "occ_structural": 967,
+ "miss_structural": 27,
+ "rate_structural": 0.9721,
+ "unknown_names": [],
+ "by_dep": {
+  "alias": {
+   "names": 6,
+   "occ": 130,
+   "miss": 75
+  },
+  "needs_hour": {
+   "names": 1,
+   "occ": 24,
+   "miss": 19
+  },
+  "needs_month": {
+   "names": 3,
+   "occ": 20,
+   "miss": 20
+  },
+  "needs_nianming": {
+   "names": 1,
+   "occ": 35,
+   "miss": 25
+  },
+  "quyong": {
+   "names": 1,
+   "occ": 59,
+   "miss": 11
+  },
+  "shensha": {
+   "names": 3,
+   "occ": 103,
+   "miss": 13
+  },
+  "structural": {
+   "names": 22,
+   "occ": 967,
+   "miss": 27
+  }
+ },
+ "per_name": {
+  "励德": {
+   "dep": "alias",
+   "count": 81,
+   "miss": 27
+  },
+  "龙战": {
+   "dep": "needs_nianming",
+   "count": 35,
+   "miss": 25
+  },
+  "天网": {
+   "dep": "needs_hour",
+   "count": 24,
+   "miss": 19
+  },
+  "淫泆": {
+   "dep": "alias",
+   "count": 15,
+   "miss": 15
+  },
+  "天狱": {
+   "dep": "needs_month",
+   "count": 13,
+   "miss": 13
+  },
+  "九丑": {
+   "dep": "alias",
+   "count": 13,
+   "miss": 12
+  },
+  "涉害": {
+   "dep": "quyong",
+   "count": 59,
+   "miss": 11
+  },
+  "赘婿": {
+   "dep": "alias",
+   "count": 9,
+   "miss": 9
+  },
+  "轩盖": {
+   "dep": "alias",
+   "count": 8,
+   "miss": 8
+  },
+  "芜淫": {
+   "dep": "structural",
+   "count": 20,
+   "miss": 7
+  },
+  "三阳": {
+   "dep": "needs_month",
+   "count": 6,
+   "miss": 6
+  },
+  "闭口": {
+   "dep": "shensha",
+   "count": 89,
+   "miss": 5
+  },
+  "游子": {
+   "dep": "shensha",
+   "count": 11,
+   "miss": 5
+  },
+  "重审": {
+   "dep": "structural",
+   "count": 187,
+   "miss": 4
+  },
+  "铸印": {
+   "dep": "structural",
+   "count": 17,
+   "miss": 4
+  },
+  "知一": {
+   "dep": "structural",
+   "count": 61,
+   "miss": 4
+  },
+  "富贵": {
+   "dep": "alias",
+   "count": 4,
+   "miss": 4
+  },
+  "三奇": {
+   "dep": "structural",
+   "count": 48,
+   "miss": 3
+  },
+  "元首": {
+   "dep": "structural",
+   "count": 89,
+   "miss": 3
+  },
+  "官爵": {
+   "dep": "shensha",
+   "count": 3,
+   "miss": 3
+  },
+  "斫轮": {
+   "dep": "structural",
+   "count": 12,
+   "miss": 1
+  },
+  "度厄": {
+   "dep": "structural",
+   "count": 17,
+   "miss": 1
+  },
+  "魄化": {
+   "dep": "needs_month",
+   "count": 1,
+   "miss": 1
+  },
+  "斩关": {
+   "dep": "structural",
+   "count": 119,
+   "miss": 0
+  },
+  "伏吟": {
+   "dep": "structural",
+   "count": 55,
+   "miss": 0
+  },
+  "连珠": {
+   "dep": "structural",
+   "count": 79,
+   "miss": 0
+  },
+  "返吟": {
+   "dep": "structural",
+   "count": 47,
+   "miss": 0
+  },
+  "昴星": {
+   "dep": "structural",
+   "count": 13,
+   "miss": 0
+  },
+  "元胎": {
+   "dep": "structural",
+   "count": 109,
+   "miss": 0
+  },
+  "三交": {
+   "dep": "structural",
+   "count": 32,
+   "miss": 0
+  },
+  "六仪": {
+   "dep": "structural",
+   "count": 34,
+   "miss": 0
+  },
+  "解离": {
+   "dep": "structural",
+   "count": 11,
+   "miss": 0
+  },
+  "无禄绝嗣": {
+   "dep": "structural",
+   "count": 3,
+   "miss": 0
+  },
+  "稼穑": {
+   "dep": "structural",
+   "count": 9,
+   "miss": 0
+  },
+  "八专": {
+   "dep": "structural",
+   "count": 2,
+   "miss": 0
+  },
+  "引从": {
+   "dep": "structural",
+   "count": 2,
+   "miss": 0
+  },
+  "间传": {
+   "dep": "structural",
+   "count": 1,
+   "miss": 0
+  }
+ }
+}

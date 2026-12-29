@@ -1,0 +1,833 @@
+[
+ {
+  "day": "丁卯日",
+  "seq": "三",
+  "book_trio": [
+   "丑",
+   "亥",
+   "酉"
+  ],
+  "keming": [
+   "涉害"
+  ],
+  "line": 2376,
+  "anchor": "初传丑加卯",
+  "offset": 10,
+  "yuejiang": "丑",
+  "engine_trio": [
+   "亥",
+   "酉",
+   "未"
+  ],
+  "engine_men": "涉害：亥受克6重最深",
+  "verdict": "取用异",
+  "note": "原文称 丑 发用（初传丑加卯），引擎按九宗门取 亥（涉害：亥受克6重最深）"
+ },
+ {
+  "day": "丁卯日",
+  "seq": "九",
+  "book_trio": [
+   "未",
+   "亥",
+   "卯"
+  ],
+  "keming": [
+   "重审"
+  ],
+  "line": 2728,
+  "anchor": "亥加未",
+  "offset": 4,
+  "yuejiang": "未",
+  "engine_trio": [
+   "亥",
+   "卯",
+   "未"
+  ],
+  "engine_men": "涉害：亥受克3重最深",
+  "verdict": "取用异",
+  "note": "原文称 未 发用（亥加未），引擎按九宗门取 亥（涉害：亥受克3重最深）"
+ },
+ {
+  "day": "戊辰日",
+  "seq": "七",
+  "book_trio": [
+   "巳",
+   "亥",
+   "巳"
+  ],
+  "keming": [
+   "返吟"
+  ],
+  "line": 3302,
+  "anchor": null,
+  "offset": null,
+  "yuejiang": null,
+  "engine_trio": null,
+  "engine_men": null,
+  "verdict": "no_anchor",
+  "note": "原文无「X加Y」「X临Y」字样，盘不可由文意钉定"
+ },
+ {
+  "day": "庚午日",
+  "seq": "五",
+  "book_trio": [
+   "戌",
+   "午",
+   "寅"
+  ],
+  "keming": [
+   "涉害"
+  ],
+  "line": 4504,
+  "anchor": "戌加寅",
+  "offset": 8,
+  "yuejiang": "亥",
+  "engine_trio": [
+   "子",
+   "申",
+   "辰"
+  ],
+  "engine_men": "涉害：子受克5重最深",
+  "verdict": "取用异",
+  "note": "原文称 戌 发用（戌加寅），引擎按九宗门取 子（涉害：子受克5重最深）"
+ },
+ {
+  "day": "癸酉日",
+  "seq": "六",
+  "book_trio": [
+   "卯",
+   "戌",
+   "巳"
+  ],
+  "keming": [
+   "重审"
+  ],
+  "line": 6420,
+  "anchor": "卯临申",
+  "offset": 7,
+  "yuejiang": "戌",
+  "engine_trio": [
+   "亥",
+   "午",
+   "丑"
+  ],
+  "engine_men": "涉害：亥受克5重最深",
+  "verdict": "取用异",
+  "note": "原文称 卯 发用（卯临申），引擎按九宗门取 亥（涉害：亥受克5重最深）"
+ },
+ {
+  "day": "甲戌日",
+  "seq": "五",
+  "book_trio": [
+   "戌",
+   "寅",
+   "巳"
+  ],
+  "keming": [
+   "赘婿",
+   "重审"
+  ],
+  "line": 7020,
+  "anchor": "戌加寅",
+  "offset": 8,
+  "yuejiang": "亥",
+  "engine_trio": [
+   "戌",
+   "午",
+   "寅"
+  ],
+  "engine_men": "重审（下贼上）",
+  "verdict": "初传同中末异",
+  "note": "初传同为 戌；书中末 寅巳，引擎中末 午寅"
+ },
+ {
+  "day": "丙子日",
+  "seq": "四",
+  "book_trio": [
+   "午",
+   "卯",
+   "未"
+  ],
+  "keming": [
+   "元首",
+   "三交"
+  ],
+  "line": 8216,
+  "anchor": null,
+  "offset": null,
+  "yuejiang": null,
+  "engine_trio": null,
+  "engine_men": null,
+  "verdict": "no_anchor",
+  "note": "原文无「X加Y」「X临Y」字样，盘不可由文意钉定"
+ },
+ {
+  "day": "丁丑日",
+  "seq": "四",
+  "book_trio": [
+   "辰",
+   "戌",
+   "未"
+  ],
+  "keming": [
+   "昴星"
+  ],
+  "line": 8874,
+  "anchor": null,
+  "offset": null,
+  "yuejiang": null,
+  "engine_trio": null,
+  "engine_men": null,
+  "verdict": "no_anchor",
+  "note": "原文无「X加Y」「X临Y」字样，盘不可由文意钉定"
+ },
+ {
+  "day": "己卯日",
+  "seq": "三",
+  "book_trio": [
+   "丑",
+   "亥",
+   "酉"
+  ],
+  "keming": [
+   "重审",
+   "间传"
+  ],
+  "line": 10060,
+  "anchor": "未加酉",
+  "offset": 10,
+  "yuejiang": "丑",
+  "engine_trio": [
+   "亥",
+   "酉",
+   "未"
+  ],
+  "engine_men": "涉害：亥受克6重最深",
+  "verdict": "取用异",
+  "note": "原文称 丑 发用（未加酉），引擎按九宗门取 亥（涉害：亥受克6重最深）"
+ },
+ {
+  "day": "庚辰日",
+  "seq": "八",
+  "book_trio": [
+   "未",
+   "寅",
+   "丑"
+  ],
+  "keming": [
+   "重审"
+  ],
+  "line": 11002,
+  "anchor": "寅加酉",
+  "offset": 5,
+  "yuejiang": "申",
+  "engine_trio": [
+   "寅",
+   "未",
+   "子"
+  ],
+  "engine_men": "重审（下贼上）",
+  "verdict": "取用异",
+  "note": "原文称 未 发用（寅加酉），引擎按九宗门取 寅（重审（下贼上））"
+ },
+ {
+  "day": "癸未日",
+  "seq": "一",
+  "book_trio": [
+   "丑",
+   "未",
+   "亥"
+  ],
+  "keming": [
+   "伏吟"
+  ],
+  "line": 12574,
+  "anchor": null,
+  "offset": null,
+  "yuejiang": null,
+  "engine_trio": null,
+  "engine_men": null,
+  "verdict": "no_anchor",
+  "note": "原文无「X加Y」「X临Y」字样，盘不可由文意钉定"
+ },
+ {
+  "day": "癸未日",
+  "seq": "五",
+  "book_trio": [
+   "丑",
+   "巳",
+   "酉"
+  ],
+  "keming": [
+   "涉害"
+  ],
+  "line": 12768,
+  "anchor": null,
+  "offset": null,
+  "yuejiang": null,
+  "engine_trio": null,
+  "engine_men": null,
+  "verdict": "no_anchor",
+  "note": "原文无「X加Y」「X临Y」字样，盘不可由文意钉定"
+ },
+ {
+  "day": "甲申日",
+  "seq": "五",
+  "book_trio": [
+   "戌",
+   "午",
+   "寅"
+  ],
+  "keming": [],
+  "line": 13154,
+  "anchor": "寅加午",
+  "offset": 8,
+  "yuejiang": "亥",
+  "engine_trio": [
+   "子",
+   "申",
+   "辰"
+  ],
+  "engine_men": "涉害：子受克5重最深",
+  "verdict": "取用异",
+  "note": "原文称 戌 发用（寅加午），引擎按九宗门取 子（涉害：子受克5重最深）"
+ },
+ {
+  "day": "己丑日",
+  "seq": "一",
+  "book_trio": [
+   "丑",
+   "戌",
+   "亥"
+  ],
+  "keming": [
+   "伏吟"
+  ],
+  "line": 16132,
+  "anchor": null,
+  "offset": null,
+  "yuejiang": null,
+  "engine_trio": null,
+  "engine_men": null,
+  "verdict": "no_anchor",
+  "note": "原文无「X加Y」「X临Y」字样，盘不可由文意钉定"
+ },
+ {
+  "day": "己丑日",
+  "seq": "五",
+  "book_trio": [
+   "巳",
+   "酉",
+   "巳"
+  ],
+  "keming": [],
+  "line": 16340,
+  "anchor": null,
+  "offset": null,
+  "yuejiang": null,
+  "engine_trio": null,
+  "engine_men": null,
+  "verdict": "no_anchor",
+  "note": "原文无「X加Y」「X临Y」字样，盘不可由文意钉定"
+ },
+ {
+  "day": "庚寅日",
+  "seq": "五",
+  "book_trio": [
+   "戌",
+   "午",
+   "寅"
+  ],
+  "keming": [
+   "涉害"
+  ],
+  "line": 16980,
+  "anchor": "午加戌",
+  "offset": 8,
+  "yuejiang": "亥",
+  "engine_trio": [
+   "子",
+   "申",
+   "辰"
+  ],
+  "engine_men": "涉害：子受克5重最深",
+  "verdict": "取用异",
+  "note": "原文称 戌 发用（午加戌），引擎按九宗门取 子（涉害：子受克5重最深）"
+ },
+ {
+  "day": "癸巳日",
+  "seq": "五",
+  "book_trio": [
+   "巳",
+   "酉",
+   "巳"
+  ],
+  "keming": [
+   "元首"
+  ],
+  "line": 18914,
+  "anchor": null,
+  "offset": null,
+  "yuejiang": null,
+  "engine_trio": null,
+  "engine_men": null,
+  "verdict": "no_anchor",
+  "note": "原文无「X加Y」「X临Y」字样，盘不可由文意钉定"
+ },
+ {
+  "day": "丙申日",
+  "seq": "十一",
+  "book_trio": [
+   "寅",
+   "辰",
+   "未"
+  ],
+  "keming": [
+   "斩关",
+   "重审"
+  ],
+  "line": 21196,
+  "anchor": "子加戌",
+  "offset": 2,
+  "yuejiang": "巳",
+  "engine_trio": [
+   "子",
+   "寅",
+   "辰"
+  ],
+  "engine_men": "重审（下贼上）",
+  "verdict": "取用异",
+  "note": "原文称 寅 发用（子加戌），引擎按九宗门取 子（重审（下贼上））"
+ },
+ {
+  "day": "丁酉日",
+  "seq": "四",
+  "book_trio": [
+   "午",
+   "卯",
+   "未"
+  ],
+  "keming": [
+   "元首",
+   "三交"
+  ],
+  "line": 21444,
+  "anchor": null,
+  "offset": null,
+  "yuejiang": null,
+  "engine_trio": null,
+  "engine_men": null,
+  "verdict": "no_anchor",
+  "note": "原文无「X加Y」「X临Y」字样，盘不可由文意钉定"
+ },
+ {
+  "day": "丁酉日",
+  "seq": "八",
+  "book_trio": [
+   "未",
+   "子",
+   "丑"
+  ],
+  "keming": [
+   "涉害"
+  ],
+  "line": 21644,
+  "anchor": "未加寅",
+  "offset": 5,
+  "yuejiang": "申",
+  "engine_trio": [
+   "未",
+   "子",
+   "巳"
+  ],
+  "engine_men": "涉害：未受克4重最深",
+  "verdict": "初传同中末异",
+  "note": "初传同为 未；书中末 子丑，引擎中末 子巳"
+ },
+ {
+  "day": "戊戌日",
+  "seq": "七",
+  "book_trio": [
+   "巳",
+   "亥",
+   "巳"
+  ],
+  "keming": [
+   "返吟",
+   "元胎"
+  ],
+  "line": 22252,
+  "anchor": null,
+  "offset": null,
+  "yuejiang": null,
+  "engine_trio": null,
+  "engine_men": null,
+  "verdict": "no_anchor",
+  "note": "原文无「X加Y」「X临Y」字样，盘不可由文意钉定"
+ },
+ {
+  "day": "己亥日",
+  "seq": "五",
+  "book_trio": [
+   "未",
+   "亥",
+   "巳"
+  ],
+  "keming": [
+   "涉害"
+  ],
+  "line": 22776,
+  "anchor": "未加亥",
+  "offset": 8,
+  "yuejiang": "亥",
+  "engine_trio": [
+   "未",
+   "卯",
+   "亥"
+  ],
+  "engine_men": "涉害见机：未临孟",
+  "verdict": "初传同中末异",
+  "note": "初传同为 未；书中末 亥巳，引擎中末 卯亥"
+ },
+ {
+  "day": "己亥日",
+  "seq": "八",
+  "book_trio": [
+   "巳",
+   "戌",
+   "丑"
+  ],
+  "keming": [
+   "知一",
+   "铸印"
+  ],
+  "line": 22940,
+  "anchor": "初传巳加子",
+  "offset": 5,
+  "yuejiang": "申",
+  "engine_trio": [
+   "巳",
+   "戌",
+   "卯"
+  ],
+  "engine_men": "比用：多处贼克，取与日干同阴阳之巳",
+  "verdict": "初传同中末异",
+  "note": "初传同为 巳；书中末 戌丑，引擎中末 戌卯"
+ },
+ {
+  "day": "壬寅日",
+  "seq": "四",
+  "book_trio": [
+   "寅",
+   "亥",
+   "未"
+  ],
+  "keming": [
+   "元首",
+   "元胎"
+  ],
+  "line": 24638,
+  "anchor": null,
+  "offset": null,
+  "yuejiang": null,
+  "engine_trio": null,
+  "engine_men": null,
+  "verdict": "no_anchor",
+  "note": "原文无「X加Y」「X临Y」字样，盘不可由文意钉定"
+ },
+ {
+  "day": "癸卯日",
+  "seq": "三",
+  "book_trio": [
+   "丑",
+   "亥",
+   "酉"
+  ],
+  "keming": [
+   "涉害"
+  ],
+  "line": 25276,
+  "anchor": "酉加亥",
+  "offset": 10,
+  "yuejiang": "丑",
+  "engine_trio": [
+   "亥",
+   "酉",
+   "未"
+  ],
+  "engine_men": "涉害：亥受克6重最深",
+  "verdict": "取用异",
+  "note": "原文称 丑 发用（酉加亥），引擎按九宗门取 亥（涉害：亥受克6重最深）"
+ },
+ {
+  "day": "甲辰日",
+  "seq": "五",
+  "book_trio": [
+   "戌",
+   "午",
+   "寅"
+  ],
+  "keming": [
+   "斩关",
+   "涉害"
+  ],
+  "line": 26014,
+  "anchor": "戌加寅",
+  "offset": 8,
+  "yuejiang": "亥",
+  "engine_trio": [
+   "子",
+   "申",
+   "辰"
+  ],
+  "engine_men": "涉害：子受克5重最深",
+  "verdict": "取用异",
+  "note": "原文称 戌 发用（戌加寅），引擎按九宗门取 子（涉害：子受克5重最深）"
+ },
+ {
+  "day": "甲辰日",
+  "seq": "八",
+  "book_trio": [
+   "寅",
+   "未",
+   "子"
+  ],
+  "keming": [
+   "涉害"
+  ],
+  "line": 26164,
+  "anchor": null,
+  "offset": null,
+  "yuejiang": null,
+  "engine_trio": null,
+  "engine_men": null,
+  "verdict": "no_anchor",
+  "note": "原文无「X加Y」「X临Y」字样，盘不可由文意钉定"
+ },
+ {
+  "day": "乙巳日",
+  "seq": "二",
+  "book_trio": [
+   "辰",
+   "卯",
+   "寅"
+  ],
+  "keming": [
+   "斩关",
+   "连珠"
+  ],
+  "line": 26474,
+  "anchor": "卯加辰",
+  "offset": 11,
+  "yuejiang": "寅",
+  "engine_trio": [
+   "卯",
+   "寅",
+   "丑"
+  ],
+  "engine_men": "元首（上克下）",
+  "verdict": "取用异",
+  "note": "原文称 辰 发用（卯加辰），引擎按九宗门取 卯（元首（上克下））"
+ },
+ {
+  "day": "丙午日",
+  "seq": "八",
+  "book_trio": [
+   "辰",
+   "寅",
+   "丑"
+  ],
+  "keming": [
+   "斩关",
+   "知一",
+   "六仪"
+  ],
+  "line": 27372,
+  "anchor": null,
+  "offset": null,
+  "yuejiang": null,
+  "engine_trio": null,
+  "engine_men": null,
+  "verdict": "no_anchor",
+  "note": "原文无「X加Y」「X临Y」字样，盘不可由文意钉定"
+ },
+ {
+  "day": "丙午日",
+  "seq": "十二",
+  "book_trio": [
+   "酉",
+   "申",
+   "戌"
+  ],
+  "keming": [
+   "连珠"
+  ],
+  "line": 27586,
+  "anchor": "酉加申",
+  "offset": 1,
+  "yuejiang": "辰",
+  "engine_trio": [
+   "申",
+   "酉",
+   "戌"
+  ],
+  "engine_men": "遥克·弹射：申遥克日干",
+  "verdict": "取用异",
+  "note": "原文称 酉 发用（酉加申），引擎按九宗门取 申（遥克·弹射：申遥克日干）"
+ },
+ {
+  "day": "丁未日",
+  "seq": "四",
+  "book_trio": [
+   "亥",
+   "辰",
+   "未"
+  ],
+  "keming": [
+   "斩关",
+   "八专",
+   "芜淫"
+  ],
+  "line": 27786,
+  "anchor": "亥加寅",
+  "offset": 9,
+  "yuejiang": "子",
+  "engine_trio": [
+   "亥",
+   "辰",
+   "辰"
+  ],
+  "engine_men": "八专阴日：自第四课上神连本位逆数三位；中末俱取干上",
+  "verdict": "初传同中末异",
+  "note": "初传同为 亥；书中末 辰未，引擎中末 辰辰"
+ },
+ {
+  "day": "癸丑日",
+  "seq": "五",
+  "book_trio": [
+   "巳",
+   "丑",
+   "巳"
+  ],
+  "keming": [
+   "元首"
+  ],
+  "line": 31446,
+  "anchor": null,
+  "offset": null,
+  "yuejiang": null,
+  "engine_trio": null,
+  "engine_men": null,
+  "verdict": "no_anchor",
+  "note": "原文无「X加Y」「X临Y」字样，盘不可由文意钉定"
+ },
+ {
+  "day": "甲寅日",
+  "seq": "四",
+  "book_trio": [
+   "丑",
+   "亥",
+   "未"
+  ],
+  "keming": [],
+  "line": 32010,
+  "anchor": "亥加寅",
+  "offset": 9,
+  "yuejiang": "子",
+  "engine_trio": [
+   "申",
+   "巳",
+   "寅"
+  ],
+  "engine_men": "遥克·蒿矢：申遥克日干",
+  "verdict": "取用异",
+  "note": "原文称 丑 发用（亥加寅），引擎按九宗门取 申（遥克·蒿矢：申遥克日干）"
+ },
+ {
+  "day": "乙卯日",
+  "seq": "三",
+  "book_trio": [
+   "酉",
+   "丑",
+   "酉"
+  ],
+  "keming": [
+   "涉害",
+   "九丑"
+  ],
+  "line": 32620,
+  "anchor": "丑加卯",
+  "offset": 10,
+  "yuejiang": "丑",
+  "engine_trio": [
+   "亥",
+   "酉",
+   "未"
+  ],
+  "engine_men": "涉害：亥受克6重最深",
+  "verdict": "取用异",
+  "note": "原文称 酉 发用（丑加卯），引擎按九宗门取 亥（涉害：亥受克6重最深）"
+ },
+ {
+  "day": "乙卯日",
+  "seq": "九",
+  "book_trio": [
+   "未",
+   "亥",
+   "卯"
+  ],
+  "keming": [
+   "涉害"
+  ],
+  "line": 32932,
+  "anchor": null,
+  "offset": null,
+  "yuejiang": null,
+  "engine_trio": null,
+  "engine_men": null,
+  "verdict": "no_anchor",
+  "note": "原文无「X加Y」「X临Y」字样，盘不可由文意钉定"
+ },
+ {
+  "day": "己未日",
+  "seq": "四",
+  "book_trio": [
+   "亥",
+   "辰",
+   "未"
+  ],
+  "keming": [
+   "八专",
+   "芜淫"
+  ],
+  "line": 35080,
+  "anchor": null,
+  "offset": null,
+  "yuejiang": null,
+  "engine_trio": null,
+  "engine_men": null,
+  "verdict": "no_anchor",
+  "note": "原文无「X加Y」「X临Y」字样，盘不可由文意钉定"
+ },
+ {
+  "day": "庚申日",
+  "seq": "四",
+  "book_trio": [
+   "巳",
+   "亥",
+   "未"
+  ],
+  "keming": [
+   "元首",
+   "元胎"
+  ],
+  "line": 35658,
+  "anchor": null,
+  "offset": null,
+  "yuejiang": null,
+  "engine_trio": null,
+  "engine_men": null,
+  "verdict": "no_anchor",
+  "note": "原文无「X加Y」「X临Y」字样，盘不可由文意钉定"
+ }
+]

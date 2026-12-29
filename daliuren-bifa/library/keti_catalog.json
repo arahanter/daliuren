@@ -1,0 +1,887 @@
+{
+ "generated_from": "library/units/大六壬集应钤.jsonl 课名统计 + 六壬大全卷七~十课经标题",
+ "lessons": 720,
+ "distinct_raw_names": 221,
+ "entries": [
+  {
+   "name": "重审",
+   "aliases": [],
+   "count_jiyingqian": 213,
+   "status": "auto",
+   "engine": "classify_ke",
+   "criterion": "下贼上唯一",
+   "source": "pan.py:799",
+   "group": "一课体"
+  },
+  {
+   "name": "元首",
+   "aliases": [],
+   "count_jiyingqian": 115,
+   "status": "auto",
+   "engine": "classify_ke",
+   "criterion": "上克下唯一",
+   "source": "pan.py:801",
+   "group": "一课体"
+  },
+  {
+   "name": "连珠",
+   "aliases": [
+    "连茹",
+    "进茹",
+    "退茹",
+    "逆茹"
+   ],
+   "count_jiyingqian": 91,
+   "status": "auto",
+   "engine": "detect_keti 连茹/退茹",
+   "criterion": "三传相连如贯珠（顺/逆）",
+   "source": "pan.py:730",
+   "group": "一课体"
+  },
+  {
+   "name": "蒿矢",
+   "aliases": [
+    "蒿矢"
+   ],
+   "count_jiyingqian": 80,
+   "status": "partial",
+   "engine": "classify_ke 归入遥克",
+   "criterion": "遥克之上克日者为蒿矢",
+   "source": "大全卷七 L7507",
+   "group": "一课体"
+  },
+  {
+   "name": "涉害",
+   "aliases": [
+    "见机",
+    "涉三渊"
+   ],
+   "count_jiyingqian": 76,
+   "status": "auto",
+   "engine": "classify_ke + qichuan._shihai",
+   "criterion": "多克不比，取涉害深者",
+   "source": "pan.py:808 / qichuan.py:75",
+   "group": "一课体"
+  },
+  {
+   "name": "知一",
+   "aliases": [
+    "比用"
+   ],
+   "count_jiyingqian": 73,
+   "status": "auto",
+   "engine": "classify_ke(比用)",
+   "criterion": "多克而取与日干比和者",
+   "source": "pan.py:805",
+   "group": "一课体"
+  },
+  {
+   "name": "伏吟",
+   "aliases": [
+    "自信",
+    "自任"
+   ],
+   "count_jiyingqian": 65,
+   "status": "auto",
+   "engine": "is_fuyin + 有克/自任/自信",
+   "criterion": "月将加时与地盘同位",
+   "source": "pan.py:773",
+   "group": "一课体"
+  },
+  {
+   "name": "元胎",
+   "aliases": [
+    "玄胎",
+    "生玄胎",
+    "病玄胎"
+   ],
+   "count_jiyingqian": 61,
+   "status": "absent",
+   "engine": "-",
+   "criterion": "孟神发用、三传皆四孟",
+   "source": "大全卷九 L11990",
+   "group": "一课体"
+  },
+  {
+   "name": "返吟",
+   "aliases": [
+    "反吟",
+    "无依"
+   ],
+   "count_jiyingqian": 59,
+   "status": "auto",
+   "engine": "is_fanyin",
+   "criterion": "月将加时与地盘相冲",
+   "source": "pan.py:722",
+   "group": "一课体"
+  },
+  {
+   "name": "斩关",
+   "aliases": [],
+   "count_jiyingqian": 57,
+   "status": "absent",
+   "engine": "-",
+   "criterion": "魁罡（戌辰）加日辰发用",
+   "source": "大全卷七 L9186",
+   "group": "一课体"
+  },
+  {
+   "name": "间传",
+   "aliases": [
+    "杜塞"
+   ],
+   "count_jiyingqian": 55,
+   "status": "absent",
+   "engine": "-",
+   "criterion": "间位作三传（顺间/逆间）",
+   "source": "大全卷九 L12118",
+   "group": "一课体"
+  },
+  {
+   "name": "曲直",
+   "aliases": [
+    "稼稍"
+   ],
+   "count_jiyingqian": 36,
+   "status": "partial",
+   "engine": "三合局标签缺正名",
+   "criterion": "三传亥卯未木局",
+   "source": "大全卷九 L11803",
+   "group": "一课体"
+  },
+  {
+   "name": "从革",
+   "aliases": [],
+   "count_jiyingqian": 33,
+   "status": "partial",
+   "engine": "三合局标签缺正名",
+   "criterion": "三传巳酉丑金局",
+   "source": "大全卷九 L11803",
+   "group": "一课体"
+  },
+  {
+   "name": "四绝",
+   "aliases": [],
+   "count_jiyingqian": 30,
+   "status": "unknown",
+   "engine": "-",
+   "criterion": "集应钤课体名，课经未立专章，待核",
+   "source": "集应钤课名",
+   "group": "一课体"
+  },
+  {
+   "name": "弹射",
+   "aliases": [],
+   "count_jiyingqian": 24,
+   "status": "partial",
+   "engine": "classify_ke 归入遥克",
+   "criterion": "遥克之日克上者为弹射",
+   "source": "大全卷七 L7507",
+   "group": "一课体"
+  },
+  {
+   "name": "三交",
+   "aliases": [],
+   "count_jiyingqian": 24,
+   "status": "absent",
+   "engine": "-",
+   "criterion": "孟仲季各临孟仲季（巳酉日辰加干等）",
+   "source": "大全卷八 L9608",
+   "group": "一课体"
+  },
+  {
+   "name": "稼穑",
+   "aliases": [
+    "稼稍",
+    "稼稿"
+   ],
+   "count_jiyingqian": 23,
+   "status": "partial",
+   "engine": "三合局标签缺正名",
+   "criterion": "三传辰戌丑未土局",
+   "source": "大全卷九 L11803",
+   "group": "一课体"
+  },
+  {
+   "name": "芜淫",
+   "aliases": [
+    "帷薄"
+   ],
+   "count_jiyingqian": 23,
+   "status": "absent",
+   "engine": "-",
+   "criterion": "日辰一位无别、上下相淫",
+   "source": "大全卷八 L9981",
+   "group": "一课体"
+  },
+  {
+   "name": "润下",
+   "aliases": [],
+   "count_jiyingqian": 21,
+   "status": "partial",
+   "engine": "三合局标签缺正名",
+   "criterion": "三传申子辰水局",
+   "source": "大全卷九 L11803",
+   "group": "一课体"
+  },
+  {
+   "name": "炎上",
+   "aliases": [],
+   "count_jiyingqian": 20,
+   "status": "partial",
+   "engine": "三合局标签缺正名",
+   "criterion": "三传寅午戌火局",
+   "source": "大全卷九 L11803",
+   "group": "一课体"
+  },
+  {
+   "name": "八专",
+   "aliases": [],
+   "count_jiyingqian": 17,
+   "status": "auto",
+   "engine": "is_bazhuan",
+   "criterion": "干支同位（甲寅癸丑等）",
+   "source": "pan.py:778",
+   "group": "一课体"
+  },
+  {
+   "name": "铸印",
+   "aliases": [
+    "铸印乘轩"
+   ],
+   "count_jiyingqian": 14,
+   "status": "absent",
+   "engine": "-",
+   "criterion": "戌加巳为中传（戌印巳炉）",
+   "source": "大全卷七 L8712",
+   "group": "一课体"
+  },
+  {
+   "name": "度厄",
+   "aliases": [
+    "长幼"
+   ],
+   "count_jiyingqian": 14,
+   "status": "absent",
+   "engine": "-",
+   "criterion": "四课三上克下或三下贼上",
+   "source": "大全卷八 L10238",
+   "group": "一课体"
+  },
+  {
+   "name": "昴星",
+   "aliases": [
+    "虎视",
+    "转蓬"
+   ],
+   "count_jiyingqian": 13,
+   "status": "auto",
+   "engine": "classify_ke",
+   "criterion": "无克无遥、四课备",
+   "source": "pan.py:794",
+   "group": "一课体"
+  },
+  {
+   "name": "励德",
+   "aliases": [
+    "悖戾",
+    "简傲"
+   ],
+   "count_jiyingqian": 12,
+   "status": "absent",
+   "engine": "-",
+   "criterion": "贵人临二八门（卯酉）",
+   "source": "大全。卷二 L2875",
+   "group": "一课体"
+  },
+  {
+   "name": "三奇",
+   "aliases": [],
+   "count_jiyingqian": 11,
+   "status": "absent",
+   "engine": "-",
+   "criterion": "三传见甲戊庚/乙丙丁/壬癸辛三奇",
+   "source": "大全卷七 L8312",
+   "group": "一课体"
+  },
+  {
+   "name": "斫轮",
+   "aliases": [],
+   "count_jiyingqian": 11,
+   "status": "absent",
+   "engine": "-",
+   "criterion": "卯加庚或加辛为用",
+   "source": "大全卷七 L8769",
+   "group": "一课体"
+  },
+  {
+   "name": "别责",
+   "aliases": [],
+   "count_jiyingqian": 10,
+   "status": "auto",
+   "engine": "classify_ke",
+   "criterion": "无克无遥、四课不备",
+   "source": "pan.py:795",
+   "group": "一课体"
+  },
+  {
+   "name": "六仪",
+   "aliases": [],
+   "count_jiyingqian": 10,
+   "status": "absent",
+   "engine": "-",
+   "criterion": "三传见旬仪（旬首六仪）",
+   "source": "大全卷七 L8404",
+   "group": "一课体"
+  },
+  {
+   "name": "九丑",
+   "aliases": [],
+   "count_jiyingqian": 10,
+   "status": "absent",
+   "engine": "-",
+   "criterion": "九丑日四仲时占，丑临日加四仲发用",
+   "source": "大全卷九 L11455",
+   "group": "一课体"
+  },
+  {
+   "name": "赘婿",
+   "aliases": [],
+   "count_jiyingqian": 6,
+   "status": "absent",
+   "engine": "-",
+   "criterion": "日干克辰又自加临为用",
+   "source": "大全卷八 L9770",
+   "group": "一课体"
+  },
+  {
+   "name": "登三天",
+   "aliases": [],
+   "count_jiyingqian": 6,
+   "status": "unknown",
+   "engine": "-",
+   "criterion": "集应钤课体名，待核",
+   "source": "集应钤课名",
+   "group": "一课体"
+  },
+  {
+   "name": "淫泆",
+   "aliases": [
+    "泆女",
+    "洗女"
+   ],
+   "count_jiyingqian": 5,
+   "status": "absent",
+   "engine": "-",
+   "criterion": "阴后玄六临卯酉",
+   "source": "大全卷八 L9906",
+   "group": "一课体"
+  },
+  {
+   "name": "无禄绝嗣",
+   "aliases": [
+    "无禄"
+   ],
+   "count_jiyingqian": 5,
+   "status": "absent",
+   "engine": "-",
+   "criterion": "四上俱克下",
+   "source": "大全卷八 L10300",
+   "group": "一课体"
+  },
+  {
+   "name": "龙战",
+   "aliases": [],
+   "count_jiyingqian": 5,
+   "status": "absent",
+   "engine": "-",
+   "criterion": "卯酉日占，卯酉为用，人年立卯酉",
+   "source": "大全卷八 L11185",
+   "group": "一课体"
+  },
+  {
+   "name": "四牡",
+   "aliases": [],
+   "count_jiyingqian": 5,
+   "status": "unknown",
+   "engine": "-",
+   "criterion": "集应钤课体名，待核",
+   "source": "集应钤课名",
+   "group": "一课体"
+  },
+  {
+   "name": "闭口",
+   "aliases": [],
+   "count_jiyingqian": 4,
+   "status": "absent",
+   "engine": "-",
+   "criterion": "旬尾加旬首发用（六甲旬尽）",
+   "source": "大全卷六 L7316",
+   "group": "一课体"
+  },
+  {
+   "name": "游子",
+   "aliases": [],
+   "count_jiyingqian": 4,
+   "status": "absent",
+   "engine": "-",
+   "criterion": "三传皆土，遇旬丁天马为用",
+   "source": "大全卷八 L9538",
+   "group": "一课体"
+  },
+  {
+   "name": "极阴",
+   "aliases": [],
+   "count_jiyingqian": 4,
+   "status": "unknown",
+   "engine": "-",
+   "criterion": "集应钤课体名，待核",
+   "source": "集应钤课名",
+   "group": "一课体"
+  },
+  {
+   "name": "狡童",
+   "aliases": [],
+   "count_jiyingqian": 3,
+   "status": "unknown",
+   "engine": "-",
+   "criterion": "集应钤课体名，待核",
+   "source": "集应钤课名",
+   "group": "一课体"
+  },
+  {
+   "name": "井栏射",
+   "aliases": [],
+   "count_jiyingqian": 3,
+   "status": "unknown",
+   "engine": "-",
+   "criterion": "集应钤课体名，待核",
+   "source": "集应钤课名",
+   "group": "一课体"
+  },
+  {
+   "name": "乱首",
+   "aliases": [],
+   "count_jiyingqian": 3,
+   "status": "unknown",
+   "engine": "-",
+   "criterion": "集应钤课体名，待核",
+   "source": "集应钤课名",
+   "group": "一课体"
+  },
+  {
+   "name": "四闭",
+   "aliases": [],
+   "count_jiyingqian": 3,
+   "status": "unknown",
+   "engine": "-",
+   "criterion": "集应钤课体名，待核",
+   "source": "集应钤课名",
+   "group": "一课体"
+  },
+  {
+   "name": "顾祖",
+   "aliases": [],
+   "count_jiyingqian": 2,
+   "status": "unknown",
+   "engine": "-",
+   "criterion": "集应钤课体名，待核",
+   "source": "集应钤课名",
+   "group": "一课体"
+  },
+  {
+   "name": "失友",
+   "aliases": [],
+   "count_jiyingqian": 2,
+   "status": "unknown",
+   "engine": "-",
+   "criterion": "集应钤课体名，待核",
+   "source": "集应钤课名",
+   "group": "一课体"
+  },
+  {
+   "name": "孤辰",
+   "aliases": [],
+   "count_jiyingqian": 2,
+   "status": "unknown",
+   "engine": "-",
+   "criterion": "神煞，非课体",
+   "source": "集应钤课名",
+   "group": "一课体"
+  },
+  {
+   "name": "寡宿",
+   "aliases": [],
+   "count_jiyingqian": 2,
+   "status": "unknown",
+   "engine": "-",
+   "criterion": "神煞，非课体",
+   "source": "集应钤课名",
+   "group": "一课体"
+  },
+  {
+   "name": "遥克",
+   "aliases": [],
+   "count_jiyingqian": 1,
+   "status": "partial",
+   "engine": "classify_ke(遥克)",
+   "criterion": "四课无克而遥克日干（未分蒿矢/弹射）",
+   "source": "pan.py:796",
+   "group": "一课体"
+  },
+  {
+   "name": "富贵",
+   "aliases": [],
+   "count_jiyingqian": 1,
+   "status": "absent",
+   "engine": "-",
+   "criterion": "禄马贵人临干支年命旺相发用",
+   "source": "大全。卷二 L2875",
+   "group": "一课体"
+  },
+  {
+   "name": "轩盖",
+   "aliases": [
+    "乘轩"
+   ],
+   "count_jiyingqian": 1,
+   "status": "absent",
+   "engine": "-",
+   "criterion": "胜光（午）为用，遇太冲（卯）、神后（子）",
+   "source": "大全卷七 L8667",
+   "group": "一课体"
+  },
+  {
+   "name": "死奇",
+   "aliases": [],
+   "count_jiyingqian": 1,
+   "status": "absent",
+   "engine": "-",
+   "criterion": "斗罡系日辰阴阳发用",
+   "source": "大全卷八 L11280",
+   "group": "一课体"
+  },
+  {
+   "name": "全局",
+   "aliases": [
+    "三合局"
+   ],
+   "count_jiyingqian": 0,
+   "status": "partial",
+   "engine": "detect_keti 三合局标签",
+   "criterion": "三传成三合局",
+   "source": "pan.py:742",
+   "group": "一课体"
+  },
+  {
+   "name": "三光",
+   "aliases": [],
+   "count_jiyingqian": 0,
+   "status": "absent",
+   "engine": "-",
+   "criterion": "日辰用神乘旺相气、吉将，三处光明",
+   "source": "大全卷七 L8181",
+   "group": "一课体"
+  },
+  {
+   "name": "三阳",
+   "aliases": [],
+   "count_jiyingqian": 0,
+   "status": "absent",
+   "engine": "-",
+   "criterion": "贵人、日辰、用神俱在阳位",
+   "source": "大全卷七 L8258",
+   "group": "一课体"
+  },
+  {
+   "name": "时泰",
+   "aliases": [],
+   "count_jiyingqian": 0,
+   "status": "absent",
+   "engine": "-",
+   "criterion": "用神得时令旺气、三传递生",
+   "source": "大全。卷六 L8464",
+   "group": "一课体"
+  },
+  {
+   "name": "龙德",
+   "aliases": [],
+   "count_jiyingqian": 0,
+   "status": "absent",
+   "engine": "-",
+   "criterion": "太岁月将乘贵人发用",
+   "source": "大全卷六 L8504",
+   "group": "一课体"
+  },
+  {
+   "name": "官爵",
+   "aliases": [],
+   "count_jiyingqian": 0,
+   "status": "absent",
+   "engine": "-",
+   "criterion": "岁月年命驿马发用，天魁太常入传",
+   "source": "大全卷七 L8541",
+   "group": "一课体"
+  },
+  {
+   "name": "引从",
+   "aliases": [],
+   "count_jiyingqian": 0,
+   "status": "absent",
+   "engine": "-",
+   "criterion": "干支前后上神发用为初末传（前引后从）",
+   "source": "大全卷七 L8836",
+   "group": "一课体"
+  },
+  {
+   "name": "亨通",
+   "aliases": [],
+   "count_jiyingqian": 0,
+   "status": "absent",
+   "engine": "-",
+   "criterion": "用神生日或三传递生日干",
+   "source": "大全卷七 L8871",
+   "group": "一课体"
+  },
+  {
+   "name": "繁昌",
+   "aliases": [],
+   "count_jiyingqian": 0,
+   "status": "absent",
+   "engine": "-",
+   "criterion": "夫妻年立德方发用",
+   "source": "大全卷七 L8918",
+   "group": "一课体"
+  },
+  {
+   "name": "荣华",
+   "aliases": [],
+   "count_jiyingqian": 0,
+   "status": "absent",
+   "engine": "-",
+   "criterion": "禄马贵人临干支年命旺相入传乘吉将",
+   "source": "大全卷七 L9010",
+   "group": "一课体"
+  },
+  {
+   "name": "德庆",
+   "aliases": [],
+   "count_jiyingqian": 0,
+   "status": "absent",
+   "engine": "-",
+   "criterion": "日辰德神、天月二德发用",
+   "source": "大全卷七 L9060",
+   "group": "一课体"
+  },
+  {
+   "name": "合欢",
+   "aliases": [],
+   "count_jiyingqian": 0,
+   "status": "absent",
+   "engine": "-",
+   "criterion": "干支作合、支三合六合发用",
+   "source": "大全卷七 L9089",
+   "group": "一课体"
+  },
+  {
+   "name": "和美",
+   "aliases": [],
+   "count_jiyingqian": 0,
+   "status": "absent",
+   "engine": "-",
+   "criterion": "干支三合六合、上下递互相合",
+   "source": "大全卷七 L9156",
+   "group": "一课体"
+  },
+  {
+   "name": "冲破",
+   "aliases": [],
+   "count_jiyingqian": 0,
+   "status": "absent",
+   "engine": "-",
+   "criterion": "干支上神相冲发用",
+   "source": "大全卷八 L9851",
+   "group": "一课体"
+  },
+  {
+   "name": "解离",
+   "aliases": [],
+   "count_jiyingqian": 0,
+   "status": "absent",
+   "engine": "-",
+   "criterion": "夫妻行年冲克、上下神互相克贼",
+   "source": "大全卷八 L10093",
+   "group": "一课体"
+  },
+  {
+   "name": "迍福",
+   "aliases": [],
+   "count_jiyingqian": 0,
+   "status": "absent",
+   "engine": "-",
+   "criterion": "八迍得五福",
+   "source": "大全卷八 L10406",
+   "group": "一课体"
+  },
+  {
+   "name": "侵害",
+   "aliases": [],
+   "count_jiyingqian": 0,
+   "status": "absent",
+   "engine": "-",
+   "criterion": "日辰六害相加、行年为用",
+   "source": "大全卷八 L10466",
+   "group": "一课体"
+  },
+  {
+   "name": "刑伤",
+   "aliases": [],
+   "count_jiyingqian": 0,
+   "status": "absent",
+   "engine": "-",
+   "criterion": "三传三刑、六害、破碎煞",
+   "source": "大全卷八 L10497",
+   "group": "一课体"
+  },
+  {
+   "name": "二烦",
+   "aliases": [],
+   "count_jiyingqian": 0,
+   "status": "absent",
+   "engine": "-",
+   "criterion": "四仲月将遇四正、日月宿加四仲、斗罡系丑未",
+   "source": "大全卷八 L10559",
+   "group": "一课体"
+  },
+  {
+   "name": "天祸",
+   "aliases": [],
+   "count_jiyingqian": 0,
+   "status": "absent",
+   "engine": "-",
+   "criterion": "四立日占，月宿加四立",
+   "source": "大全卷八 L10724",
+   "group": "一课体"
+  },
+  {
+   "name": "天狱",
+   "aliases": [],
+   "count_jiyingqian": 0,
+   "status": "absent",
+   "engine": "-",
+   "criterion": "囚死墓神发用、斗系日本",
+   "source": "大全卷八 L10816",
+   "group": "一课体"
+  },
+  {
+   "name": "天寇",
+   "aliases": [],
+   "count_jiyingqian": 0,
+   "status": "absent",
+   "engine": "-",
+   "criterion": "四离日占，月宿加离辰",
+   "source": "大全卷八 L10898",
+   "group": "一课体"
+  },
+  {
+   "name": "天网",
+   "aliases": [],
+   "count_jiyingqian": 0,
+   "status": "absent",
+   "engine": "-",
+   "criterion": "占时与用神同克日",
+   "source": "大全卷八 L10965",
+   "group": "一课体"
+  },
+  {
+   "name": "魄化",
+   "aliases": [],
+   "count_jiyingqian": 0,
+   "status": "absent",
+   "engine": "-",
+   "criterion": "白虎带死神死气临日辰行年发用",
+   "source": "大全卷八 L11038",
+   "group": "一课体"
+  },
+  {
+   "name": "三阴",
+   "aliases": [],
+   "count_jiyingqian": 0,
+   "status": "absent",
+   "engine": "-",
+   "criterion": "贵人、日辰、用神俱在阴位",
+   "source": "大全卷八 L11131",
+   "group": "一课体"
+  },
+  {
+   "name": "灾厄",
+   "aliases": [],
+   "count_jiyingqian": 0,
+   "status": "absent",
+   "engine": "-",
+   "criterion": "丧车游魂伏殃病符丧吊丘墓岁虎发用",
+   "source": "大全卷八 L11360",
+   "group": "一课体"
+  },
+  {
+   "name": "殃咎",
+   "aliases": [],
+   "count_jiyingqian": 0,
+   "status": "absent",
+   "engine": "-",
+   "criterion": "三传递克日、神将克战、干支乘墓",
+   "source": "大全卷八 L11398",
+   "group": "一课体"
+  },
+  {
+   "name": "鬼墓",
+   "aliases": [],
+   "count_jiyingqian": 0,
+   "status": "absent",
+   "engine": "-",
+   "criterion": "日辰墓神及日鬼发用",
+   "source": "大全卷九 L11514",
+   "group": "一课体"
+  },
+  {
+   "name": "盘珠",
+   "aliases": [],
+   "count_jiyingqian": 0,
+   "status": "absent",
+   "engine": "-",
+   "criterion": "岁月日时并三传皆在四课中",
+   "source": "大全卷九 L11764",
+   "group": "一课体"
+  },
+  {
+   "name": "六纯",
+   "aliases": [],
+   "count_jiyingqian": 0,
+   "status": "absent",
+   "engine": "-",
+   "criterion": "三传纯一色（如纯子午卯酉）",
+   "source": "大全卷九 L12256",
+   "group": "一课体"
+  },
+  {
+   "name": "杂状",
+   "aliases": [],
+   "count_jiyingqian": 0,
+   "status": "absent",
+   "engine": "-",
+   "criterion": "取初传动爻别五行纯杂",
+   "source": "大全卷九 L12256",
+   "group": "一课体"
+  },
+  {
+   "name": "物类",
+   "aliases": [],
+   "count_jiyingqian": 0,
+   "status": "absent",
+   "engine": "-",
+   "criterion": "五行物象取类",
+   "source": "大全卷九 L12270",
+   "group": "一课体"
+  }
+ ]
+}

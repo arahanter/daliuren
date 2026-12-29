@@ -1,0 +1,9414 @@
+{
+ "files": 341,
+ "rows": [
+  {
+   "file": "cases\\huixuan\\hx_020_甲子寅巳.txt",
+   "day": "甲子",
+   "yuejiang": "寅",
+   "sc": "午卯子",
+   "sc_declared": "午卯子",
+   "sc_ok": true,
+   "keti_machine": [
+    "三交",
+    "三奇",
+    "元首",
+    "六仪",
+    "干奇",
+    "闭口"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    77
+   ],
+   "hints": [
+    57,
+    68
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_023_乙丑巳未.txt",
+   "day": "乙丑",
+   "yuejiang": "巳",
+   "sc": "亥酉未",
+   "sc_declared": "亥酉未",
+   "sc_ok": true,
+   "keti_machine": [
+    "逆间传",
+    "重审",
+    "间传"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    31,
+    33,
+    69
+   ],
+   "hints": [
+    57,
+    67
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_026_乙丑巳巳.txt",
+   "day": "乙丑",
+   "yuejiang": "巳",
+   "sc": "辰丑戌",
+   "sc_declared": "辰丑戌",
+   "sc_ok": true,
+   "keti_machine": [
+    "三奇",
+    "五坟",
+    "伏吟",
+    "伏吟有克",
+    "斩关",
+    "斩关发用",
+    "旬奇",
+    "稼穑"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    69
+   ],
+   "hints": [
+    46,
+    81,
+    95
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_028_乙丑亥申.txt",
+   "day": "乙丑",
+   "yuejiang": "亥",
+   "sc": "未戌丑",
+   "sc_declared": "未戌丑",
+   "sc_ok": true,
+   "keti_machine": [
+    "三刑传",
+    "三奇",
+    "五坟",
+    "励德",
+    "天狱",
+    "斩关",
+    "旬奇",
+    "稼穑",
+    "重审",
+    "闭口"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    75
+   ],
+   "hints": [
+    46,
+    81,
+    95
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_029_乙丑酉午.txt",
+   "day": "乙丑",
+   "yuejiang": "酉",
+   "sc": "未戌丑",
+   "sc_declared": "未戌丑",
+   "sc_ok": true,
+   "keti_machine": [
+    "三刑传",
+    "三奇",
+    "五坟",
+    "励德",
+    "斩关",
+    "旬奇",
+    "稼穑",
+    "重审",
+    "闭口"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    14,
+    75
+   ],
+   "hints": [
+    46,
+    81,
+    95
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_031_乙丑未丑.txt",
+   "day": "乙丑",
+   "yuejiang": "未",
+   "sc": "戌辰戌",
+   "sc_declared": "戌辰戌",
+   "sc_ok": true,
+   "keti_machine": [
+    "五坟",
+    "斩关",
+    "斩关发用",
+    "稼穑",
+    "返吟",
+    "重审"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    14,
+    60,
+    66
+   ],
+   "hints": [
+    58,
+    81,
+    90,
+    95
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_037_丙寅午酉.txt",
+   "day": "丙寅",
+   "yuejiang": "午",
+   "sc": "亥申巳",
+   "sc_declared": "亥申巳",
+   "sc_ok": true,
+   "keti_machine": [
+    "元胎",
+    "弹射",
+    "蒿矢",
+    "遥克",
+    "闭口"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    9,
+    39,
+    77,
+    86
+   ],
+   "hints": [],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_047_丁卯未丑.txt",
+   "day": "丁卯",
+   "yuejiang": "未",
+   "sc": "卯酉卯",
+   "sc_declared": "卯酉卯",
+   "sc_ok": true,
+   "keti_machine": [
+    "三交",
+    "三奇",
+    "励德",
+    "干奇",
+    "解离",
+    "返吟",
+    "重审",
+    "闭口",
+    "龙战"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    6,
+    86
+   ],
+   "hints": [],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_056_戊辰未巳.txt",
+   "day": "戊辰",
+   "yuejiang": "未",
+   "sc": "申戌子",
+   "sc_declared": "申戌子",
+   "sc_ok": true,
+   "keti_machine": [
+    "六仪",
+    "重审",
+    "间传",
+    "顺间传"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    52
+   ],
+   "hints": [
+    3,
+    46,
+    67
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_059_戊辰寅戌.txt",
+   "day": "戊辰",
+   "yuejiang": "寅",
+   "sc": "子辰申",
+   "sc_declared": "子辰申",
+   "sc_ok": true,
+   "keti_machine": [
+    "三合局",
+    "三合局水",
+    "六仪",
+    "励德",
+    "弹射",
+    "润下",
+    "遥克",
+    "闭口"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    21,
+    35,
+    37
+   ],
+   "hints": [
+    46,
+    81
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_060_戊辰亥巳.txt",
+   "day": "戊辰",
+   "yuejiang": "亥",
+   "sc": "亥巳亥",
+   "sc_declared": "亥巳亥",
+   "sc_ok": true,
+   "keti_machine": [
+    "元胎",
+    "斩关",
+    "涉害",
+    "返吟"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    86
+   ],
+   "hints": [
+    45,
+    58,
+    90
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_078_辛未卯午.txt",
+   "day": "辛未",
+   "yuejiang": "卯",
+   "sc": "亥未未",
+   "sc_declared": "亥未未",
+   "sc_ok": true,
+   "keti_machine": [
+    "别责",
+    "励德",
+    "斩关",
+    "闭口"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [],
+   "hints": [
+    46,
+    67,
+    87
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_090_癸酉巳申.txt",
+   "day": "癸酉",
+   "yuejiang": "巳",
+   "sc": "午卯子",
+   "sc_declared": "午卯子",
+   "sc_ok": true,
+   "keti_machine": [
+    "三交",
+    "六仪",
+    "斩关",
+    "涉害",
+    "闭口"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    4,
+    26,
+    63,
+    91
+   ],
+   "hints": [
+    67,
+    68
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_093_甲戌申未.txt",
+   "day": "甲戌",
+   "yuejiang": "申",
+   "sc": "辰巳午",
+   "sc_declared": "辰巳午",
+   "sc_ok": true,
+   "keti_machine": [
+    "三奇",
+    "干奇",
+    "比用",
+    "知一",
+    "连珠",
+    "连茹"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    21,
+    37,
+    55,
+    85
+   ],
+   "hints": [
+    46
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_097_甲戌子戌.txt",
+   "day": "甲戌",
+   "yuejiang": "子",
+   "sc": "辰午申",
+   "sc_declared": "辰午申",
+   "sc_ok": true,
+   "keti_machine": [
+    "三奇",
+    "干奇",
+    "斩关",
+    "斩关发用",
+    "涉害",
+    "间传",
+    "顺间传"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    5,
+    52,
+    60,
+    85
+   ],
+   "hints": [
+    46,
+    58,
+    67,
+    68
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_105_甲戌辰未.txt",
+   "day": "甲戌",
+   "yuejiang": "辰",
+   "sc": "申巳寅",
+   "sc_declared": "申巳寅",
+   "sc_ok": true,
+   "keti_machine": [
+    "三刑传",
+    "元胎",
+    "弹射",
+    "蒿矢",
+    "解离",
+    "遥克",
+    "闭口"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    9,
+    75
+   ],
+   "hints": [
+    67,
+    68
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_107_乙亥午戌.txt",
+   "day": "乙亥",
+   "yuejiang": "午",
+   "sc": "未卯亥",
+   "sc_declared": "未卯亥",
+   "sc_ok": true,
+   "keti_machine": [
+    "三合局",
+    "三合局木",
+    "曲直",
+    "涉害"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    33,
+    65,
+    76,
+    84,
+    86
+   ],
+   "hints": [
+    3,
+    43,
+    45,
+    67
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_10_甲子申巳.txt",
+   "day": "甲子",
+   "yuejiang": "申",
+   "sc": "申亥寅",
+   "sc_declared": "申亥寅",
+   "sc_ok": true,
+   "keti_machine": [
+    "元胎",
+    "重审",
+    "闭口"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    15,
+    35,
+    69,
+    86
+   ],
+   "hints": [
+    46,
+    57,
+    68
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_111_乙亥巳辰.txt",
+   "day": "乙亥",
+   "yuejiang": "巳",
+   "sc": "丑寅卯",
+   "sc_declared": "丑寅卯",
+   "sc_ok": true,
+   "keti_machine": [
+    "三奇",
+    "元首",
+    "旬奇",
+    "连珠",
+    "连茹"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    55
+   ],
+   "hints": [
+    46
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_112_乙亥未巳.txt",
+   "day": "乙亥",
+   "yuejiang": "未",
+   "sc": "申戌子",
+   "sc_declared": "申戌子",
+   "sc_ok": true,
+   "keti_machine": [
+    "六仪",
+    "解离",
+    "重审",
+    "间传",
+    "顺间传"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    15,
+    52,
+    69,
+    76
+   ],
+   "hints": [
+    46,
+    49,
+    68
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_113_乙亥戌午.txt",
+   "day": "乙亥",
+   "yuejiang": "戌",
+   "sc": "未亥卯",
+   "sc_declared": "未亥卯",
+   "sc_ok": true,
+   "keti_machine": [
+    "三合局",
+    "三合局木",
+    "曲直",
+    "重审"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    8,
+    69,
+    85
+   ],
+   "hints": [
+    3,
+    45,
+    50
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_114_乙亥亥未.txt",
+   "day": "乙亥",
+   "yuejiang": "亥",
+   "sc": "未亥卯",
+   "sc_declared": "未亥卯",
+   "sc_ok": true,
+   "keti_machine": [
+    "三合局",
+    "三合局木",
+    "天狱",
+    "曲直",
+    "重审"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    8,
+    69,
+    85
+   ],
+   "hints": [
+    3,
+    45,
+    50
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_119_丙子卯丑.txt",
+   "day": "丙子",
+   "yuejiang": "卯",
+   "sc": "辰午申",
+   "sc_declared": "辰午申",
+   "sc_ok": true,
+   "keti_machine": [
+    "三奇",
+    "干奇",
+    "重审",
+    "闭口",
+    "间传",
+    "顺间传"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    35,
+    52,
+    85
+   ],
+   "hints": [
+    45,
+    46,
+    50,
+    67
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_121_丙子卯戌.txt",
+   "day": "丙子",
+   "yuejiang": "卯",
+   "sc": "巳戌卯",
+   "sc_declared": "巳戌卯",
+   "sc_ok": true,
+   "keti_machine": [
+    "六仪",
+    "斩关",
+    "重审",
+    "铸印"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    8,
+    37
+   ],
+   "hints": [
+    53,
+    81
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_124_丁丑酉辰.txt",
+   "day": "丁丑",
+   "yuejiang": "酉",
+   "sc": "巳戌卯",
+   "sc_declared": "巳戌卯",
+   "sc_ok": true,
+   "keti_machine": [
+    "三奇",
+    "六仪",
+    "干奇",
+    "重审",
+    "铸印"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    8,
+    21,
+    37,
+    76
+   ],
+   "hints": [
+    12,
+    68,
+    81
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_126_丁丑巳酉.txt",
+   "day": "丁丑",
+   "yuejiang": "巳",
+   "sc": "巳丑酉",
+   "sc_declared": "巳丑酉",
+   "sc_ok": true,
+   "keti_machine": [
+    "三合局",
+    "三合局金",
+    "三奇",
+    "从革",
+    "元首",
+    "旬奇",
+    "闭口"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    6,
+    9,
+    84
+   ],
+   "hints": [],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_129_丁丑午未.txt",
+   "day": "丁丑",
+   "yuejiang": "午",
+   "sc": "子亥戌",
+   "sc_declared": "子亥戌",
+   "sc_ok": true,
+   "keti_machine": [
+    "六仪",
+    "连珠",
+    "退茹",
+    "重审"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    7,
+    69,
+    70,
+    86
+   ],
+   "hints": [
+    67,
+    68
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_130_丁丑午巳.txt",
+   "day": "丁丑",
+   "yuejiang": "午",
+   "sc": "申酉戌",
+   "sc_declared": "申酉戌",
+   "sc_ok": true,
+   "keti_machine": [
+    "六仪",
+    "连珠",
+    "连茹",
+    "连茹空",
+    "重审"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    17,
+    37,
+    55,
+    86
+   ],
+   "hints": [
+    46,
+    58
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_131_丁丑午辰.txt",
+   "day": "丁丑",
+   "yuejiang": "午",
+   "sc": "酉亥丑",
+   "sc_declared": "酉亥丑",
+   "sc_ok": true,
+   "keti_machine": [
+    "三奇",
+    "励德",
+    "旬奇",
+    "重审",
+    "间传",
+    "顺间传",
+    "龙战"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    6,
+    37,
+    52
+   ],
+   "hints": [
+    3,
+    44,
+    45,
+    46,
+    50,
+    58,
+    68,
+    81
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_132_丁丑巳卯.txt",
+   "day": "丁丑",
+   "yuejiang": "巳",
+   "sc": "酉亥丑",
+   "sc_declared": "酉亥丑",
+   "sc_ok": true,
+   "keti_machine": [
+    "三奇",
+    "励德",
+    "旬奇",
+    "重审",
+    "间传",
+    "顺间传",
+    "龙战"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    6,
+    37,
+    52
+   ],
+   "hints": [
+    3,
+    44,
+    45,
+    46,
+    50,
+    58,
+    68,
+    81
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_13_甲子亥午.txt",
+   "day": "甲子",
+   "yuejiang": "亥",
+   "sc": "子巳戌",
+   "sc_declared": "子巳戌",
+   "sc_ok": true,
+   "keti_machine": [
+    "六仪",
+    "度厄",
+    "比用",
+    "知一",
+    "长度厄"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    69,
+    86
+   ],
+   "hints": [
+    3
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_141_戊寅申未.txt",
+   "day": "戊寅",
+   "yuejiang": "申",
+   "sc": "辰巳午",
+   "sc_declared": "辰巳午",
+   "sc_ok": true,
+   "keti_machine": [
+    "连珠",
+    "连茹",
+    "重审"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    37,
+    55,
+    85
+   ],
+   "hints": [
+    46
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_142_戊寅寅丑.txt",
+   "day": "戊寅",
+   "yuejiang": "寅",
+   "sc": "辰巳午",
+   "sc_declared": "辰巳午",
+   "sc_ok": true,
+   "keti_machine": [
+    "天狱",
+    "连珠",
+    "连茹",
+    "重审"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    37,
+    55,
+    85
+   ],
+   "hints": [
+    46
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_143_戊寅申辰.txt",
+   "day": "戊寅",
+   "yuejiang": "申",
+   "sc": "丑午酉",
+   "sc_declared": "丑午酉",
+   "sc_ok": true,
+   "keti_machine": [
+    "三奇",
+    "励德",
+    "旬奇",
+    "昴星"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    35,
+    80
+   ],
+   "hints": [
+    46,
+    67
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_144_戊寅午子.txt",
+   "day": "戊寅",
+   "yuejiang": "午",
+   "sc": "寅申寅",
+   "sc_declared": "寅申寅",
+   "sc_ok": true,
+   "keti_machine": [
+    "三奇",
+    "元胎",
+    "干奇",
+    "度厄",
+    "比用",
+    "知一",
+    "返吟",
+    "闭口"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    21,
+    76,
+    79,
+    85
+   ],
+   "hints": [
+    34,
+    45,
+    67
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_146_己卯寅酉.txt",
+   "day": "己卯",
+   "yuejiang": "寅",
+   "sc": "巳戌卯",
+   "sc_declared": "巳戌卯",
+   "sc_ok": true,
+   "keti_machine": [
+    "六仪",
+    "励德",
+    "比用",
+    "知一",
+    "铸印"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    37,
+    71,
+    85
+   ],
+   "hints": [
+    3,
+    67,
+    81
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_147_己卯午丑.txt",
+   "day": "己卯",
+   "yuejiang": "午",
+   "sc": "巳戌卯",
+   "sc_declared": "巳戌卯",
+   "sc_ok": true,
+   "keti_machine": [
+    "六仪",
+    "励德",
+    "比用",
+    "知一",
+    "铸印"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    37,
+    71,
+    85
+   ],
+   "hints": [
+    3,
+    67,
+    81
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_148_己卯戌辰.txt",
+   "day": "己卯",
+   "yuejiang": "戌",
+   "sc": "卯酉卯",
+   "sc_declared": "卯酉卯",
+   "sc_ok": true,
+   "keti_machine": [
+    "三交",
+    "返吟",
+    "重审",
+    "龙战"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    6
+   ],
+   "hints": [
+    40,
+    43
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_149_己卯午戌.txt",
+   "day": "己卯",
+   "yuejiang": "午",
+   "sc": "未卯亥",
+   "sc_declared": "未卯亥",
+   "sc_ok": true,
+   "keti_machine": [
+    "三合局",
+    "三合局木",
+    "曲直",
+    "涉害"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    4,
+    6,
+    86,
+    91
+   ],
+   "hints": [
+    45,
+    67
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_14_甲子亥巳.txt",
+   "day": "甲子",
+   "yuejiang": "亥",
+   "sc": "寅申寅",
+   "sc_declared": "寅申寅",
+   "sc_ok": true,
+   "keti_machine": [
+    "元胎",
+    "涉害",
+    "返吟"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    5,
+    69
+   ],
+   "hints": [
+    45,
+    67,
+    68
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_150_己卯戌寅.txt",
+   "day": "己卯",
+   "yuejiang": "戌",
+   "sc": "未卯亥",
+   "sc_declared": "未卯亥",
+   "sc_ok": true,
+   "keti_machine": [
+    "三合局",
+    "三合局木",
+    "曲直",
+    "涉害"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    4,
+    6,
+    86,
+    91
+   ],
+   "hints": [
+    45,
+    67
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_152_己卯巳酉.txt",
+   "day": "己卯",
+   "yuejiang": "巳",
+   "sc": "未卯亥",
+   "sc_declared": "未卯亥",
+   "sc_ok": true,
+   "keti_machine": [
+    "三合局",
+    "三合局木",
+    "曲直",
+    "涉害"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    4,
+    6,
+    39,
+    86,
+    91
+   ],
+   "hints": [
+    45,
+    67
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_153_己卯寅丑.txt",
+   "day": "己卯",
+   "yuejiang": "寅",
+   "sc": "辰巳午",
+   "sc_declared": "辰巳午",
+   "sc_ok": true,
+   "keti_machine": [
+    "天狱",
+    "斩关",
+    "斩关发用",
+    "连珠",
+    "连茹",
+    "重审",
+    "闭口"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    37,
+    55
+   ],
+   "hints": [
+    46
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_156_庚辰未卯.txt",
+   "day": "庚辰",
+   "yuejiang": "未",
+   "sc": "辰申子",
+   "sc_declared": "辰申子",
+   "sc_ok": true,
+   "keti_machine": [
+    "三合局",
+    "三合局水",
+    "元首",
+    "励德",
+    "润下"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    5,
+    8,
+    35
+   ],
+   "hints": [
+    46
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_157_庚辰午寅.txt",
+   "day": "庚辰",
+   "yuejiang": "午",
+   "sc": "辰申子",
+   "sc_declared": "辰申子",
+   "sc_ok": true,
+   "keti_machine": [
+    "三合局",
+    "三合局水",
+    "元首",
+    "励德",
+    "润下"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    5,
+    8,
+    15,
+    35
+   ],
+   "hints": [
+    46
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_15_甲子亥巳.txt",
+   "day": "甲子",
+   "yuejiang": "亥",
+   "sc": "寅申寅",
+   "sc_declared": "寅申寅",
+   "sc_ok": true,
+   "keti_machine": [
+    "元胎",
+    "涉害",
+    "返吟"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    5,
+    69
+   ],
+   "hints": [
+    45,
+    67,
+    68
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_163_庚辰寅辰.txt",
+   "day": "庚辰",
+   "yuejiang": "寅",
+   "sc": "午辰寅",
+   "sc_declared": "午辰寅",
+   "sc_ok": true,
+   "keti_machine": [
+    "励德",
+    "涉害",
+    "逆间传",
+    "间传"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    5,
+    24,
+    37,
+    60,
+    63
+   ],
+   "hints": [],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_16_甲子卯申.txt",
+   "day": "甲子",
+   "yuejiang": "卯",
+   "sc": "寅酉辰",
+   "sc_declared": "寅酉辰",
+   "sc_ok": true,
+   "keti_machine": [
+    "幼度厄",
+    "度厄",
+    "比用",
+    "知一"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    63,
+    69
+   ],
+   "hints": [],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_171_辛巳亥申.txt",
+   "day": "辛巳",
+   "yuejiang": "亥",
+   "sc": "申亥寅",
+   "sc_declared": "申亥寅",
+   "sc_ok": true,
+   "keti_machine": [
+    "三奇",
+    "元胎",
+    "励德",
+    "干奇",
+    "重审",
+    "闭口"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    9,
+    25,
+    61,
+    69,
+    85
+   ],
+   "hints": [
+    67
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_174_辛巳寅酉.txt",
+   "day": "辛巳",
+   "yuejiang": "寅",
+   "sc": "卯申丑",
+   "sc_declared": "卯申丑",
+   "sc_ok": true,
+   "keti_machine": [
+    "三奇",
+    "励德",
+    "干奇",
+    "斩关",
+    "斫轮",
+    "旬奇",
+    "淫泆",
+    "重审",
+    "龙战"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    25,
+    77
+   ],
+   "hints": [
+    43
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_175_辛巳申寅.txt",
+   "day": "辛巳",
+   "yuejiang": "申",
+   "sc": "巳亥巳",
+   "sc_declared": "巳亥巳",
+   "sc_ok": true,
+   "keti_machine": [
+    "元胎",
+    "斩关",
+    "返吟",
+    "重审"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    9,
+    35,
+    85
+   ],
+   "hints": [
+    34,
+    43,
+    46,
+    49,
+    68
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_179_辛巳亥卯.txt",
+   "day": "辛巳",
+   "yuejiang": "亥",
+   "sc": "午寅戌",
+   "sc_declared": "午寅戌",
+   "sc_ok": true,
+   "keti_machine": [
+    "三合局",
+    "三合局火",
+    "元首",
+    "六仪",
+    "炎上"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    25,
+    47,
+    48,
+    76,
+    84,
+    92
+   ],
+   "hints": [
+    44,
+    45,
+    46,
+    81
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_185_辛巳丑寅.txt",
+   "day": "辛巳",
+   "yuejiang": "丑",
+   "sc": "卯寅丑",
+   "sc_declared": "卯寅丑",
+   "sc_ok": true,
+   "keti_machine": [
+    "三奇",
+    "元首",
+    "励德",
+    "斩关",
+    "旬奇",
+    "连珠",
+    "退茹",
+    "龙战"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    25
+   ],
+   "hints": [
+    43,
+    67
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_187_辛巳辰卯.txt",
+   "day": "辛巳",
+   "yuejiang": "辰",
+   "sc": "午未申",
+   "sc_declared": "午未申",
+   "sc_ok": true,
+   "keti_machine": [
+    "三奇",
+    "干奇",
+    "芜淫",
+    "蒿矢",
+    "连珠",
+    "连茹",
+    "遥克"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    48,
+    55,
+    64
+   ],
+   "hints": [
+    67,
+    68
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_189_辛巳寅丑.txt",
+   "day": "辛巳",
+   "yuejiang": "寅",
+   "sc": "午未申",
+   "sc_declared": "午未申",
+   "sc_ok": true,
+   "keti_machine": [
+    "三奇",
+    "干奇",
+    "芜淫",
+    "蒿矢",
+    "连珠",
+    "连茹",
+    "遥克",
+    "闭口"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    55,
+    64
+   ],
+   "hints": [
+    43,
+    68
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_190_辛巳辰卯.txt",
+   "day": "辛巳",
+   "yuejiang": "辰",
+   "sc": "午未申",
+   "sc_declared": "午未申",
+   "sc_ok": true,
+   "keti_machine": [
+    "三奇",
+    "干奇",
+    "芜淫",
+    "蒿矢",
+    "连珠",
+    "连茹",
+    "遥克"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    48,
+    55,
+    64
+   ],
+   "hints": [
+    67,
+    68
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_192_壬午寅戌.txt",
+   "day": "壬午",
+   "yuejiang": "寅",
+   "sc": "未亥卯",
+   "sc_declared": "未亥卯",
+   "sc_ok": true,
+   "keti_machine": [
+    "三合局",
+    "三合局木",
+    "天网",
+    "斩关",
+    "曲直",
+    "重审"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    35,
+    62,
+    83
+   ],
+   "hints": [
+    67,
+    68
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_195_壬午辰申.txt",
+   "day": "壬午",
+   "yuejiang": "辰",
+   "sc": "戌午寅",
+   "sc_declared": "戌午寅",
+   "sc_ok": true,
+   "keti_machine": [
+    "三合局",
+    "三合局火",
+    "六仪",
+    "励德",
+    "炎上",
+    "重审"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    21,
+    35,
+    83
+   ],
+   "hints": [
+    46,
+    67,
+    68
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_196_壬午戌丑.txt",
+   "day": "壬午",
+   "yuejiang": "戌",
+   "sc": "巳寅亥",
+   "sc_declared": "巳寅亥",
+   "sc_ok": true,
+   "keti_machine": [
+    "元胎",
+    "元首",
+    "闭口"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    9,
+    77,
+    86
+   ],
+   "hints": [
+    67
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_206_癸未辰子.txt",
+   "day": "癸未",
+   "yuejiang": "辰",
+   "sc": "酉丑巳",
+   "sc_declared": "酉丑巳",
+   "sc_ok": true,
+   "keti_machine": [
+    "三合局",
+    "三合局金",
+    "三奇",
+    "从革",
+    "度厄",
+    "旬奇",
+    "涉害",
+    "长度厄",
+    "龙战"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    6,
+    26,
+    29,
+    31,
+    79
+   ],
+   "hints": [
+    3,
+    57,
+    81
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_207_癸未辰戌.txt",
+   "day": "癸未",
+   "yuejiang": "辰",
+   "sc": "未丑未",
+   "sc_declared": "未丑未",
+   "sc_ok": true,
+   "keti_machine": [
+    "三奇",
+    "五坟",
+    "元首",
+    "励德",
+    "天网",
+    "旬奇",
+    "游子",
+    "稼穑",
+    "返吟"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    6,
+    26,
+    70
+   ],
+   "hints": [
+    49,
+    95
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_208_癸未丑辰.txt",
+   "day": "癸未",
+   "yuejiang": "丑",
+   "sc": "戌未辰",
+   "sc_declared": "戌未辰",
+   "sc_ok": true,
+   "keti_machine": [
+    "三奇",
+    "五坟",
+    "元首",
+    "六仪",
+    "天网",
+    "干奇",
+    "斩关",
+    "斩关发用",
+    "稼穑",
+    "闭口"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    4,
+    24,
+    70,
+    91
+   ],
+   "hints": [
+    67,
+    87,
+    95
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_210_甲申寅辰.txt",
+   "day": "甲申",
+   "yuejiang": "寅",
+   "sc": "午辰寅",
+   "sc_declared": "午辰寅",
+   "sc_ok": true,
+   "keti_machine": [
+    "三奇",
+    "励德",
+    "干奇",
+    "涉害",
+    "逆间传",
+    "间传"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    5,
+    9,
+    35,
+    36,
+    37
+   ],
+   "hints": [],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_211_甲申未酉.txt",
+   "day": "甲申",
+   "yuejiang": "未",
+   "sc": "午辰寅",
+   "sc_declared": "午辰寅",
+   "sc_ok": true,
+   "keti_machine": [
+    "三奇",
+    "励德",
+    "干奇",
+    "涉害",
+    "逆间传",
+    "间传"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    5,
+    9,
+    35,
+    36,
+    37
+   ],
+   "hints": [
+    67
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_213_甲申申巳.txt",
+   "day": "甲申",
+   "yuejiang": "申",
+   "sc": "申亥寅",
+   "sc_declared": "申亥寅",
+   "sc_ok": true,
+   "keti_machine": [
+    "元胎",
+    "六仪",
+    "重审",
+    "闭口"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    15,
+    21,
+    35,
+    76,
+    86
+   ],
+   "hints": [
+    46,
+    68
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_215_甲申戌未.txt",
+   "day": "甲申",
+   "yuejiang": "戌",
+   "sc": "申亥寅",
+   "sc_declared": "申亥寅",
+   "sc_ok": true,
+   "keti_machine": [
+    "元胎",
+    "六仪",
+    "重审",
+    "闭口"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    15,
+    21,
+    35,
+    76,
+    86
+   ],
+   "hints": [
+    46,
+    68
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_216_甲申巳寅.txt",
+   "day": "甲申",
+   "yuejiang": "巳",
+   "sc": "申亥寅",
+   "sc_declared": "申亥寅",
+   "sc_ok": true,
+   "keti_machine": [
+    "元胎",
+    "六仪",
+    "重审",
+    "闭口"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    21,
+    35,
+    69,
+    76,
+    85
+   ],
+   "hints": [
+    46,
+    67,
+    68
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_217_甲申子酉.txt",
+   "day": "甲申",
+   "yuejiang": "子",
+   "sc": "申亥寅",
+   "sc_declared": "申亥寅",
+   "sc_ok": true,
+   "keti_machine": [
+    "元胎",
+    "六仪",
+    "天网",
+    "重审",
+    "闭口"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    21,
+    35,
+    69,
+    76,
+    85
+   ],
+   "hints": [
+    46,
+    67,
+    68
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_218_甲申子申.txt",
+   "day": "甲申",
+   "yuejiang": "子",
+   "sc": "辰申子",
+   "sc_declared": "辰申子",
+   "sc_ok": true,
+   "keti_machine": [
+    "三合局",
+    "三合局水",
+    "三奇",
+    "元首",
+    "六仪",
+    "励德",
+    "旬奇",
+    "润下"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    5,
+    29,
+    31,
+    35,
+    60,
+    80,
+    84
+   ],
+   "hints": [
+    46,
+    58,
+    67
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_219_甲申亥未.txt",
+   "day": "甲申",
+   "yuejiang": "亥",
+   "sc": "辰申子",
+   "sc_declared": "辰申子",
+   "sc_ok": true,
+   "keti_machine": [
+    "三合局",
+    "三合局水",
+    "三奇",
+    "元首",
+    "六仪",
+    "励德",
+    "旬奇",
+    "润下"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    5,
+    29,
+    31,
+    35,
+    80,
+    84
+   ],
+   "hints": [
+    46,
+    58,
+    67
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_21_乙丑亥卯.txt",
+   "day": "乙丑",
+   "yuejiang": "亥",
+   "sc": "巳丑酉",
+   "sc_declared": "巳丑酉",
+   "sc_ok": true,
+   "keti_machine": [
+    "三合局",
+    "三合局金",
+    "三奇",
+    "从革",
+    "元首",
+    "干奇",
+    "旬奇"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    2,
+    9,
+    21,
+    47,
+    69,
+    84
+   ],
+   "hints": [
+    34,
+    45,
+    68
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_220_甲申辰亥.txt",
+   "day": "甲申",
+   "yuejiang": "辰",
+   "sc": "子巳戌",
+   "sc_declared": "子巳戌",
+   "sc_ok": true,
+   "keti_machine": [
+    "三奇",
+    "旬奇",
+    "比用",
+    "知一"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    39,
+    69,
+    88
+   ],
+   "hints": [],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_222_甲申亥午.txt",
+   "day": "甲申",
+   "yuejiang": "亥",
+   "sc": "子巳戌",
+   "sc_declared": "子巳戌",
+   "sc_ok": true,
+   "keti_machine": [
+    "三奇",
+    "旬奇",
+    "比用",
+    "知一"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    16,
+    86,
+    88
+   ],
+   "hints": [
+    3
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_223_甲申亥巳.txt",
+   "day": "甲申",
+   "yuejiang": "亥",
+   "sc": "寅申寅",
+   "sc_declared": "寅申寅",
+   "sc_ok": true,
+   "keti_machine": [
+    "元胎",
+    "六仪",
+    "返吟",
+    "重审"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    5,
+    8,
+    79
+   ],
+   "hints": [
+    45,
+    50
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_224_甲申申丑.txt",
+   "day": "甲申",
+   "yuejiang": "申",
+   "sc": "戌巳子",
+   "sc_declared": "戌巳子",
+   "sc_ok": true,
+   "keti_machine": [
+    "三奇",
+    "旬奇",
+    "比用",
+    "知一"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    69,
+    78,
+    85
+   ],
+   "hints": [
+    50,
+    68,
+    87
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_225_乙酉酉酉.txt",
+   "day": "乙酉",
+   "yuejiang": "酉",
+   "sc": "辰酉卯",
+   "sc_declared": "辰酉卯",
+   "sc_ok": true,
+   "keti_machine": [
+    "伏吟",
+    "伏吟有克",
+    "斩关",
+    "斩关发用"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    21,
+    22,
+    60,
+    70,
+    75
+   ],
+   "hints": [
+    46,
+    58
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_226_乙酉辰卯.txt",
+   "day": "乙酉",
+   "yuejiang": "辰",
+   "sc": "亥子丑",
+   "sc_declared": "亥子丑",
+   "sc_ok": true,
+   "keti_machine": [
+    "三奇",
+    "三奇联珠",
+    "斩关",
+    "旬奇",
+    "连珠",
+    "连茹",
+    "重审",
+    "闭口"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    55
+   ],
+   "hints": [
+    46
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_228_乙酉酉巳.txt",
+   "day": "乙酉",
+   "yuejiang": "酉",
+   "sc": "申子辰",
+   "sc_declared": "申子辰",
+   "sc_ok": true,
+   "keti_machine": [
+    "三合局",
+    "三合局水",
+    "三奇",
+    "元首",
+    "六仪",
+    "旬奇",
+    "润下"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    29,
+    37,
+    83
+   ],
+   "hints": [
+    3,
+    44,
+    45
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_233_乙酉未寅.txt",
+   "day": "乙酉",
+   "yuejiang": "未",
+   "sc": "未子巳",
+   "sc_declared": "未子巳",
+   "sc_ok": true,
+   "keti_machine": [
+    "三奇",
+    "励德",
+    "干奇",
+    "旬奇",
+    "比用",
+    "知一"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    37,
+    69,
+    86
+   ],
+   "hints": [
+    58,
+    68
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_235_丙戌亥辰.txt",
+   "day": "丙戌",
+   "yuejiang": "亥",
+   "sc": "子未寅",
+   "sc_declared": "子未寅",
+   "sc_ok": true,
+   "keti_machine": [
+    "三奇",
+    "幼度厄",
+    "度厄",
+    "旬奇",
+    "涉害"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    8,
+    32,
+    86
+   ],
+   "hints": [
+    12,
+    34
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_236_丙戌辰酉.txt",
+   "day": "丙戌",
+   "yuejiang": "辰",
+   "sc": "子未寅",
+   "sc_declared": "子未寅",
+   "sc_ok": true,
+   "keti_machine": [
+    "三奇",
+    "幼度厄",
+    "度厄",
+    "旬奇",
+    "涉害"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    8,
+    32,
+    69
+   ],
+   "hints": [
+    12,
+    34,
+    43
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_240_丙戌辰未.txt",
+   "day": "丙戌",
+   "yuejiang": "辰",
+   "sc": "亥申巳",
+   "sc_declared": "亥申巳",
+   "sc_ok": true,
+   "keti_machine": [
+    "元胎",
+    "六仪",
+    "蒿矢",
+    "遥克",
+    "闭口"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    9
+   ],
+   "hints": [],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_241_丙戌亥丑.txt",
+   "day": "丙戌",
+   "yuejiang": "亥",
+   "sc": "丑亥酉",
+   "sc_declared": "丑亥酉",
+   "sc_ok": true,
+   "keti_machine": [
+    "逆间传",
+    "重审",
+    "闭口",
+    "间传"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    9,
+    21,
+    69
+   ],
+   "hints": [
+    43,
+    45,
+    68
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_242_丙戌午未.txt",
+   "day": "丙戌",
+   "yuejiang": "午",
+   "sc": "卯寅丑",
+   "sc_declared": "卯寅丑",
+   "sc_ok": true,
+   "keti_machine": [
+    "元首",
+    "斩关",
+    "连珠",
+    "退茹",
+    "龙战"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    35,
+    86
+   ],
+   "hints": [],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_243_丙戌申未.txt",
+   "day": "丙戌",
+   "yuejiang": "申",
+   "sc": "亥子丑",
+   "sc_declared": "亥子丑",
+   "sc_ok": true,
+   "keti_machine": [
+    "三奇",
+    "三奇联珠",
+    "旬奇",
+    "连珠",
+    "连茹",
+    "重审"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    48,
+    55,
+    69,
+    70,
+    85
+   ],
+   "hints": [
+    46,
+    68
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_244_丙戌辰寅.txt",
+   "day": "丙戌",
+   "yuejiang": "辰",
+   "sc": "子寅辰",
+   "sc_declared": "子寅辰",
+   "sc_ok": true,
+   "keti_machine": [
+    "三奇",
+    "干奇",
+    "旬奇",
+    "重审",
+    "间传",
+    "顺间传"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    52,
+    76
+   ],
+   "hints": [
+    43,
+    45,
+    46,
+    67,
+    68,
+    81
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_248_丁亥辰亥.txt",
+   "day": "丁亥",
+   "yuejiang": "辰",
+   "sc": "巳戌卯",
+   "sc_declared": "巳戌卯",
+   "sc_ok": true,
+   "keti_machine": [
+    "三奇",
+    "干奇",
+    "斩关",
+    "重审",
+    "铸印"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    1,
+    37,
+    60,
+    62,
+    63,
+    69,
+    71
+   ],
+   "hints": [
+    67,
+    68,
+    81
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_249_丁亥辰亥.txt",
+   "day": "丁亥",
+   "yuejiang": "辰",
+   "sc": "巳戌卯",
+   "sc_declared": "巳戌卯",
+   "sc_ok": true,
+   "keti_machine": [
+    "三奇",
+    "干奇",
+    "斩关",
+    "重审",
+    "铸印"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    1,
+    37,
+    60,
+    62,
+    63,
+    69
+   ],
+   "hints": [
+    67,
+    68,
+    81
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_252_丁亥亥巳.txt",
+   "day": "丁亥",
+   "yuejiang": "亥",
+   "sc": "巳亥巳",
+   "sc_declared": "巳亥巳",
+   "sc_ok": true,
+   "keti_machine": [
+    "元胎",
+    "返吟",
+    "重审",
+    "闭口"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    6,
+    15,
+    69
+   ],
+   "hints": [
+    68
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_254_丁亥寅未.txt",
+   "day": "丁亥",
+   "yuejiang": "寅",
+   "sc": "午丑申",
+   "sc_declared": "午丑申",
+   "sc_ok": true,
+   "keti_machine": [
+    "六仪",
+    "重审"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    8,
+    9,
+    21,
+    86
+   ],
+   "hints": [
+    67
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_255_丁亥亥卯.txt",
+   "day": "丁亥",
+   "yuejiang": "亥",
+   "sc": "未卯亥",
+   "sc_declared": "未卯亥",
+   "sc_ok": true,
+   "keti_machine": [
+    "三合局",
+    "三合局木",
+    "三奇",
+    "励德",
+    "干奇",
+    "曲直",
+    "涉害"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    6,
+    29,
+    35
+   ],
+   "hints": [],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_256_丁亥辰未.txt",
+   "day": "丁亥",
+   "yuejiang": "辰",
+   "sc": "巳寅亥",
+   "sc_declared": "巳寅亥",
+   "sc_ok": true,
+   "keti_machine": [
+    "元胎",
+    "元首",
+    "斩关",
+    "闭口"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    38
+   ],
+   "hints": [
+    68
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_258_丁亥亥寅.txt",
+   "day": "丁亥",
+   "yuejiang": "亥",
+   "sc": "巳寅亥",
+   "sc_declared": "巳寅亥",
+   "sc_ok": true,
+   "keti_machine": [
+    "元胎",
+    "元首",
+    "斩关",
+    "闭口"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    15,
+    38,
+    69
+   ],
+   "hints": [
+    67,
+    68
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_25_乙丑戌亥.txt",
+   "day": "乙丑",
+   "yuejiang": "戌",
+   "sc": "子亥戌",
+   "sc_declared": "子亥戌",
+   "sc_ok": true,
+   "keti_machine": [
+    "六仪",
+    "励德",
+    "连珠",
+    "退茹",
+    "重审",
+    "闭口"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    7,
+    75,
+    85
+   ],
+   "hints": [
+    82
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_263_丁亥巳辰.txt",
+   "day": "丁亥",
+   "yuejiang": "巳",
+   "sc": "申酉戌",
+   "sc_declared": "申酉戌",
+   "sc_ok": true,
+   "keti_machine": [
+    "六仪",
+    "连珠",
+    "连茹",
+    "重审"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    37,
+    55,
+    69,
+    86
+   ],
+   "hints": [
+    40,
+    46,
+    68
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_264_丁亥申午.txt",
+   "day": "丁亥",
+   "yuejiang": "申",
+   "sc": "酉亥丑",
+   "sc_declared": "酉亥丑",
+   "sc_ok": true,
+   "keti_machine": [
+    "励德",
+    "重审",
+    "间传",
+    "顺间传",
+    "龙战"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    6,
+    24,
+    37,
+    52,
+    69
+   ],
+   "hints": [
+    3,
+    44,
+    45,
+    46,
+    58,
+    68,
+    81
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_266_丁亥辰丑.txt",
+   "day": "丁亥",
+   "yuejiang": "辰",
+   "sc": "午戌寅",
+   "sc_declared": "午戌寅",
+   "sc_ok": true,
+   "keti_machine": [
+    "三合局",
+    "三合局火",
+    "斩关",
+    "昴星",
+    "炎上",
+    "闭口"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    35,
+    37,
+    54
+   ],
+   "hints": [
+    67,
+    81
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_271_戊子丑寅.txt",
+   "day": "戊子",
+   "yuejiang": "丑",
+   "sc": "戌酉申",
+   "sc_declared": "戌酉申",
+   "sc_ok": true,
+   "keti_machine": [
+    "六仪",
+    "斩关",
+    "比用",
+    "知一",
+    "连珠",
+    "退茹"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    51,
+    65
+   ],
+   "hints": [
+    43,
+    46
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_272_戊子亥子.txt",
+   "day": "戊子",
+   "yuejiang": "亥",
+   "sc": "戌酉申",
+   "sc_declared": "戌酉申",
+   "sc_ok": true,
+   "keti_machine": [
+    "六仪",
+    "斩关",
+    "比用",
+    "知一",
+    "连珠",
+    "退茹"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    51,
+    60
+   ],
+   "hints": [
+    43,
+    46
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_274_戊子辰子.txt",
+   "day": "戊子",
+   "yuejiang": "辰",
+   "sc": "辰申子",
+   "sc_declared": "辰申子",
+   "sc_ok": true,
+   "keti_machine": [
+    "三合局",
+    "三合局水",
+    "三奇",
+    "元首",
+    "六仪",
+    "励德",
+    "斩关",
+    "斩关发用",
+    "旬奇",
+    "润下"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    39,
+    60
+   ],
+   "hints": [
+    43,
+    46
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_275_戊子戌巳.txt",
+   "day": "戊子",
+   "yuejiang": "戌",
+   "sc": "巳戌卯",
+   "sc_declared": "巳戌卯",
+   "sc_ok": true,
+   "keti_machine": [
+    "斩关",
+    "重审",
+    "铸印"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    8,
+    37
+   ],
+   "hints": [
+    81
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_276_戊子亥午.txt",
+   "day": "戊子",
+   "yuejiang": "亥",
+   "sc": "巳戌卯",
+   "sc_declared": "巳戌卯",
+   "sc_ok": true,
+   "keti_machine": [
+    "斩关",
+    "重审",
+    "铸印"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    8,
+    37
+   ],
+   "hints": [
+    81
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_277_戊子亥巳.txt",
+   "day": "戊子",
+   "yuejiang": "亥",
+   "sc": "午子午",
+   "sc_declared": "午子午",
+   "sc_ok": true,
+   "keti_machine": [
+    "三交",
+    "三奇",
+    "度厄",
+    "旬奇",
+    "比用",
+    "知一",
+    "返吟"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    86
+   ],
+   "hints": [
+    45,
+    50,
+    67,
+    90
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_278_己丑亥午.txt",
+   "day": "己丑",
+   "yuejiang": "亥",
+   "sc": "巳戌卯",
+   "sc_declared": "巳戌卯",
+   "sc_ok": true,
+   "keti_machine": [
+    "比用",
+    "知一",
+    "铸印"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    8,
+    21,
+    37,
+    76,
+    86
+   ],
+   "hints": [
+    43,
+    57,
+    67,
+    81
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_279_己丑寅未.txt",
+   "day": "己丑",
+   "yuejiang": "寅",
+   "sc": "卯戌巳",
+   "sc_declared": "卯戌巳",
+   "sc_ok": true,
+   "keti_machine": [
+    "斫轮",
+    "重审",
+    "闭口",
+    "龙战"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [],
+   "hints": [
+    43,
+    67,
+    68
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_280_己丑亥寅.txt",
+   "day": "己丑",
+   "yuejiang": "亥",
+   "sc": "子辰戌",
+   "sc_declared": "子辰戌",
+   "sc_ok": true,
+   "keti_machine": [
+    "三奇",
+    "斩关",
+    "旬奇",
+    "昴星",
+    "闭口"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    78
+   ],
+   "hints": [
+    81
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_281_己丑寅巳.txt",
+   "day": "己丑",
+   "yuejiang": "寅",
+   "sc": "子辰戌",
+   "sc_declared": "子辰戌",
+   "sc_ok": true,
+   "keti_machine": [
+    "三奇",
+    "励德",
+    "斩关",
+    "旬奇",
+    "昴星",
+    "闭口"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    54,
+    78
+   ],
+   "hints": [
+    43,
+    81
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_283_己丑亥子.txt",
+   "day": "己丑",
+   "yuejiang": "亥",
+   "sc": "子亥戌",
+   "sc_declared": "子亥戌",
+   "sc_ok": true,
+   "keti_machine": [
+    "三奇",
+    "励德",
+    "旬奇",
+    "连珠",
+    "退茹",
+    "重审"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    39,
+    85
+   ],
+   "hints": [],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_284_己丑巳午.txt",
+   "day": "己丑",
+   "yuejiang": "巳",
+   "sc": "子亥戌",
+   "sc_declared": "子亥戌",
+   "sc_ok": true,
+   "keti_machine": [
+    "三奇",
+    "旬奇",
+    "连珠",
+    "退茹",
+    "重审"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    16,
+    85
+   ],
+   "hints": [
+    43
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_286_己丑亥戌.txt",
+   "day": "己丑",
+   "yuejiang": "亥",
+   "sc": "寅卯辰",
+   "sc_declared": "寅卯辰",
+   "sc_ok": true,
+   "keti_machine": [
+    "元首",
+    "连珠",
+    "连茹"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    39,
+    55,
+    70,
+    86
+   ],
+   "hints": [
+    46,
+    68
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_287_己丑申午.txt",
+   "day": "己丑",
+   "yuejiang": "申",
+   "sc": "卯巳未",
+   "sc_declared": "卯巳未",
+   "sc_ok": true,
+   "keti_machine": [
+    "元首",
+    "间传",
+    "顺间传",
+    "龙战"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    6,
+    52
+   ],
+   "hints": [
+    43,
+    46,
+    49,
+    67,
+    68,
+    81
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_288_己丑亥申.txt",
+   "day": "己丑",
+   "yuejiang": "亥",
+   "sc": "午戌辰",
+   "sc_declared": "午戌辰",
+   "sc_ok": true,
+   "keti_machine": [
+    "励德",
+    "斩关",
+    "昴星",
+    "闭口"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    78
+   ],
+   "hints": [
+    43,
+    46,
+    81
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_290_庚寅寅酉.txt",
+   "day": "庚寅",
+   "yuejiang": "寅",
+   "sc": "子巳戌",
+   "sc_declared": "子巳戌",
+   "sc_ok": true,
+   "keti_machine": [
+    "三奇",
+    "旬奇",
+    "比用",
+    "知一"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    88
+   ],
+   "hints": [
+    3,
+    57,
+    68
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_292_庚寅亥巳.txt",
+   "day": "庚寅",
+   "yuejiang": "亥",
+   "sc": "寅申寅",
+   "sc_declared": "寅申寅",
+   "sc_ok": true,
+   "keti_machine": [
+    "元胎",
+    "六仪",
+    "涉害",
+    "返吟"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    5,
+    8,
+    79
+   ],
+   "hints": [
+    45,
+    50
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_294_庚寅辰未.txt",
+   "day": "庚寅",
+   "yuejiang": "辰",
+   "sc": "巳寅亥",
+   "sc_declared": "巳寅亥",
+   "sc_ok": true,
+   "keti_machine": [
+    "元胎",
+    "元首",
+    "闭口"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    24,
+    25,
+    35,
+    38
+   ],
+   "hints": [
+    68
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_296_庚寅亥丑.txt",
+   "day": "庚寅",
+   "yuejiang": "亥",
+   "sc": "午辰寅",
+   "sc_declared": "午辰寅",
+   "sc_ok": true,
+   "keti_machine": [
+    "励德",
+    "涉害",
+    "逆间传",
+    "间传"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    5,
+    35,
+    36,
+    37
+   ],
+   "hints": [
+    67,
+    68
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_300_庚寅戌申.txt",
+   "day": "庚寅",
+   "yuejiang": "戌",
+   "sc": "辰午申",
+   "sc_declared": "辰午申",
+   "sc_ok": true,
+   "keti_machine": [
+    "六仪",
+    "斩关",
+    "斩关发用",
+    "涉害",
+    "闭口",
+    "间传",
+    "顺间传"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    5,
+    39,
+    52,
+    85
+   ],
+   "hints": [
+    46,
+    67
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_301_庚寅未巳.txt",
+   "day": "庚寅",
+   "yuejiang": "未",
+   "sc": "辰午申",
+   "sc_declared": "辰午申",
+   "sc_ok": true,
+   "keti_machine": [
+    "六仪",
+    "斩关",
+    "斩关发用",
+    "涉害",
+    "闭口",
+    "间传",
+    "顺间传"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    5,
+    52,
+    85
+   ],
+   "hints": [
+    46,
+    67
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_302_庚寅辰丑.txt",
+   "day": "庚寅",
+   "yuejiang": "辰",
+   "sc": "申亥寅",
+   "sc_declared": "申亥寅",
+   "sc_ok": true,
+   "keti_machine": [
+    "元胎",
+    "六仪",
+    "重审",
+    "闭口"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    21,
+    25,
+    35,
+    39,
+    76,
+    85
+   ],
+   "hints": [
+    46,
+    67,
+    68
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_3055_辛卯午辰.txt",
+   "day": "辛卯",
+   "yuejiang": "午",
+   "sc": "巳未酉",
+   "sc_declared": "巳未酉",
+   "sc_ok": true,
+   "keti_machine": [
+    "弹射",
+    "蒿矢",
+    "遥克",
+    "间传",
+    "顺间传"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    35,
+    52
+   ],
+   "hints": [
+    57,
+    68
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_306_辛卯午寅.txt",
+   "day": "辛卯",
+   "yuejiang": "午",
+   "sc": "亥卯未",
+   "sc_declared": "亥卯未",
+   "sc_ok": true,
+   "keti_machine": [
+    "三合局",
+    "三合局木",
+    "度厄",
+    "曲直",
+    "涉害",
+    "长度厄"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    25,
+    47,
+    62
+   ],
+   "hints": [
+    45,
+    67
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_30_乙丑卯戌.txt",
+   "day": "乙丑",
+   "yuejiang": "卯",
+   "sc": "寅未子",
+   "sc_declared": "寅未子",
+   "sc_ok": true,
+   "keti_machine": [
+    "六仪",
+    "励德",
+    "重审",
+    "闭口"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    35,
+    37,
+    86
+   ],
+   "hints": [
+    68,
+    81
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_311_辛卯丑巳.txt",
+   "day": "辛卯",
+   "yuejiang": "丑",
+   "sc": "未卯亥",
+   "sc_declared": "未卯亥",
+   "sc_ok": true,
+   "keti_machine": [
+    "三合局",
+    "三合局木",
+    "曲直",
+    "比用",
+    "知一"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    25,
+    35,
+    47,
+    48,
+    69,
+    86
+   ],
+   "hints": [
+    45,
+    46,
+    50,
+    67,
+    68
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_312_辛卯午戌.txt",
+   "day": "辛卯",
+   "yuejiang": "午",
+   "sc": "未卯亥",
+   "sc_declared": "未卯亥",
+   "sc_ok": true,
+   "keti_machine": [
+    "三合局",
+    "三合局木",
+    "曲直",
+    "比用",
+    "知一"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    25,
+    35
+   ],
+   "hints": [
+    3,
+    45,
+    46,
+    50,
+    67,
+    68
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_313_辛卯亥卯.txt",
+   "day": "辛卯",
+   "yuejiang": "亥",
+   "sc": "未卯亥",
+   "sc_declared": "未卯亥",
+   "sc_ok": true,
+   "keti_machine": [
+    "三合局",
+    "三合局木",
+    "曲直",
+    "比用",
+    "知一"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    25,
+    35,
+    47,
+    48,
+    60,
+    69,
+    86,
+    92
+   ],
+   "hints": [
+    45,
+    46,
+    50,
+    67,
+    68
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_316_辛卯亥丑.txt",
+   "day": "辛卯",
+   "yuejiang": "亥",
+   "sc": "亥酉未",
+   "sc_declared": "亥酉未",
+   "sc_ok": true,
+   "keti_machine": [
+    "涉害",
+    "逆间传",
+    "间传"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    25,
+    39
+   ],
+   "hints": [
+    67
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_317_辛卯亥子.txt",
+   "day": "辛卯",
+   "yuejiang": "亥",
+   "sc": "丑子亥",
+   "sc_declared": "丑子亥",
+   "sc_ok": true,
+   "keti_machine": [
+    "三奇",
+    "三奇联珠",
+    "九丑",
+    "励德",
+    "天狱",
+    "旬奇",
+    "连珠",
+    "退茹",
+    "重审"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    7,
+    25,
+    39,
+    65,
+    86
+   ],
+   "hints": [
+    67
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_318_辛卯丑寅.txt",
+   "day": "辛卯",
+   "yuejiang": "丑",
+   "sc": "丑子亥",
+   "sc_declared": "丑子亥",
+   "sc_ok": true,
+   "keti_machine": [
+    "三奇",
+    "三奇联珠",
+    "励德",
+    "旬奇",
+    "连珠",
+    "退茹",
+    "重审"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    7,
+    25,
+    86
+   ],
+   "hints": [
+    67
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_319_辛卯戌戌.txt",
+   "day": "辛卯",
+   "yuejiang": "戌",
+   "sc": "卯子午",
+   "sc_declared": "卯子午",
+   "sc_ok": true,
+   "keti_machine": [
+    "三交",
+    "三奇",
+    "伏吟",
+    "伏吟自信",
+    "斩关",
+    "旬奇",
+    "解离",
+    "龙战"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    9,
+    21,
+    22,
+    89
+   ],
+   "hints": [
+    58,
+    68
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_320_壬辰午巳.txt",
+   "day": "壬辰",
+   "yuejiang": "午",
+   "sc": "丑寅卯",
+   "sc_declared": "丑寅卯",
+   "sc_ok": true,
+   "keti_machine": [
+    "元首",
+    "解离",
+    "连珠",
+    "连茹"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    55,
+    69
+   ],
+   "hints": [
+    67,
+    68
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_322_壬辰丑申.txt",
+   "day": "壬辰",
+   "yuejiang": "丑",
+   "sc": "寅未子",
+   "sc_declared": "寅未子",
+   "sc_ok": true,
+   "keti_machine": [
+    "三奇",
+    "斩关",
+    "旬奇",
+    "重审"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    37,
+    69
+   ],
+   "hints": [
+    67,
+    68,
+    81
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_324_壬辰寅未.txt",
+   "day": "壬辰",
+   "yuejiang": "寅",
+   "sc": "午丑申",
+   "sc_declared": "午丑申",
+   "sc_ok": true,
+   "keti_machine": [
+    "六仪",
+    "度厄",
+    "涉害",
+    "长度厄"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    8,
+    26,
+    31,
+    85
+   ],
+   "hints": [
+    46,
+    58
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_327_壬辰巳申.txt",
+   "day": "壬辰",
+   "yuejiang": "巳",
+   "sc": "巳寅亥",
+   "sc_declared": "巳寅亥",
+   "sc_ok": true,
+   "keti_machine": [
+    "元胎",
+    "元首",
+    "闭口"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    9,
+    26,
+    38,
+    70
+   ],
+   "hints": [
+    68
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_329_壬辰午申.txt",
+   "day": "壬辰",
+   "yuejiang": "午",
+   "sc": "寅子戌",
+   "sc_declared": "寅子戌",
+   "sc_ok": true,
+   "keti_machine": [
+    "三奇",
+    "元首",
+    "旬奇",
+    "逆间传",
+    "间传"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    9,
+    21,
+    35
+   ],
+   "hints": [
+    45,
+    67,
+    68
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_330_壬辰亥丑.txt",
+   "day": "壬辰",
+   "yuejiang": "亥",
+   "sc": "寅子戌",
+   "sc_declared": "寅子戌",
+   "sc_ok": true,
+   "keti_machine": [
+    "三奇",
+    "元首",
+    "旬奇",
+    "逆间传",
+    "闭口",
+    "间传"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    9,
+    21,
+    35
+   ],
+   "hints": [
+    43,
+    45,
+    68
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_331_癸巳辰巳.txt",
+   "day": "癸巳",
+   "yuejiang": "辰",
+   "sc": "卯寅丑",
+   "sc_declared": "卯寅丑",
+   "sc_ok": true,
+   "keti_machine": [
+    "元首",
+    "斩关",
+    "芜淫",
+    "连珠",
+    "退茹",
+    "龙战"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    7,
+    60,
+    64
+   ],
+   "hints": [
+    68
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_332_癸巳戌酉.txt",
+   "day": "癸巳",
+   "yuejiang": "戌",
+   "sc": "未申酉",
+   "sc_declared": "未申酉",
+   "sc_ok": true,
+   "keti_machine": [
+    "六仪",
+    "弹射",
+    "蒿矢",
+    "连珠",
+    "连茹",
+    "遥克"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    55
+   ],
+   "hints": [
+    40,
+    68
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_333_癸巳寅丑.txt",
+   "day": "癸巳",
+   "yuejiang": "寅",
+   "sc": "未申酉",
+   "sc_declared": "未申酉",
+   "sc_ok": true,
+   "keti_machine": [
+    "六仪",
+    "天网",
+    "弹射",
+    "蒿矢",
+    "连珠",
+    "连茹",
+    "遥克"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    55
+   ],
+   "hints": [
+    40,
+    68
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_335_癸巳戌未.txt",
+   "day": "癸巳",
+   "yuejiang": "戌",
+   "sc": "申亥寅",
+   "sc_declared": "申亥寅",
+   "sc_ok": true,
+   "keti_machine": [
+    "元胎",
+    "六仪",
+    "斩关",
+    "重审",
+    "闭口"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    26,
+    69,
+    86
+   ],
+   "hints": [
+    40,
+    68
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_336_癸巳寅亥.txt",
+   "day": "癸巳",
+   "yuejiang": "寅",
+   "sc": "申亥寅",
+   "sc_declared": "申亥寅",
+   "sc_ok": true,
+   "keti_machine": [
+    "元胎",
+    "六仪",
+    "斩关",
+    "重审",
+    "闭口"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    26,
+    86
+   ],
+   "hints": [
+    68
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_337_癸巳申卯.txt",
+   "day": "癸巳",
+   "yuejiang": "申",
+   "sc": "午亥辰",
+   "sc_declared": "午亥辰",
+   "sc_ok": true,
+   "keti_machine": [
+    "斩关",
+    "重审"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    26,
+    69,
+    72
+   ],
+   "hints": [
+    58
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_338_癸巳亥巳.txt",
+   "day": "癸巳",
+   "yuejiang": "亥",
+   "sc": "巳亥巳",
+   "sc_declared": "巳亥巳",
+   "sc_ok": true,
+   "keti_machine": [
+    "元胎",
+    "返吟",
+    "重审",
+    "闭口"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    6,
+    26,
+    60,
+    63,
+    69
+   ],
+   "hints": [
+    49
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_339_癸巳亥卯.txt",
+   "day": "癸巳",
+   "yuejiang": "亥",
+   "sc": "巳丑酉",
+   "sc_declared": "巳丑酉",
+   "sc_ok": true,
+   "keti_machine": [
+    "三合局",
+    "三合局金",
+    "从革",
+    "元首",
+    "励德"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    6,
+    31,
+    84
+   ],
+   "hints": [
+    46,
+    58
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_33_丙寅戌卯.txt",
+   "day": "丙寅",
+   "yuejiang": "戌",
+   "sc": "子未寅",
+   "sc_declared": "子未寅",
+   "sc_ok": true,
+   "keti_machine": [
+    "六仪",
+    "幼度厄",
+    "度厄",
+    "比用",
+    "知一"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    2,
+    32,
+    63,
+    86
+   ],
+   "hints": [
+    34,
+    68,
+    87
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_340_甲午巳午.txt",
+   "day": "甲午",
+   "yuejiang": "巳",
+   "sc": "子亥戌",
+   "sc_declared": "子亥戌",
+   "sc_ok": true,
+   "keti_machine": [
+    "三奇",
+    "旬奇",
+    "比用",
+    "知一",
+    "连珠",
+    "退茹"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    35,
+    60
+   ],
+   "hints": [
+    43,
+    46
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_341_甲午丑寅.txt",
+   "day": "甲午",
+   "yuejiang": "丑",
+   "sc": "子亥戌",
+   "sc_declared": "子亥戌",
+   "sc_ok": true,
+   "keti_machine": [
+    "三奇",
+    "旬奇",
+    "比用",
+    "知一",
+    "连珠",
+    "退茹"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    35,
+    69
+   ],
+   "hints": [
+    3,
+    46,
+    67
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_343_甲午寅戌.txt",
+   "day": "甲午",
+   "yuejiang": "寅",
+   "sc": "寅午戌",
+   "sc_declared": "寅午戌",
+   "sc_ok": true,
+   "keti_machine": [
+    "三合局",
+    "三合局火",
+    "三奇",
+    "元首",
+    "六仪",
+    "励德",
+    "干奇",
+    "斩关",
+    "炎上"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    5,
+    35,
+    84
+   ],
+   "hints": [
+    40,
+    46,
+    67
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_344_甲午子未.txt",
+   "day": "甲午",
+   "yuejiang": "子",
+   "sc": "子巳戌",
+   "sc_declared": "子巳戌",
+   "sc_ok": true,
+   "keti_machine": [
+    "三奇",
+    "旬奇",
+    "比用",
+    "知一"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    1,
+    21,
+    86
+   ],
+   "hints": [
+    3,
+    43
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_350_乙未未亥.txt",
+   "day": "乙未",
+   "yuejiang": "未",
+   "sc": "卯亥未",
+   "sc_declared": "卯亥未",
+   "sc_ok": true,
+   "keti_machine": [
+    "三合局",
+    "三合局木",
+    "元首",
+    "曲直",
+    "龙战"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    8,
+    36,
+    75,
+    84
+   ],
+   "hints": [
+    3,
+    45,
+    67,
+    81
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_351_乙未戌丑.txt",
+   "day": "乙未",
+   "yuejiang": "戌",
+   "sc": "丑戌未",
+   "sc_declared": "丑戌未",
+   "sc_ok": true,
+   "keti_machine": [
+    "三刑传",
+    "五坟",
+    "斩关",
+    "稼穑",
+    "重审",
+    "闭口"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    14,
+    75
+   ],
+   "hints": [
+    81,
+    87,
+    95
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_354_乙未未申.txt",
+   "day": "乙未",
+   "yuejiang": "未",
+   "sc": "戌卯午",
+   "sc_declared": "戌卯午",
+   "sc_ok": true,
+   "keti_machine": [
+    "六仪",
+    "昴星"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    2,
+    7,
+    37,
+    51,
+    66
+   ],
+   "hints": [
+    43
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_355_乙未亥戌.txt",
+   "day": "乙未",
+   "yuejiang": "亥",
+   "sc": "酉戌亥",
+   "sc_declared": "酉戌亥",
+   "sc_ok": true,
+   "keti_machine": [
+    "淫泆",
+    "蒿矢",
+    "连珠",
+    "连茹",
+    "遥克",
+    "龙战"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    35,
+    39,
+    48,
+    55,
+    69,
+    70
+   ],
+   "hints": [
+    34,
+    46
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_356_乙未申未.txt",
+   "day": "乙未",
+   "yuejiang": "申",
+   "sc": "酉戌亥",
+   "sc_declared": "酉戌亥",
+   "sc_ok": true,
+   "keti_machine": [
+    "蒿矢",
+    "连珠",
+    "连茹",
+    "遥克",
+    "龙战"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    35,
+    55,
+    60,
+    70
+   ],
+   "hints": [
+    34,
+    43,
+    46
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_359_乙未亥酉.txt",
+   "day": "乙未",
+   "yuejiang": "亥",
+   "sc": "申戌子",
+   "sc_declared": "申戌子",
+   "sc_ok": true,
+   "keti_machine": [
+    "三奇",
+    "天网",
+    "旬奇",
+    "重审",
+    "间传",
+    "顺间传"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    21,
+    35,
+    39,
+    52,
+    69,
+    80
+   ],
+   "hints": [
+    46,
+    49,
+    68
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_35_丙寅申丑.txt",
+   "day": "丙寅",
+   "yuejiang": "申",
+   "sc": "子未寅",
+   "sc_declared": "子未寅",
+   "sc_ok": true,
+   "keti_machine": [
+    "六仪",
+    "幼度厄",
+    "度厄",
+    "比用",
+    "知一"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    2,
+    32,
+    63
+   ],
+   "hints": [
+    34,
+    68,
+    87
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_360_乙未亥申.txt",
+   "day": "乙未",
+   "yuejiang": "亥",
+   "sc": "未戌丑",
+   "sc_declared": "未戌丑",
+   "sc_ok": true,
+   "keti_machine": [
+    "三刑传",
+    "五坟",
+    "励德",
+    "天狱",
+    "斩关",
+    "稼穑",
+    "重审",
+    "闭口"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    59,
+    75,
+    88
+   ],
+   "hints": [
+    43,
+    46,
+    81,
+    95
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_362_乙未未卯.txt",
+   "day": "乙未",
+   "yuejiang": "未",
+   "sc": "亥卯未",
+   "sc_declared": "亥卯未",
+   "sc_ok": true,
+   "keti_machine": [
+    "三合局",
+    "三合局木",
+    "曲直",
+    "重审"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    33,
+    76,
+    79,
+    86
+   ],
+   "hints": [
+    3,
+    43,
+    45
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_364_乙未戌巳.txt",
+   "day": "乙未",
+   "yuejiang": "戌",
+   "sc": "巳戌卯",
+   "sc_declared": "巳戌卯",
+   "sc_ok": true,
+   "keti_machine": [
+    "三奇",
+    "干奇",
+    "度厄",
+    "比用",
+    "知一",
+    "铸印"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    37,
+    86
+   ],
+   "hints": [
+    43,
+    67,
+    81
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_365_乙未亥巳.txt",
+   "day": "乙未",
+   "yuejiang": "亥",
+   "sc": "戌辰戌",
+   "sc_declared": "戌辰戌",
+   "sc_ok": true,
+   "keti_machine": [
+    "五坟",
+    "斩关",
+    "斩关发用",
+    "稼穑",
+    "返吟",
+    "重审"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    66
+   ],
+   "hints": [
+    43,
+    81,
+    95
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_366_乙未寅未.txt",
+   "day": "乙未",
+   "yuejiang": "寅",
+   "sc": "午丑申",
+   "sc_declared": "午丑申",
+   "sc_ok": true,
+   "keti_machine": [
+    "六仪",
+    "重审"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    9,
+    60
+   ],
+   "hints": [
+    34,
+    43,
+    68
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_367_乙未戌卯.txt",
+   "day": "乙未",
+   "yuejiang": "戌",
+   "sc": "午丑申",
+   "sc_declared": "午丑申",
+   "sc_ok": true,
+   "keti_machine": [
+    "六仪",
+    "重审"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    9
+   ],
+   "hints": [
+    34,
+    43,
+    68
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_369_丙申巳巳.txt",
+   "day": "丙申",
+   "yuejiang": "巳",
+   "sc": "巳申寅",
+   "sc_declared": "巳申寅",
+   "sc_ok": true,
+   "keti_machine": [
+    "三刑传",
+    "伏吟",
+    "伏吟自任",
+    "元胎"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    16,
+    21,
+    22,
+    37,
+    75,
+    89
+   ],
+   "hints": [
+    43
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_370_丙申寅寅.txt",
+   "day": "丙申",
+   "yuejiang": "寅",
+   "sc": "巳申寅",
+   "sc_declared": "巳申寅",
+   "sc_ok": true,
+   "keti_machine": [
+    "三刑传",
+    "伏吟",
+    "伏吟自任",
+    "元胎",
+    "励德"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    21,
+    22,
+    37,
+    69,
+    75,
+    89
+   ],
+   "hints": [
+    67
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_372_丙申酉酉.txt",
+   "day": "丙申",
+   "yuejiang": "酉",
+   "sc": "巳申寅",
+   "sc_declared": "巳申寅",
+   "sc_ok": true,
+   "keti_machine": [
+    "三刑传",
+    "伏吟",
+    "伏吟自任",
+    "元胎",
+    "励德"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    21,
+    22,
+    37,
+    69,
+    75,
+    89
+   ],
+   "hints": [
+    67
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_373_丙申辰丑.txt",
+   "day": "丙申",
+   "yuejiang": "辰",
+   "sc": "申亥寅",
+   "sc_declared": "申亥寅",
+   "sc_ok": true,
+   "keti_machine": [
+    "元胎",
+    "重审",
+    "闭口"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    31,
+    69,
+    76,
+    85
+   ],
+   "hints": [
+    58,
+    67
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_375_丁酉丑卯.txt",
+   "day": "丁酉",
+   "yuejiang": "丑",
+   "sc": "丑巳巳",
+   "sc_declared": "丑巳巳",
+   "sc_ok": true,
+   "keti_machine": [
+    "别责"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    6,
+    16,
+    37
+   ],
+   "hints": [
+    45,
+    82
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_377_丁酉申未.txt",
+   "day": "丁酉",
+   "yuejiang": "申",
+   "sc": "亥子丑",
+   "sc_declared": "亥子丑",
+   "sc_ok": true,
+   "keti_machine": [
+    "三奇",
+    "三奇联珠",
+    "斩关",
+    "旬奇",
+    "比用",
+    "知一",
+    "连珠",
+    "连茹"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    55,
+    85
+   ],
+   "hints": [
+    46,
+    68
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_378_丁酉午辰.txt",
+   "day": "丁酉",
+   "yuejiang": "午",
+   "sc": "酉亥丑",
+   "sc_declared": "酉亥丑",
+   "sc_ok": true,
+   "keti_machine": [
+    "励德",
+    "重审",
+    "间传",
+    "顺间传",
+    "龙战"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    6,
+    37,
+    48,
+    52
+   ],
+   "hints": [
+    3,
+    44,
+    45,
+    46,
+    58,
+    68,
+    81
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_381_丁酉寅子.txt",
+   "day": "丁酉",
+   "yuejiang": "寅",
+   "sc": "酉亥丑",
+   "sc_declared": "酉亥丑",
+   "sc_ok": true,
+   "keti_machine": [
+    "重审",
+    "间传",
+    "顺间传",
+    "龙战"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    6,
+    37,
+    52,
+    69
+   ],
+   "hints": [
+    44,
+    45,
+    46,
+    58,
+    68,
+    81
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_383_丁酉丑戌.txt",
+   "day": "丁酉",
+   "yuejiang": "丑",
+   "sc": "子卯午",
+   "sc_declared": "子卯午",
+   "sc_ok": true,
+   "keti_machine": [
+    "三交",
+    "三奇",
+    "六仪",
+    "干奇",
+    "斩关",
+    "旬奇",
+    "蒿矢",
+    "遥克",
+    "闭口"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    35,
+    69
+   ],
+   "hints": [
+    68
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_384_丁酉申辰.txt",
+   "day": "丁酉",
+   "yuejiang": "申",
+   "sc": "亥卯未",
+   "sc_declared": "亥卯未",
+   "sc_ok": true,
+   "keti_machine": [
+    "三合局",
+    "三合局木",
+    "三奇",
+    "元首",
+    "干奇",
+    "曲直"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    6,
+    35,
+    48,
+    85
+   ],
+   "hints": [
+    49,
+    68
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_386_丁酉酉巳.txt",
+   "day": "丁酉",
+   "yuejiang": "酉",
+   "sc": "亥卯未",
+   "sc_declared": "亥卯未",
+   "sc_ok": true,
+   "keti_machine": [
+    "三合局",
+    "三合局木",
+    "三奇",
+    "元首",
+    "干奇",
+    "曲直"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    6,
+    35,
+    48,
+    85
+   ],
+   "hints": [
+    49,
+    68
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_388_戊戌寅午.txt",
+   "day": "戊戌",
+   "yuejiang": "寅",
+   "sc": "寅戌午",
+   "sc_declared": "寅戌午",
+   "sc_ok": true,
+   "keti_machine": [
+    "三合局",
+    "三合局火",
+    "三奇",
+    "六仪",
+    "干奇",
+    "炎上",
+    "蒿矢",
+    "遥克"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    69,
+    76,
+    84
+   ],
+   "hints": [
+    67
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_390_戊戌丑卯.txt",
+   "day": "戊戌",
+   "yuejiang": "丑",
+   "sc": "丑亥酉",
+   "sc_declared": "丑亥酉",
+   "sc_ok": true,
+   "keti_machine": [
+    "励德",
+    "逆间传",
+    "重审",
+    "间传"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    21
+   ],
+   "hints": [
+    67,
+    68
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_391_戊戌戌午.txt",
+   "day": "戊戌",
+   "yuejiang": "戌",
+   "sc": "寅午戌",
+   "sc_declared": "寅午戌",
+   "sc_ok": true,
+   "keti_machine": [
+    "三合局",
+    "三合局火",
+    "三奇",
+    "元首",
+    "六仪",
+    "励德",
+    "干奇",
+    "炎上"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    33,
+    69
+   ],
+   "hints": [
+    46,
+    67,
+    68
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_395_己亥寅酉.txt",
+   "day": "己亥",
+   "yuejiang": "寅",
+   "sc": "巳戌卯",
+   "sc_declared": "巳戌卯",
+   "sc_ok": true,
+   "keti_machine": [
+    "励德",
+    "斩关",
+    "比用",
+    "知一",
+    "铸印"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    1,
+    37,
+    78,
+    85
+   ],
+   "hints": [
+    3,
+    43,
+    57,
+    67,
+    81
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_399_己亥卯未.txt",
+   "day": "己亥",
+   "yuejiang": "卯",
+   "sc": "未卯亥",
+   "sc_declared": "未卯亥",
+   "sc_ok": true,
+   "keti_machine": [
+    "三合局",
+    "三合局木",
+    "幼度厄",
+    "度厄",
+    "曲直",
+    "涉害"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    6,
+    63,
+    69
+   ],
+   "hints": [
+    43,
+    45,
+    67
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_39_丙寅未巳.txt",
+   "day": "丙寅",
+   "yuejiang": "未",
+   "sc": "辰午申",
+   "sc_declared": "辰午申",
+   "sc_ok": true,
+   "keti_machine": [
+    "三奇",
+    "励德",
+    "干奇",
+    "斩关",
+    "斩关发用",
+    "重审",
+    "闭口",
+    "间传",
+    "顺间传"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    52
+   ],
+   "hints": [
+    45,
+    46,
+    67
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_400_己亥午未.txt",
+   "day": "己亥",
+   "yuejiang": "午",
+   "sc": "戌酉申",
+   "sc_declared": "戌酉申",
+   "sc_ok": true,
+   "keti_machine": [
+    "元首",
+    "斩关",
+    "斩关发用",
+    "连珠",
+    "退茹"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    7,
+    9,
+    51,
+    69
+   ],
+   "hints": [
+    43
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_402_庚子寅未.txt",
+   "day": "庚子",
+   "yuejiang": "寅",
+   "sc": "戌巳子",
+   "sc_declared": "戌巳子",
+   "sc_ok": true,
+   "keti_machine": [
+    "三奇",
+    "旬奇",
+    "比用",
+    "知一"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    85
+   ],
+   "hints": [
+    68
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_405_庚子申子.txt",
+   "day": "庚子",
+   "yuejiang": "申",
+   "sc": "子申辰",
+   "sc_declared": "子申辰",
+   "sc_ok": true,
+   "keti_machine": [
+    "三合局",
+    "三合局水",
+    "三奇",
+    "斩关",
+    "旬奇",
+    "润下",
+    "重审"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    5,
+    8,
+    60,
+    77
+   ],
+   "hints": [
+    43,
+    81
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_406_庚子午戌.txt",
+   "day": "庚子",
+   "yuejiang": "午",
+   "sc": "子申辰",
+   "sc_declared": "子申辰",
+   "sc_ok": true,
+   "keti_machine": [
+    "三合局",
+    "三合局水",
+    "三奇",
+    "斩关",
+    "旬奇",
+    "润下",
+    "重审"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    5,
+    8,
+    77
+   ],
+   "hints": [
+    43,
+    81
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_408_庚子申巳.txt",
+   "day": "庚子",
+   "yuejiang": "申",
+   "sc": "午酉子",
+   "sc_declared": "午酉子",
+   "sc_ok": true,
+   "keti_machine": [
+    "三交",
+    "三奇",
+    "六仪",
+    "天网",
+    "弹射",
+    "旬奇",
+    "蒿矢",
+    "遥克",
+    "闭口"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    25,
+    35,
+    86
+   ],
+   "hints": [
+    46,
+    67,
+    68
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_409_辛丑戌巳.txt",
+   "day": "辛丑",
+   "yuejiang": "戌",
+   "sc": "卯申丑",
+   "sc_declared": "卯申丑",
+   "sc_ok": true,
+   "keti_machine": [
+    "三奇",
+    "干奇",
+    "斫轮",
+    "芜淫",
+    "重审",
+    "龙战"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    2,
+    48,
+    64
+   ],
+   "hints": [
+    43,
+    67
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_40_丙寅戌申.txt",
+   "day": "丙寅",
+   "yuejiang": "戌",
+   "sc": "辰午申",
+   "sc_declared": "辰午申",
+   "sc_ok": true,
+   "keti_machine": [
+    "三奇",
+    "励德",
+    "干奇",
+    "斩关",
+    "斩关发用",
+    "重审",
+    "闭口",
+    "间传",
+    "顺间传"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    52
+   ],
+   "hints": [
+    45,
+    46,
+    67
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_411_辛丑戌巳.txt",
+   "day": "辛丑",
+   "yuejiang": "戌",
+   "sc": "卯申丑",
+   "sc_declared": "卯申丑",
+   "sc_ok": true,
+   "keti_machine": [
+    "三奇",
+    "干奇",
+    "斫轮",
+    "芜淫",
+    "重审",
+    "龙战"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    2,
+    48,
+    64
+   ],
+   "hints": [
+    43,
+    67
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_414_辛丑戌亥.txt",
+   "day": "辛丑",
+   "yuejiang": "戌",
+   "sc": "子亥戌",
+   "sc_declared": "子亥戌",
+   "sc_ok": true,
+   "keti_machine": [
+    "三奇",
+    "励德",
+    "旬奇",
+    "连珠",
+    "退茹",
+    "重审"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    7,
+    25,
+    35,
+    69
+   ],
+   "hints": [
+    67
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_415_辛丑午巳.txt",
+   "day": "辛丑",
+   "yuejiang": "午",
+   "sc": "寅卯辰",
+   "sc_declared": "寅卯辰",
+   "sc_ok": true,
+   "keti_machine": [
+    "元首",
+    "解离",
+    "连珠",
+    "连茹"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    55,
+    86
+   ],
+   "hints": [
+    43,
+    67
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_417_壬寅申午.txt",
+   "day": "壬寅",
+   "yuejiang": "申",
+   "sc": "辰午申",
+   "sc_declared": "辰午申",
+   "sc_ok": true,
+   "keti_machine": [
+    "六仪",
+    "励德",
+    "斩关",
+    "斩关发用",
+    "重审",
+    "间传",
+    "顺间传"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    33,
+    52,
+    65,
+    86
+   ],
+   "hints": [
+    12,
+    34,
+    43,
+    45
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_418_壬寅丑酉.txt",
+   "day": "壬寅",
+   "yuejiang": "丑",
+   "sc": "未亥卯",
+   "sc_declared": "未亥卯",
+   "sc_ok": true,
+   "keti_machine": [
+    "三合局",
+    "三合局木",
+    "曲直",
+    "重审"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    2,
+    35,
+    69,
+    80
+   ],
+   "hints": [
+    68
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_41_丙寅亥申.txt",
+   "day": "丙寅",
+   "yuejiang": "亥",
+   "sc": "申亥寅",
+   "sc_declared": "申亥寅",
+   "sc_ok": true,
+   "keti_machine": [
+    "元胎",
+    "涉害",
+    "闭口"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    8,
+    31,
+    41,
+    86
+   ],
+   "hints": [
+    58
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_420_壬寅丑申.txt",
+   "day": "壬寅",
+   "yuejiang": "丑",
+   "sc": "子巳戌",
+   "sc_declared": "子巳戌",
+   "sc_ok": true,
+   "keti_machine": [
+    "三奇",
+    "斩关",
+    "旬奇",
+    "比用",
+    "知一"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    88
+   ],
+   "hints": [
+    12,
+    43,
+    67
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_421_壬寅申卯.txt",
+   "day": "壬寅",
+   "yuejiang": "申",
+   "sc": "子巳戌",
+   "sc_declared": "子巳戌",
+   "sc_ok": true,
+   "keti_machine": [
+    "三奇",
+    "斩关",
+    "旬奇",
+    "比用",
+    "知一"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    88
+   ],
+   "hints": [
+    12,
+    43,
+    67
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_422_壬寅寅申.txt",
+   "day": "壬寅",
+   "yuejiang": "寅",
+   "sc": "寅申寅",
+   "sc_declared": "寅申寅",
+   "sc_ok": true,
+   "keti_machine": [
+    "元胎",
+    "比用",
+    "知一",
+    "返吟"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    22,
+    39,
+    71,
+    79
+   ],
+   "hints": [
+    43,
+    49
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_423_壬寅辰酉.txt",
+   "day": "壬寅",
+   "yuejiang": "辰",
+   "sc": "午丑申",
+   "sc_declared": "午丑申",
+   "sc_ok": true,
+   "keti_machine": [
+    "六仪",
+    "重审"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    26,
+    31,
+    85
+   ],
+   "hints": [
+    46,
+    58,
+    67,
+    87
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_425_壬寅辰未.txt",
+   "day": "壬寅",
+   "yuejiang": "辰",
+   "sc": "巳寅亥",
+   "sc_declared": "巳寅亥",
+   "sc_ok": true,
+   "keti_machine": [
+    "元胎",
+    "元首",
+    "闭口"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    8,
+    9,
+    41,
+    69,
+    76,
+    77
+   ],
+   "hints": [
+    43,
+    58
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_426_壬寅未戌.txt",
+   "day": "壬寅",
+   "yuejiang": "未",
+   "sc": "巳寅亥",
+   "sc_declared": "巳寅亥",
+   "sc_ok": true,
+   "keti_machine": [
+    "元胎",
+    "元首",
+    "闭口"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    8,
+    9,
+    41,
+    76,
+    77,
+    86
+   ],
+   "hints": [
+    58,
+    67
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_42_丙寅未寅.txt",
+   "day": "丙寅",
+   "yuejiang": "未",
+   "sc": "子巳戌",
+   "sc_declared": "子巳戌",
+   "sc_ok": true,
+   "keti_machine": [
+    "六仪",
+    "斩关",
+    "比用",
+    "知一"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    60,
+    88
+   ],
+   "hints": [
+    53,
+    68
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_430_癸卯子丑.txt",
+   "day": "癸卯",
+   "yuejiang": "子",
+   "sc": "丑子亥",
+   "sc_declared": "丑子亥",
+   "sc_ok": true,
+   "keti_machine": [
+    "三奇",
+    "三奇联珠",
+    "天网",
+    "旬奇",
+    "连珠",
+    "退茹",
+    "重审"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    1,
+    7,
+    39,
+    69
+   ],
+   "hints": [
+    50,
+    68
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_431_癸卯辰卯.txt",
+   "day": "癸卯",
+   "yuejiang": "辰",
+   "sc": "辰巳午",
+   "sc_declared": "辰巳午",
+   "sc_ok": true,
+   "keti_machine": [
+    "六仪",
+    "斩关",
+    "斩关发用",
+    "连珠",
+    "连茹",
+    "连茹空",
+    "重审"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    17,
+    37,
+    55,
+    60,
+    73,
+    86
+   ],
+   "hints": [
+    68
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_432_癸卯申午.txt",
+   "day": "癸卯",
+   "yuejiang": "申",
+   "sc": "未酉亥",
+   "sc_declared": "未酉亥",
+   "sc_ok": true,
+   "keti_machine": [
+    "励德",
+    "弹射",
+    "蒿矢",
+    "遥克",
+    "间传",
+    "顺间传"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    6,
+    26,
+    35,
+    52
+   ],
+   "hints": [
+    3,
+    45,
+    68
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_435_癸卯未卯.txt",
+   "day": "癸卯",
+   "yuejiang": "未",
+   "sc": "酉丑巳",
+   "sc_declared": "酉丑巳",
+   "sc_ok": true,
+   "keti_machine": [
+    "三合局",
+    "三合局金",
+    "从革",
+    "涉害",
+    "龙战"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    6,
+    26,
+    31,
+    60
+   ],
+   "hints": [
+    81
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_438_癸卯卯申.txt",
+   "day": "癸卯",
+   "yuejiang": "卯",
+   "sc": "卯戌巳",
+   "sc_declared": "卯戌巳",
+   "sc_ok": true,
+   "keti_machine": [
+    "三奇",
+    "干奇",
+    "斩关",
+    "斫轮",
+    "比用",
+    "知一",
+    "芜淫",
+    "龙战"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    9,
+    64,
+    69
+   ],
+   "hints": [
+    46,
+    67,
+    68
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_439_癸卯寅辰.txt",
+   "day": "癸卯",
+   "yuejiang": "寅",
+   "sc": "亥酉未",
+   "sc_declared": "亥酉未",
+   "sc_ok": true,
+   "keti_machine": [
+    "涉害",
+    "逆间传",
+    "间传"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    6,
+    26,
+    69,
+    85
+   ],
+   "hints": [
+    45,
+    50
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_444_甲辰未丑.txt",
+   "day": "甲辰",
+   "yuejiang": "未",
+   "sc": "寅申寅",
+   "sc_declared": "寅申寅",
+   "sc_ok": true,
+   "keti_machine": [
+    "元胎",
+    "斩关",
+    "返吟",
+    "重审"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    5,
+    85
+   ],
+   "hints": [
+    45,
+    67,
+    90
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_448_乙巳戌亥.txt",
+   "day": "乙巳",
+   "yuejiang": "戌",
+   "sc": "卯寅丑",
+   "sc_declared": "卯寅丑",
+   "sc_ok": true,
+   "keti_machine": [
+    "元首",
+    "励德",
+    "斩关",
+    "连珠",
+    "退茹",
+    "退茹空",
+    "龙战"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    18,
+    76
+   ],
+   "hints": [
+    67
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_455_丙午卯申.txt",
+   "day": "丙午",
+   "yuejiang": "卯",
+   "sc": "子未寅",
+   "sc_declared": "子未寅",
+   "sc_ok": true,
+   "keti_machine": [
+    "比用",
+    "知一"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    32,
+    86
+   ],
+   "hints": [
+    34,
+    57,
+    68
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_457_丙午戌子.txt",
+   "day": "丙午",
+   "yuejiang": "戌",
+   "sc": "丑亥酉",
+   "sc_declared": "丑亥酉",
+   "sc_ok": true,
+   "keti_machine": [
+    "三奇",
+    "斩关",
+    "旬奇",
+    "逆间传",
+    "重审",
+    "间传"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    9,
+    16,
+    76
+   ],
+   "hints": [
+    45,
+    57,
+    67,
+    68
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_45_丙寅申酉.txt",
+   "day": "丙寅",
+   "yuejiang": "申",
+   "sc": "子亥戌",
+   "sc_declared": "子亥戌",
+   "sc_ok": true,
+   "keti_machine": [
+    "六仪",
+    "斩关",
+    "比用",
+    "知一",
+    "连珠",
+    "退茹"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [],
+   "hints": [
+    50,
+    68,
+    82
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_463_丙午戌巳.txt",
+   "day": "丙午",
+   "yuejiang": "戌",
+   "sc": "辰酉寅",
+   "sc_declared": "辰酉寅",
+   "sc_ok": true,
+   "keti_machine": [
+    "三奇",
+    "六仪",
+    "干奇",
+    "幼度厄",
+    "度厄",
+    "斩关",
+    "比用",
+    "知一"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    48
+   ],
+   "hints": [
+    53,
+    57,
+    67,
+    68
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_465_丁未卯戌.txt",
+   "day": "丁未",
+   "yuejiang": "卯",
+   "sc": "巳子子",
+   "sc_declared": "巳子子",
+   "sc_ok": true,
+   "keti_machine": [
+    "八专"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    76
+   ],
+   "hints": [
+    12,
+    40
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_467_丁未戌卯.txt",
+   "day": "丁未",
+   "yuejiang": "戌",
+   "sc": "酉寅寅",
+   "sc_declared": "酉寅寅",
+   "sc_ok": true,
+   "keti_machine": [
+    "八专",
+    "龙战"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    71
+   ],
+   "hints": [
+    40,
+    82
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_469_丁未辰未.txt",
+   "day": "丁未",
+   "yuejiang": "辰",
+   "sc": "亥辰辰",
+   "sc_declared": "亥辰辰",
+   "sc_ok": true,
+   "keti_machine": [
+    "三奇",
+    "八专",
+    "六仪",
+    "斩关",
+    "旬奇",
+    "闭口"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    60
+   ],
+   "hints": [
+    68,
+    81,
+    87
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_471_丁未卯寅.txt",
+   "day": "丁未",
+   "yuejiang": "卯",
+   "sc": "申申申",
+   "sc_declared": "申申申",
+   "sc_ok": true,
+   "keti_machine": [
+    "元胎",
+    "八专"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    14,
+    23,
+    24,
+    55
+   ],
+   "hints": [
+    46,
+    95
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_472_丁未子戌.txt",
+   "day": "丁未",
+   "yuejiang": "子",
+   "sc": "酉酉酉",
+   "sc_declared": "酉酉酉",
+   "sc_ok": true,
+   "keti_machine": [
+    "三交",
+    "八专",
+    "龙战"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    6,
+    14,
+    23,
+    24,
+    39,
+    52,
+    75,
+    80
+   ],
+   "hints": [
+    44,
+    45,
+    46,
+    95
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_474_丁未丑戌.txt",
+   "day": "丁未",
+   "yuejiang": "丑",
+   "sc": "亥戌戌",
+   "sc_declared": "亥戌戌",
+   "sc_ok": true,
+   "keti_machine": [
+    "三奇",
+    "八专",
+    "斩关",
+    "旬奇",
+    "闭口"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    88
+   ],
+   "hints": [
+    40,
+    68
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_476_戊申酉丑.txt",
+   "day": "戊申",
+   "yuejiang": "酉",
+   "sc": "子申辰",
+   "sc_declared": "子申辰",
+   "sc_ok": true,
+   "keti_machine": [
+    "三合局",
+    "三合局水",
+    "六仪",
+    "斩关",
+    "润下",
+    "重审"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    2,
+    83
+   ],
+   "hints": [
+    3,
+    81
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_477_戊申酉子.txt",
+   "day": "戊申",
+   "yuejiang": "酉",
+   "sc": "寅亥申",
+   "sc_declared": "寅亥申",
+   "sc_ok": true,
+   "keti_machine": [
+    "三奇",
+    "元胎",
+    "干奇",
+    "旬奇",
+    "比用",
+    "知一",
+    "闭口"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    8,
+    41,
+    63,
+    76
+   ],
+   "hints": [
+    12,
+    68
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_478_戊申未酉.txt",
+   "day": "戊申",
+   "yuejiang": "未",
+   "sc": "丑亥酉",
+   "sc_declared": "丑亥酉",
+   "sc_ok": true,
+   "keti_machine": [
+    "三奇",
+    "励德",
+    "旬奇",
+    "逆间传",
+    "重审",
+    "间传"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    36,
+    63
+   ],
+   "hints": [
+    12,
+    68
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_479_戊申酉申.txt",
+   "day": "戊申",
+   "yuejiang": "酉",
+   "sc": "戌酉午",
+   "sc_declared": "戌酉午",
+   "sc_ok": true,
+   "keti_machine": [
+    "昴星"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    37,
+    55,
+    60
+   ],
+   "hints": [
+    46
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_481_戊申巳卯.txt",
+   "day": "戊申",
+   "yuejiang": "巳",
+   "sc": "子寅辰",
+   "sc_declared": "子寅辰",
+   "sc_ok": true,
+   "keti_machine": [
+    "三奇",
+    "六仪",
+    "干奇",
+    "斩关",
+    "重审",
+    "间传",
+    "顺间传"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    52
+   ],
+   "hints": [
+    3,
+    46,
+    58,
+    81
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_485_戊申卯子.txt",
+   "day": "戊申",
+   "yuejiang": "卯",
+   "sc": "寅巳申",
+   "sc_declared": "寅巳申",
+   "sc_ok": true,
+   "keti_machine": [
+    "三刑传",
+    "三奇",
+    "元胎",
+    "干奇",
+    "弹射",
+    "蒿矢",
+    "遥克",
+    "闭口"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    35,
+    75,
+    76
+   ],
+   "hints": [
+    46,
+    67,
+    68
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_487_戊申未卯.txt",
+   "day": "戊申",
+   "yuejiang": "未",
+   "sc": "辰申子",
+   "sc_declared": "辰申子",
+   "sc_ok": true,
+   "keti_machine": [
+    "三合局",
+    "三合局水",
+    "元首",
+    "六仪",
+    "励德",
+    "润下"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    35,
+    80
+   ],
+   "hints": [
+    46
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_489_戊申丑申.txt",
+   "day": "戊申",
+   "yuejiang": "丑",
+   "sc": "卯申丑",
+   "sc_declared": "卯申丑",
+   "sc_ok": true,
+   "keti_machine": [
+    "元首",
+    "斩关",
+    "斫轮",
+    "朽木难雕",
+    "龙战"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    10,
+    60,
+    88
+   ],
+   "hints": [
+    68
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_490_戊申未寅.txt",
+   "day": "戊申",
+   "yuejiang": "未",
+   "sc": "卯申丑",
+   "sc_declared": "卯申丑",
+   "sc_ok": true,
+   "keti_machine": [
+    "元首",
+    "天网",
+    "斩关",
+    "斫轮",
+    "朽木难雕",
+    "龙战"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    10,
+    86,
+    88
+   ],
+   "hints": [
+    68
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_491_己酉戌辰.txt",
+   "day": "己酉",
+   "yuejiang": "戌",
+   "sc": "卯酉卯",
+   "sc_declared": "卯酉卯",
+   "sc_ok": true,
+   "keti_machine": [
+    "三交",
+    "返吟",
+    "重审",
+    "龙战"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    6,
+    69
+   ],
+   "hints": [
+    43,
+    68,
+    90
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_492_己酉戌卯.txt",
+   "day": "己酉",
+   "yuejiang": "戌",
+   "sc": "亥午丑",
+   "sc_declared": "亥午丑",
+   "sc_ok": true,
+   "keti_machine": [
+    "三奇",
+    "干奇",
+    "斩关",
+    "旬奇",
+    "重审"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    69,
+    86
+   ],
+   "hints": [
+    12,
+    43
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_495_己酉申午.txt",
+   "day": "己酉",
+   "yuejiang": "申",
+   "sc": "丑卯巳",
+   "sc_declared": "丑卯巳",
+   "sc_ok": true,
+   "keti_machine": [
+    "三奇",
+    "九丑",
+    "元首",
+    "干奇",
+    "间传",
+    "顺间传"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    6,
+    35,
+    37,
+    52,
+    69,
+    86
+   ],
+   "hints": [
+    43,
+    46,
+    49,
+    67,
+    68
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_496_己酉卯丑.txt",
+   "day": "己酉",
+   "yuejiang": "卯",
+   "sc": "丑卯巳",
+   "sc_declared": "丑卯巳",
+   "sc_ok": true,
+   "keti_machine": [
+    "三奇",
+    "元首",
+    "干奇",
+    "间传",
+    "顺间传"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    6,
+    15,
+    35,
+    37,
+    52
+   ],
+   "hints": [
+    46,
+    49,
+    67,
+    68
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_497_己酉未辰.txt",
+   "day": "己酉",
+   "yuejiang": "未",
+   "sc": "卯午酉",
+   "sc_declared": "卯午酉",
+   "sc_ok": true,
+   "keti_machine": [
+    "三交",
+    "励德",
+    "弹射",
+    "斩关",
+    "蒿矢",
+    "遥克",
+    "闭口",
+    "龙战"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    69
+   ],
+   "hints": [
+    43,
+    46,
+    68
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_498_己酉卯子.txt",
+   "day": "己酉",
+   "yuejiang": "卯",
+   "sc": "卯午酉",
+   "sc_declared": "卯午酉",
+   "sc_ok": true,
+   "keti_machine": [
+    "三交",
+    "弹射",
+    "斩关",
+    "蒿矢",
+    "遥克",
+    "闭口",
+    "龙战"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [],
+   "hints": [
+    46,
+    68
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_499_庚戌巳丑.txt",
+   "day": "庚戌",
+   "yuejiang": "巳",
+   "sc": "辰申子",
+   "sc_declared": "辰申子",
+   "sc_ok": true,
+   "keti_machine": [
+    "三合局",
+    "三合局水",
+    "六仪",
+    "励德",
+    "涉害",
+    "润下",
+    "解离"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    5,
+    15
+   ],
+   "hints": [
+    46,
+    67
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_49_丁卯辰丑.txt",
+   "day": "丁卯",
+   "yuejiang": "辰",
+   "sc": "酉子卯",
+   "sc_declared": "酉子卯",
+   "sc_ok": true,
+   "keti_machine": [
+    "三交",
+    "三奇",
+    "六仪",
+    "干奇",
+    "斩关",
+    "重审",
+    "闭口",
+    "龙战"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    8,
+    21,
+    31,
+    35
+   ],
+   "hints": [
+    40,
+    58
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_500_庚戌亥辰.txt",
+   "day": "庚戌",
+   "yuejiang": "亥",
+   "sc": "戌巳子",
+   "sc_declared": "戌巳子",
+   "sc_ok": true,
+   "keti_machine": [
+    "比用",
+    "知一",
+    "芜淫"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    21,
+    64,
+    69,
+    85
+   ],
+   "hints": [
+    68
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_501_庚戌巳酉.txt",
+   "day": "庚戌",
+   "yuejiang": "巳",
+   "sc": "子申辰",
+   "sc_declared": "子申辰",
+   "sc_ok": true,
+   "keti_machine": [
+    "三合局",
+    "三合局水",
+    "六仪",
+    "斩关",
+    "润下",
+    "重审"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    5,
+    77,
+    84
+   ],
+   "hints": [
+    68,
+    81
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_504_庚戌午午.txt",
+   "day": "庚戌",
+   "yuejiang": "午",
+   "sc": "申寅巳",
+   "sc_declared": "申寅巳",
+   "sc_ok": true,
+   "keti_machine": [
+    "三刑传",
+    "伏吟",
+    "伏吟自任",
+    "元胎",
+    "斩关"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    75,
+    89
+   ],
+   "hints": [
+    46,
+    67
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_505_庚戌未未.txt",
+   "day": "庚戌",
+   "yuejiang": "未",
+   "sc": "申寅巳",
+   "sc_declared": "申寅巳",
+   "sc_ok": true,
+   "keti_machine": [
+    "三刑传",
+    "伏吟",
+    "伏吟自任",
+    "元胎",
+    "斩关"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    75,
+    89
+   ],
+   "hints": [
+    46,
+    67
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_506_庚戌辰辰.txt",
+   "day": "庚戌",
+   "yuejiang": "辰",
+   "sc": "申寅巳",
+   "sc_declared": "申寅巳",
+   "sc_ok": true,
+   "keti_machine": [
+    "三刑传",
+    "伏吟",
+    "伏吟自任",
+    "元胎",
+    "斩关"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    75,
+    89
+   ],
+   "hints": [
+    46,
+    67
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_508_庚戌亥酉.txt",
+   "day": "庚戌",
+   "yuejiang": "亥",
+   "sc": "子寅辰",
+   "sc_declared": "子寅辰",
+   "sc_ok": true,
+   "keti_machine": [
+    "六仪",
+    "斩关",
+    "重审",
+    "间传",
+    "顺间传"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    5,
+    52
+   ],
+   "hints": [
+    46,
+    67,
+    81
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_509_庚戌申午.txt",
+   "day": "庚戌",
+   "yuejiang": "申",
+   "sc": "子寅辰",
+   "sc_declared": "子寅辰",
+   "sc_ok": true,
+   "keti_machine": [
+    "六仪",
+    "斩关",
+    "重审",
+    "间传",
+    "顺间传"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    5,
+    52
+   ],
+   "hints": [
+    46,
+    81
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_50_丁卯辰子.txt",
+   "day": "丁卯",
+   "yuejiang": "辰",
+   "sc": "亥卯未",
+   "sc_declared": "亥卯未",
+   "sc_ok": true,
+   "keti_machine": [
+    "三合局",
+    "三合局木",
+    "三奇",
+    "天网",
+    "干奇",
+    "曲直",
+    "涉害"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    6,
+    24
+   ],
+   "hints": [
+    3,
+    49,
+    68
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_510_庚戌戌申.txt",
+   "day": "庚戌",
+   "yuejiang": "戌",
+   "sc": "子寅辰",
+   "sc_declared": "子寅辰",
+   "sc_ok": true,
+   "keti_machine": [
+    "六仪",
+    "斩关",
+    "重审",
+    "间传",
+    "顺间传"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    5,
+    39,
+    52
+   ],
+   "hints": [
+    46,
+    81
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_513_辛亥丑酉.txt",
+   "day": "辛亥",
+   "yuejiang": "丑",
+   "sc": "未亥卯",
+   "sc_declared": "未亥卯",
+   "sc_ok": true,
+   "keti_machine": [
+    "三合局",
+    "三合局木",
+    "三奇",
+    "旬奇",
+    "曲直",
+    "比用",
+    "知一"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    21,
+    25,
+    47,
+    69
+   ],
+   "hints": [
+    45,
+    50,
+    67
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_516_辛亥卯巳.txt",
+   "day": "辛亥",
+   "yuejiang": "卯",
+   "sc": "午辰寅",
+   "sc_declared": "午辰寅",
+   "sc_ok": true,
+   "keti_machine": [
+    "元首",
+    "六仪",
+    "天网",
+    "逆间传",
+    "间传"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    8,
+    37
+   ],
+   "hints": [],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_519_壬子卯丑.txt",
+   "day": "壬子",
+   "yuejiang": "卯",
+   "sc": "辰午申",
+   "sc_declared": "辰午申",
+   "sc_ok": true,
+   "keti_machine": [
+    "六仪",
+    "天狱",
+    "天网",
+    "重审",
+    "间传",
+    "顺间传"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    21,
+    33,
+    52
+   ],
+   "hints": [
+    34,
+    45,
+    50
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_51_丁卯未卯.txt",
+   "day": "丁卯",
+   "yuejiang": "未",
+   "sc": "亥卯未",
+   "sc_declared": "亥卯未",
+   "sc_ok": true,
+   "keti_machine": [
+    "三合局",
+    "三合局木",
+    "三奇",
+    "干奇",
+    "曲直",
+    "涉害"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    6,
+    24,
+    48,
+    60,
+    85
+   ],
+   "hints": [
+    49,
+    68
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_521_壬子卯戌.txt",
+   "day": "壬子",
+   "yuejiang": "卯",
+   "sc": "巳戌卯",
+   "sc_declared": "巳戌卯",
+   "sc_ok": true,
+   "keti_machine": [
+    "斩关",
+    "重审",
+    "铸印"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    1,
+    37,
+    69,
+    86
+   ],
+   "hints": [
+    44,
+    58,
+    81
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_522_壬子未子.txt",
+   "day": "壬子",
+   "yuejiang": "未",
+   "sc": "午丑申",
+   "sc_declared": "午丑申",
+   "sc_ok": true,
+   "keti_machine": [
+    "重审"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    26,
+    31,
+    60,
+    69,
+    85
+   ],
+   "hints": [
+    46,
+    58,
+    67
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_523_壬子卯申.txt",
+   "day": "壬子",
+   "yuejiang": "卯",
+   "sc": "午丑申",
+   "sc_declared": "午丑申",
+   "sc_ok": true,
+   "keti_machine": [
+    "重审"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    26,
+    31,
+    85
+   ],
+   "hints": [
+    46,
+    58
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_524_壬子午酉.txt",
+   "day": "壬子",
+   "yuejiang": "午",
+   "sc": "午卯子",
+   "sc_declared": "午卯子",
+   "sc_ok": true,
+   "keti_machine": [
+    "三交",
+    "比用",
+    "知一",
+    "闭口"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    9,
+    19,
+    39,
+    69,
+    77
+   ],
+   "hints": [
+    67
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_526_壬子卯卯.txt",
+   "day": "壬子",
+   "yuejiang": "卯",
+   "sc": "亥子卯",
+   "sc_declared": "亥子卯",
+   "sc_ok": true,
+   "keti_machine": [
+    "三奇",
+    "伏吟",
+    "伏吟自任",
+    "旬奇"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    89
+   ],
+   "hints": [],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_527_癸丑酉戌.txt",
+   "day": "癸丑",
+   "yuejiang": "酉",
+   "sc": "子子子",
+   "sc_declared": "子子子",
+   "sc_ok": true,
+   "keti_machine": [
+    "三交",
+    "八专"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    7,
+    8,
+    21,
+    23,
+    24
+   ],
+   "hints": [
+    95
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_528_癸丑辰辰.txt",
+   "day": "癸丑",
+   "yuejiang": "辰",
+   "sc": "丑戌未",
+   "sc_declared": "丑戌未",
+   "sc_ok": true,
+   "keti_machine": [
+    "三刑传",
+    "三奇",
+    "五坟",
+    "伏吟",
+    "伏吟有克",
+    "八专",
+    "天网",
+    "干奇",
+    "游子",
+    "稼穑"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    26,
+    70,
+    75,
+    89
+   ],
+   "hints": [
+    67,
+    81,
+    95
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_530_癸丑巳丑.txt",
+   "day": "癸丑",
+   "yuejiang": "巳",
+   "sc": "酉巳巳",
+   "sc_declared": "酉巳巳",
+   "sc_ok": true,
+   "keti_machine": [
+    "八专",
+    "龙战"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    6,
+    60
+   ],
+   "hints": [
+    3,
+    44
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_531_癸丑亥午.txt",
+   "day": "癸丑",
+   "yuejiang": "亥",
+   "sc": "午午午",
+   "sc_declared": "午午午",
+   "sc_ok": true,
+   "keti_machine": [
+    "三交",
+    "八专"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    14,
+    23,
+    24,
+    75,
+    76
+   ],
+   "hints": [
+    95
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_532_癸丑未寅.txt",
+   "day": "癸丑",
+   "yuejiang": "未",
+   "sc": "午午午",
+   "sc_declared": "午午午",
+   "sc_ok": true,
+   "keti_machine": [
+    "三交",
+    "八专"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    23,
+    24,
+    69,
+    75,
+    76
+   ],
+   "hints": [
+    95
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_533_癸丑丑申.txt",
+   "day": "癸丑",
+   "yuejiang": "丑",
+   "sc": "午午午",
+   "sc_declared": "午午午",
+   "sc_ok": true,
+   "keti_machine": [
+    "三交",
+    "八专"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    23,
+    24,
+    75,
+    76
+   ],
+   "hints": [
+    95
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_534_癸丑丑未.txt",
+   "day": "癸丑",
+   "yuejiang": "丑",
+   "sc": "未丑未",
+   "sc_declared": "未丑未",
+   "sc_ok": true,
+   "keti_machine": [
+    "五坟",
+    "八专",
+    "天网",
+    "游子",
+    "稼穑",
+    "返吟"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    6,
+    13,
+    23,
+    24,
+    26,
+    70
+   ],
+   "hints": [
+    49,
+    95
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_538_癸丑午酉.txt",
+   "day": "癸丑",
+   "yuejiang": "午",
+   "sc": "戌戌戌",
+   "sc_declared": "戌戌戌",
+   "sc_ok": true,
+   "keti_machine": [
+    "三奇",
+    "五坟",
+    "八专",
+    "干奇",
+    "斩关",
+    "斩关发用",
+    "稼穑",
+    "闭口"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    23,
+    24,
+    39,
+    69,
+    70
+   ],
+   "hints": [
+    81,
+    95
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_53_戊辰未酉.txt",
+   "day": "戊辰",
+   "yuejiang": "未",
+   "sc": "丑亥酉",
+   "sc_declared": "丑亥酉",
+   "sc_ok": true,
+   "keti_machine": [
+    "三奇",
+    "励德",
+    "旬奇",
+    "芜淫",
+    "逆间传",
+    "重审",
+    "闭口",
+    "间传"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    63,
+    64,
+    69
+   ],
+   "hints": [
+    68
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_541_甲寅未午.txt",
+   "day": "甲寅",
+   "yuejiang": "未",
+   "sc": "辰卯卯",
+   "sc_declared": "辰卯卯",
+   "sc_ok": true,
+   "keti_machine": [
+    "八专"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    55,
+    69,
+    78,
+    85
+   ],
+   "hints": [
+    46
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_542_甲寅申未.txt",
+   "day": "甲寅",
+   "yuejiang": "申",
+   "sc": "辰卯卯",
+   "sc_declared": "辰卯卯",
+   "sc_ok": true,
+   "keti_machine": [
+    "八专"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    55,
+    69,
+    78,
+    85
+   ],
+   "hints": [
+    46
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_544_甲寅未辰.txt",
+   "day": "甲寅",
+   "yuejiang": "未",
+   "sc": "申巳巳",
+   "sc_declared": "申巳巳",
+   "sc_ok": true,
+   "keti_machine": [
+    "元胎",
+    "八专",
+    "闭口"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    15,
+    35,
+    76,
+    86
+   ],
+   "hints": [
+    46,
+    68
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_545_甲寅巳寅.txt",
+   "day": "甲寅",
+   "yuejiang": "巳",
+   "sc": "申巳巳",
+   "sc_declared": "申巳巳",
+   "sc_ok": true,
+   "keti_machine": [
+    "元胎",
+    "八专",
+    "闭口"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    35,
+    60,
+    76,
+    85
+   ],
+   "hints": [
+    46,
+    68
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_546_甲寅未卯.txt",
+   "day": "甲寅",
+   "yuejiang": "未",
+   "sc": "申午午",
+   "sc_declared": "申午午",
+   "sc_ok": true,
+   "keti_machine": [
+    "三奇",
+    "八专",
+    "励德",
+    "干奇"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    5,
+    35,
+    80,
+    86
+   ],
+   "hints": [
+    46,
+    67,
+    68
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_547_甲寅申卯.txt",
+   "day": "甲寅",
+   "yuejiang": "申",
+   "sc": "子未未",
+   "sc_declared": "子未未",
+   "sc_ok": true,
+   "keti_machine": [
+    "八专",
+    "度厄",
+    "解离",
+    "长度厄"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    86,
+    88
+   ],
+   "hints": [
+    3,
+    44
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_549_甲寅未寅.txt",
+   "day": "甲寅",
+   "yuejiang": "未",
+   "sc": "子未未",
+   "sc_declared": "子未未",
+   "sc_ok": true,
+   "keti_machine": [
+    "八专",
+    "度厄",
+    "解离",
+    "长度厄"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    60,
+    88
+   ],
+   "hints": [
+    44
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_54_戊辰午巳.txt",
+   "day": "戊辰",
+   "yuejiang": "午",
+   "sc": "寅午午",
+   "sc_declared": "寅午午",
+   "sc_ok": true,
+   "keti_machine": [
+    "三奇",
+    "别责",
+    "干奇"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    8,
+    55,
+    77,
+    92
+   ],
+   "hints": [
+    46
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_550_甲寅巳亥.txt",
+   "day": "甲寅",
+   "yuejiang": "巳",
+   "sc": "寅申寅",
+   "sc_declared": "寅申寅",
+   "sc_ok": true,
+   "keti_machine": [
+    "元胎",
+    "八专",
+    "六仪",
+    "芜淫",
+    "返吟"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    5,
+    63,
+    64,
+    79,
+    85
+   ],
+   "hints": [
+    45,
+    50,
+    67
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_551_甲寅丑午.txt",
+   "day": "甲寅",
+   "yuejiang": "丑",
+   "sc": "酉酉酉",
+   "sc_declared": "酉酉酉",
+   "sc_ok": true,
+   "keti_machine": [
+    "三交",
+    "八专",
+    "芜淫",
+    "龙战"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    23,
+    24,
+    63,
+    64,
+    75
+   ],
+   "hints": [
+    50,
+    87,
+    95
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_552_甲寅巳申.txt",
+   "day": "甲寅",
+   "yuejiang": "巳",
+   "sc": "丑亥亥",
+   "sc_declared": "丑亥亥",
+   "sc_ok": true,
+   "keti_machine": [
+    "三奇",
+    "八专",
+    "旬奇",
+    "闭口"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    21,
+    69,
+    77
+   ],
+   "hints": [
+    58
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_553_甲寅未戌.txt",
+   "day": "甲寅",
+   "yuejiang": "未",
+   "sc": "丑亥亥",
+   "sc_declared": "丑亥亥",
+   "sc_ok": true,
+   "keti_machine": [
+    "三奇",
+    "八专",
+    "旬奇",
+    "闭口"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    21,
+    77
+   ],
+   "hints": [
+    58
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_554_乙卯卯未.txt",
+   "day": "乙卯",
+   "yuejiang": "卯",
+   "sc": "未卯亥",
+   "sc_declared": "未卯亥",
+   "sc_ok": true,
+   "keti_machine": [
+    "三合局",
+    "三合局木",
+    "三奇",
+    "元首",
+    "天狱",
+    "旬奇",
+    "曲直"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    33,
+    47,
+    66,
+    77,
+    84
+   ],
+   "hints": [
+    45,
+    50,
+    67
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_558_乙卯卯辰.txt",
+   "day": "乙卯",
+   "yuejiang": "卯",
+   "sc": "丑子亥",
+   "sc_declared": "丑子亥",
+   "sc_ok": true,
+   "keti_machine": [
+    "三奇",
+    "三奇联珠",
+    "旬奇",
+    "连珠",
+    "退茹",
+    "退茹空",
+    "重审"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    7,
+    18
+   ],
+   "hints": [
+    58
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_55_戊辰卯寅.txt",
+   "day": "戊辰",
+   "yuejiang": "卯",
+   "sc": "寅午午",
+   "sc_declared": "寅午午",
+   "sc_ok": true,
+   "keti_machine": [
+    "三奇",
+    "别责",
+    "天网",
+    "干奇"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    8,
+    55,
+    69,
+    77
+   ],
+   "hints": [
+    46
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_562_丙辰寅午.txt",
+   "day": "丙辰",
+   "yuejiang": "寅",
+   "sc": "子申辰",
+   "sc_declared": "子申辰",
+   "sc_ok": true,
+   "keti_machine": [
+    "三合局",
+    "三合局水",
+    "三奇",
+    "励德",
+    "干奇",
+    "润下",
+    "重审"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    83,
+    86
+   ],
+   "hints": [
+    68,
+    81
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_563_丙辰寅巳.txt",
+   "day": "丙辰",
+   "yuejiang": "寅",
+   "sc": "亥申巳",
+   "sc_declared": "亥申巳",
+   "sc_ok": true,
+   "keti_machine": [
+    "三奇",
+    "元胎",
+    "旬奇",
+    "蒿矢",
+    "遥克",
+    "闭口"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    9,
+    38
+   ],
+   "hints": [],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_565_丙辰寅辰.txt",
+   "day": "丙辰",
+   "yuejiang": "寅",
+   "sc": "丑亥酉",
+   "sc_declared": "丑亥酉",
+   "sc_ok": true,
+   "keti_machine": [
+    "三奇",
+    "旬奇",
+    "逆间传",
+    "重审",
+    "间传"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    9,
+    60
+   ],
+   "hints": [
+    45
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_568_丙辰辰卯.txt",
+   "day": "丙辰",
+   "yuejiang": "辰",
+   "sc": "亥午午",
+   "sc_declared": "亥午午",
+   "sc_ok": true,
+   "keti_machine": [
+    "三奇",
+    "别责",
+    "旬奇"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    8,
+    55,
+    85
+   ],
+   "hints": [
+    46
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_569_丙辰卯子.txt",
+   "day": "丙辰",
+   "yuejiang": "卯",
+   "sc": "申亥寅",
+   "sc_declared": "申亥寅",
+   "sc_ok": true,
+   "keti_machine": [
+    "三奇",
+    "元胎",
+    "六仪",
+    "旬奇",
+    "重审",
+    "闭口"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    31,
+    35,
+    85
+   ],
+   "hints": [
+    58,
+    67,
+    68
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_570_丙辰酉午.txt",
+   "day": "丙辰",
+   "yuejiang": "酉",
+   "sc": "申亥寅",
+   "sc_declared": "申亥寅",
+   "sc_ok": true,
+   "keti_machine": [
+    "三奇",
+    "元胎",
+    "六仪",
+    "旬奇",
+    "重审",
+    "闭口"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    31,
+    35,
+    86
+   ],
+   "hints": [
+    58,
+    68
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_571_丙辰午卯.txt",
+   "day": "丙辰",
+   "yuejiang": "午",
+   "sc": "申亥寅",
+   "sc_declared": "申亥寅",
+   "sc_ok": true,
+   "keti_machine": [
+    "三奇",
+    "元胎",
+    "六仪",
+    "旬奇",
+    "重审",
+    "闭口"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    31,
+    35,
+    86
+   ],
+   "hints": [
+    58,
+    68
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_572_丙辰巳子.txt",
+   "day": "丙辰",
+   "yuejiang": "巳",
+   "sc": "寅未子",
+   "sc_declared": "寅未子",
+   "sc_ok": true,
+   "keti_machine": [
+    "六仪",
+    "斩关",
+    "重审"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    32,
+    35,
+    37,
+    76
+   ],
+   "hints": [
+    53,
+    68,
+    81
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_575_丁巳未酉.txt",
+   "day": "丁巳",
+   "yuejiang": "未",
+   "sc": "丑亥酉",
+   "sc_declared": "丑亥酉",
+   "sc_ok": true,
+   "keti_machine": [
+    "三奇",
+    "旬奇",
+    "逆间传",
+    "重审",
+    "间传"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    6
+   ],
+   "hints": [
+    45
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_577_丁巳未未.txt",
+   "day": "丁巳",
+   "yuejiang": "未",
+   "sc": "巳申寅",
+   "sc_declared": "巳申寅",
+   "sc_ok": true,
+   "keti_machine": [
+    "三刑传",
+    "伏吟",
+    "伏吟自信",
+    "元胎",
+    "六仪"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    37,
+    75,
+    89
+   ],
+   "hints": [],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_578_丁巳酉申.txt",
+   "day": "丁巳",
+   "yuejiang": "酉",
+   "sc": "申酉戌",
+   "sc_declared": "申酉戌",
+   "sc_ok": true,
+   "keti_machine": [
+    "连珠",
+    "连茹",
+    "重审"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    8,
+    21,
+    37,
+    55,
+    86
+   ],
+   "hints": [
+    46
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_579_丁巳子申.txt",
+   "day": "丁巳",
+   "yuejiang": "子",
+   "sc": "酉丑巳",
+   "sc_declared": "酉丑巳",
+   "sc_ok": true,
+   "keti_machine": [
+    "三合局",
+    "三合局金",
+    "从革",
+    "重审",
+    "龙战"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    6,
+    48,
+    84,
+    85
+   ],
+   "hints": [
+    44,
+    49,
+    81
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_57_戊辰未辰.txt",
+   "day": "戊辰",
+   "yuejiang": "未",
+   "sc": "亥寅巳",
+   "sc_declared": "亥寅巳",
+   "sc_ok": true,
+   "keti_machine": [
+    "三奇",
+    "元胎",
+    "干奇",
+    "弹射",
+    "遥克",
+    "闭口"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    31,
+    60,
+    86
+   ],
+   "hints": [
+    46,
+    58,
+    68
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_580_丁巳亥未.txt",
+   "day": "丁巳",
+   "yuejiang": "亥",
+   "sc": "酉丑巳",
+   "sc_declared": "酉丑巳",
+   "sc_ok": true,
+   "keti_machine": [
+    "三合局",
+    "三合局金",
+    "从革",
+    "重审",
+    "龙战"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    6,
+    48,
+    84,
+    85
+   ],
+   "hints": [
+    44,
+    49,
+    81
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_583_戊午卯卯.txt",
+   "day": "戊午",
+   "yuejiang": "卯",
+   "sc": "巳申寅",
+   "sc_declared": "巳申寅",
+   "sc_ok": true,
+   "keti_machine": [
+    "三刑传",
+    "三奇",
+    "伏吟",
+    "伏吟自任",
+    "元胎",
+    "六仪",
+    "干奇"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    32,
+    37,
+    75,
+    89
+   ],
+   "hints": [
+    43,
+    46,
+    67,
+    68
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_584_戊午酉酉.txt",
+   "day": "戊午",
+   "yuejiang": "酉",
+   "sc": "巳申寅",
+   "sc_declared": "巳申寅",
+   "sc_ok": true,
+   "keti_machine": [
+    "三刑传",
+    "三奇",
+    "伏吟",
+    "伏吟自任",
+    "元胎",
+    "六仪",
+    "干奇"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    32,
+    37,
+    75,
+    89
+   ],
+   "hints": [
+    46,
+    68
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_585_戊午卯寅.txt",
+   "day": "戊午",
+   "yuejiang": "卯",
+   "sc": "寅午午",
+   "sc_declared": "寅午午",
+   "sc_ok": true,
+   "keti_machine": [
+    "三奇",
+    "六仪",
+    "别责",
+    "天网",
+    "干奇"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    55,
+    78
+   ],
+   "hints": [
+    46
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_587_戊午亥戌.txt",
+   "day": "戊午",
+   "yuejiang": "亥",
+   "sc": "寅午午",
+   "sc_declared": "寅午午",
+   "sc_ok": true,
+   "keti_machine": [
+    "三奇",
+    "六仪",
+    "别责",
+    "干奇"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    55,
+    78
+   ],
+   "hints": [
+    46
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_591_己未酉辰.txt",
+   "day": "己未",
+   "yuejiang": "酉",
+   "sc": "巳子子",
+   "sc_declared": "巳子子",
+   "sc_ok": true,
+   "keti_machine": [
+    "八专",
+    "度厄",
+    "解离",
+    "长度厄"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    76,
+    86
+   ],
+   "hints": [
+    43,
+    44,
+    67,
+    82
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_594_己未午戌.txt",
+   "day": "己未",
+   "yuejiang": "午",
+   "sc": "卯卯卯",
+   "sc_declared": "卯卯卯",
+   "sc_ok": true,
+   "keti_machine": [
+    "三交",
+    "八专",
+    "芜淫",
+    "龙战"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    4,
+    6,
+    23,
+    24,
+    36,
+    63,
+    64,
+    69,
+    91
+   ],
+   "hints": [
+    45,
+    50,
+    67,
+    95
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_595_己未丑巳.txt",
+   "day": "己未",
+   "yuejiang": "丑",
+   "sc": "卯卯卯",
+   "sc_declared": "卯卯卯",
+   "sc_ok": true,
+   "keti_machine": [
+    "三交",
+    "八专",
+    "淫泆",
+    "芜淫",
+    "龙战"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    6,
+    23,
+    24,
+    36,
+    63,
+    64
+   ],
+   "hints": [
+    40,
+    43,
+    45,
+    50,
+    95
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_598_己未未未.txt",
+   "day": "己未",
+   "yuejiang": "未",
+   "sc": "未丑戌",
+   "sc_declared": "未丑戌",
+   "sc_ok": true,
+   "keti_machine": [
+    "三刑传",
+    "三奇",
+    "五坟",
+    "伏吟",
+    "伏吟自信",
+    "八专",
+    "干奇",
+    "稼穑"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    60,
+    75,
+    78,
+    92
+   ],
+   "hints": [
+    43,
+    46,
+    67,
+    81,
+    95
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_600_己未申未.txt",
+   "day": "己未",
+   "yuejiang": "申",
+   "sc": "未申申",
+   "sc_declared": "未申申",
+   "sc_ok": true,
+   "keti_machine": [
+    "八专"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    35,
+    55,
+    60
+   ],
+   "hints": [
+    3,
+    43,
+    44,
+    46,
+    67
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_601_己未卯寅.txt",
+   "day": "己未",
+   "yuejiang": "卯",
+   "sc": "未申申",
+   "sc_declared": "未申申",
+   "sc_ok": true,
+   "keti_machine": [
+    "八专"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    35,
+    55
+   ],
+   "hints": [
+    44,
+    46
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_603_己未巳卯.txt",
+   "day": "己未",
+   "yuejiang": "巳",
+   "sc": "酉酉酉",
+   "sc_declared": "酉酉酉",
+   "sc_ok": true,
+   "keti_machine": [
+    "三交",
+    "八专",
+    "淫泆",
+    "龙战"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    6,
+    23,
+    24,
+    35,
+    52,
+    75,
+    80,
+    86
+   ],
+   "hints": [
+    40,
+    43,
+    46,
+    49,
+    95
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_607_己未卯丑.txt",
+   "day": "己未",
+   "yuejiang": "卯",
+   "sc": "酉酉酉",
+   "sc_declared": "酉酉酉",
+   "sc_ok": true,
+   "keti_machine": [
+    "三交",
+    "八专",
+    "淫泆",
+    "龙战"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    6,
+    15,
+    23,
+    24,
+    35,
+    52,
+    75,
+    80
+   ],
+   "hints": [
+    40,
+    46,
+    49,
+    95
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_610_庚申酉辰.txt",
+   "day": "庚申",
+   "yuejiang": "酉",
+   "sc": "卯丑丑",
+   "sc_declared": "卯丑丑",
+   "sc_ok": true,
+   "keti_machine": [
+    "八专",
+    "斫轮",
+    "龙战"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    19,
+    77,
+    88
+   ],
+   "hints": [
+    44,
+    82
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_611_庚申申丑.txt",
+   "day": "庚申",
+   "yuejiang": "申",
+   "sc": "戌卯卯",
+   "sc_declared": "戌卯卯",
+   "sc_ok": true,
+   "keti_machine": [
+    "八专",
+    "度厄",
+    "解离",
+    "长度厄"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    85
+   ],
+   "hints": [
+    50,
+    87
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_612_庚申未子.txt",
+   "day": "庚申",
+   "yuejiang": "未",
+   "sc": "戌卯卯",
+   "sc_declared": "戌卯卯",
+   "sc_ok": true,
+   "keti_machine": [
+    "八专",
+    "度厄",
+    "解离",
+    "长度厄"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    85
+   ],
+   "hints": [
+    50,
+    87
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_614_庚申卯巳.txt",
+   "day": "庚申",
+   "yuejiang": "卯",
+   "sc": "午午午",
+   "sc_declared": "午午午",
+   "sc_ok": true,
+   "keti_machine": [
+    "三交",
+    "八专",
+    "励德",
+    "天网",
+    "芜淫"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    5,
+    23,
+    24,
+    36,
+    63,
+    64,
+    75
+   ],
+   "hints": [
+    95
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_615_庚申酉亥.txt",
+   "day": "庚申",
+   "yuejiang": "酉",
+   "sc": "午午午",
+   "sc_declared": "午午午",
+   "sc_ok": true,
+   "keti_machine": [
+    "三交",
+    "八专",
+    "励德",
+    "芜淫"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    5,
+    23,
+    24,
+    36,
+    63,
+    64,
+    75
+   ],
+   "hints": [
+    95
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_616_庚申寅卯.txt",
+   "day": "庚申",
+   "yuejiang": "寅",
+   "sc": "酉未未",
+   "sc_declared": "酉未未",
+   "sc_ok": true,
+   "keti_machine": [
+    "三奇",
+    "八专",
+    "干奇",
+    "龙战"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    37,
+    77
+   ],
+   "hints": [
+    3,
+    44,
+    46
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_617_庚申卯寅.txt",
+   "day": "庚申",
+   "yuejiang": "卯",
+   "sc": "亥酉酉",
+   "sc_declared": "亥酉酉",
+   "sc_ok": true,
+   "keti_machine": [
+    "三奇",
+    "八专",
+    "旬奇"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    37,
+    55,
+    78,
+    85
+   ],
+   "hints": [
+    46
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_619_辛酉巳寅.txt",
+   "day": "辛酉",
+   "yuejiang": "巳",
+   "sc": "卯午酉",
+   "sc_declared": "卯午酉",
+   "sc_ok": true,
+   "keti_machine": [
+    "三交",
+    "弹射",
+    "遥克",
+    "闭口",
+    "龙战"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    9,
+    92
+   ],
+   "hints": [
+    57,
+    58,
+    67
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_620_辛酉丑申.txt",
+   "day": "辛酉",
+   "yuejiang": "丑",
+   "sc": "未子巳",
+   "sc_declared": "未子巳",
+   "sc_ok": true,
+   "keti_machine": [
+    "度厄",
+    "涉害",
+    "解离"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    25,
+    32,
+    37
+   ],
+   "hints": [],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_622_辛酉卯未.txt",
+   "day": "辛酉",
+   "yuejiang": "卯",
+   "sc": "巳丑酉",
+   "sc_declared": "巳丑酉",
+   "sc_ok": true,
+   "keti_machine": [
+    "三合局",
+    "三合局金",
+    "从革",
+    "比用",
+    "知一",
+    "芜淫"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    25,
+    47,
+    48,
+    63,
+    64
+   ],
+   "hints": [
+    45,
+    46,
+    57
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_624_辛酉卯午.txt",
+   "day": "辛酉",
+   "yuejiang": "卯",
+   "sc": "午卯子",
+   "sc_declared": "午卯子",
+   "sc_ok": true,
+   "keti_machine": [
+    "三交",
+    "元首",
+    "励德",
+    "天网",
+    "闭口"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    9,
+    48
+   ],
+   "hints": [
+    46
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_625_辛酉巳申.txt",
+   "day": "辛酉",
+   "yuejiang": "巳",
+   "sc": "午卯子",
+   "sc_declared": "午卯子",
+   "sc_ok": true,
+   "keti_machine": [
+    "三交",
+    "元首",
+    "励德",
+    "闭口"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    9,
+    48
+   ],
+   "hints": [
+    46
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_628_辛酉丑丑.txt",
+   "day": "辛酉",
+   "yuejiang": "丑",
+   "sc": "酉戌未",
+   "sc_declared": "酉戌未",
+   "sc_ok": true,
+   "keti_machine": [
+    "伏吟",
+    "伏吟自信",
+    "斩关",
+    "龙战"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    8,
+    37,
+    76
+   ],
+   "hints": [
+    67
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_629_辛酉酉申.txt",
+   "day": "辛酉",
+   "yuejiang": "酉",
+   "sc": "亥子丑",
+   "sc_declared": "亥子丑",
+   "sc_ok": true,
+   "keti_machine": [
+    "三奇",
+    "三奇联珠",
+    "斩关",
+    "旬奇",
+    "连珠",
+    "连茹",
+    "重审"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    39,
+    55
+   ],
+   "hints": [
+    67,
+    82
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_631_壬戌卯寅.txt",
+   "day": "壬戌",
+   "yuejiang": "卯",
+   "sc": "亥子丑",
+   "sc_declared": "亥子丑",
+   "sc_ok": true,
+   "keti_machine": [
+    "三奇",
+    "三奇联珠",
+    "旬奇",
+    "连珠",
+    "连茹",
+    "重审"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    8,
+    55,
+    85,
+    92
+   ],
+   "hints": [
+    82
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_632_壬戌未巳.txt",
+   "day": "壬戌",
+   "yuejiang": "未",
+   "sc": "子寅辰",
+   "sc_declared": "子寅辰",
+   "sc_ok": true,
+   "keti_machine": [
+    "六仪",
+    "励德",
+    "重审",
+    "间传",
+    "顺间传"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    52,
+    78
+   ],
+   "hints": [
+    45,
+    67,
+    68,
+    81
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_633_壬戌巳卯.txt",
+   "day": "壬戌",
+   "yuejiang": "巳",
+   "sc": "子寅辰",
+   "sc_declared": "子寅辰",
+   "sc_ok": true,
+   "keti_machine": [
+    "六仪",
+    "励德",
+    "重审",
+    "间传",
+    "顺间传"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    52,
+    78
+   ],
+   "hints": [
+    45,
+    67,
+    68,
+    81
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_634_壬戌亥申.txt",
+   "day": "壬戌",
+   "yuejiang": "亥",
+   "sc": "辰未戌",
+   "sc_declared": "辰未戌",
+   "sc_ok": true,
+   "keti_machine": [
+    "五坟",
+    "天狱",
+    "弹射",
+    "稼穑",
+    "芜淫",
+    "蒿矢",
+    "遥克",
+    "闭口"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    11,
+    64,
+    70,
+    86
+   ],
+   "hints": [
+    68,
+    81,
+    95
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_635_壬戌巳寅.txt",
+   "day": "壬戌",
+   "yuejiang": "巳",
+   "sc": "辰未戌",
+   "sc_declared": "辰未戌",
+   "sc_ok": true,
+   "keti_machine": [
+    "五坟",
+    "弹射",
+    "稼穑",
+    "芜淫",
+    "蒿矢",
+    "遥克",
+    "闭口"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    11,
+    64,
+    70
+   ],
+   "hints": [
+    67,
+    68,
+    81,
+    95
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_636_壬戌未丑.txt",
+   "day": "壬戌",
+   "yuejiang": "未",
+   "sc": "巳亥巳",
+   "sc_declared": "巳亥巳",
+   "sc_ok": true,
+   "keti_machine": [
+    "三奇",
+    "元胎",
+    "励德",
+    "斩关",
+    "旬奇",
+    "返吟",
+    "重审"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    26,
+    70,
+    86
+   ],
+   "hints": [
+    3,
+    44,
+    49
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_639_壬戌寅巳.txt",
+   "day": "壬戌",
+   "yuejiang": "寅",
+   "sc": "巳寅亥",
+   "sc_declared": "巳寅亥",
+   "sc_ok": true,
+   "keti_machine": [
+    "三奇",
+    "元胎",
+    "元首",
+    "六仪",
+    "旬奇",
+    "闭口"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    9,
+    26,
+    70
+   ],
+   "hints": [
+    68
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_63_己巳戌丑.txt",
+   "day": "己巳",
+   "yuejiang": "戌",
+   "sc": "寅亥申",
+   "sc_declared": "寅亥申",
+   "sc_ok": true,
+   "keti_machine": [
+    "元胎",
+    "弹射",
+    "斩关",
+    "蒿矢",
+    "遥克",
+    "闭口"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    86
+   ],
+   "hints": [
+    68
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_640_癸亥卯辰.txt",
+   "day": "癸亥",
+   "yuejiang": "卯",
+   "sc": "戌酉申",
+   "sc_declared": "戌酉申",
+   "sc_ok": true,
+   "keti_machine": [
+    "三奇",
+    "元首",
+    "天网",
+    "干奇",
+    "斩关",
+    "斩关发用",
+    "连珠",
+    "退茹"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    51
+   ],
+   "hints": [
+    34,
+    67
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_642_癸亥未巳.txt",
+   "day": "癸亥",
+   "yuejiang": "未",
+   "sc": "丑卯巳",
+   "sc_declared": "丑卯巳",
+   "sc_ok": true,
+   "keti_machine": [
+    "励德",
+    "涉害",
+    "间传",
+    "顺间传"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    6,
+    26,
+    37,
+    52
+   ],
+   "hints": [
+    3,
+    44,
+    45,
+    68
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_644_癸亥酉午.txt",
+   "day": "癸亥",
+   "yuejiang": "酉",
+   "sc": "辰未戌",
+   "sc_declared": "辰未戌",
+   "sc_ok": true,
+   "keti_machine": [
+    "三奇",
+    "五坟",
+    "元首",
+    "干奇",
+    "斩关",
+    "斩关发用",
+    "稼穑",
+    "闭口"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    65,
+    86
+   ],
+   "hints": [
+    68,
+    81,
+    95
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_645_癸亥酉午.txt",
+   "day": "癸亥",
+   "yuejiang": "酉",
+   "sc": "辰未戌",
+   "sc_declared": "辰未戌",
+   "sc_ok": true,
+   "keti_machine": [
+    "三奇",
+    "五坟",
+    "元首",
+    "干奇",
+    "斩关",
+    "斩关发用",
+    "稼穑",
+    "闭口"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    65,
+    86
+   ],
+   "hints": [
+    68,
+    81,
+    95
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_648_癸亥酉辰.txt",
+   "day": "癸亥",
+   "yuejiang": "酉",
+   "sc": "午亥辰",
+   "sc_declared": "午亥辰",
+   "sc_ok": true,
+   "keti_machine": [
+    "三奇",
+    "斩关",
+    "旬奇",
+    "重审"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    24,
+    75
+   ],
+   "hints": [
+    58
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_649_癸亥卯酉.txt",
+   "day": "癸亥",
+   "yuejiang": "卯",
+   "sc": "巳亥巳",
+   "sc_declared": "巳亥巳",
+   "sc_ok": true,
+   "keti_machine": [
+    "三奇",
+    "元胎",
+    "励德",
+    "旬奇",
+    "返吟",
+    "重审"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    6,
+    26,
+    86
+   ],
+   "hints": [
+    44,
+    49
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_650_癸亥未亥.txt",
+   "day": "癸亥",
+   "yuejiang": "未",
+   "sc": "未卯亥",
+   "sc_declared": "未卯亥",
+   "sc_ok": true,
+   "keti_machine": [
+    "三合局",
+    "三合局木",
+    "三奇",
+    "幼度厄",
+    "度厄",
+    "旬奇",
+    "曲直",
+    "涉害"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    6,
+    9,
+    60,
+    84
+   ],
+   "hints": [
+    46,
+    68
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_651_癸亥未酉.txt",
+   "day": "癸亥",
+   "yuejiang": "未",
+   "sc": "未巳卯",
+   "sc_declared": "未巳卯",
+   "sc_ok": true,
+   "keti_machine": [
+    "蒿矢",
+    "逆间传",
+    "遥克",
+    "间传"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    6,
+    26
+   ],
+   "hints": [
+    45,
+    68
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_652_癸亥卯亥.txt",
+   "day": "癸亥",
+   "yuejiang": "卯",
+   "sc": "酉丑巳",
+   "sc_declared": "酉丑巳",
+   "sc_ok": true,
+   "keti_machine": [
+    "三合局",
+    "三合局金",
+    "从革",
+    "度厄",
+    "涉害",
+    "长度厄",
+    "龙战"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    6,
+    26,
+    31,
+    60,
+    84,
+    92
+   ],
+   "hints": [
+    3,
+    44,
+    68,
+    81
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_69_己巳戌申.txt",
+   "day": "己巳",
+   "yuejiang": "戌",
+   "sc": "亥丑卯",
+   "sc_declared": "亥丑卯",
+   "sc_ok": true,
+   "keti_machine": [
+    "三奇",
+    "干奇",
+    "弹射",
+    "旬奇",
+    "遥克",
+    "间传",
+    "顺间传"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    6,
+    35,
+    52,
+    86
+   ],
+   "hints": [
+    43,
+    46,
+    49,
+    58,
+    68
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_6_甲子卯寅.txt",
+   "day": "甲子",
+   "yuejiang": "卯",
+   "sc": "辰巳午",
+   "sc_declared": "辰巳午",
+   "sc_ok": true,
+   "keti_machine": [
+    "三奇",
+    "干奇",
+    "连珠",
+    "连茹",
+    "重审"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    37,
+    55,
+    66,
+    85
+   ],
+   "hints": [
+    43,
+    46
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_70_庚午亥卯.txt",
+   "day": "庚午",
+   "yuejiang": "亥",
+   "sc": "子申辰",
+   "sc_declared": "子申辰",
+   "sc_ok": true,
+   "keti_machine": [
+    "三合局",
+    "三合局水",
+    "六仪",
+    "斩关",
+    "涉害",
+    "润下"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    5,
+    77,
+    86
+   ],
+   "hints": [
+    43,
+    81
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_74_庚午午午.txt",
+   "day": "庚午",
+   "yuejiang": "午",
+   "sc": "申寅巳",
+   "sc_declared": "申寅巳",
+   "sc_ok": true,
+   "keti_machine": [
+    "三刑传",
+    "伏吟",
+    "伏吟自任",
+    "元胎"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    60,
+    70,
+    75,
+    89
+   ],
+   "hints": [
+    43,
+    46,
+    67
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_76_辛未酉寅.txt",
+   "day": "辛未",
+   "yuejiang": "酉",
+   "sc": "酉辰亥",
+   "sc_declared": "酉辰亥",
+   "sc_ok": true,
+   "keti_machine": [
+    "涉害",
+    "龙战"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    63,
+    76,
+    86
+   ],
+   "hints": [
+    46
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_7_甲子子戌.txt",
+   "day": "甲子",
+   "yuejiang": "子",
+   "sc": "辰午申",
+   "sc_declared": "辰午申",
+   "sc_ok": true,
+   "keti_machine": [
+    "三奇",
+    "干奇",
+    "斩关",
+    "斩关发用",
+    "涉害",
+    "间传",
+    "顺间传"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    5,
+    8,
+    52,
+    66,
+    85
+   ],
+   "hints": [
+    43,
+    46,
+    58,
+    68
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_87_癸酉丑申.txt",
+   "day": "癸酉",
+   "yuejiang": "丑",
+   "sc": "未子巳",
+   "sc_declared": "未子巳",
+   "sc_ok": true,
+   "keti_machine": [
+    "六仪",
+    "度厄",
+    "比用",
+    "知一"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    1,
+    37
+   ],
+   "hints": [
+    67,
+    68
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_89_癸酉戌卯.txt",
+   "day": "癸酉",
+   "yuejiang": "戌",
+   "sc": "亥午丑",
+   "sc_declared": "亥午丑",
+   "sc_ok": true,
+   "keti_machine": [
+    "三奇",
+    "斩关",
+    "旬奇",
+    "涉害"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    9,
+    77,
+    85
+   ],
+   "hints": [
+    46
+   ],
+   "manual": 7
+  },
+  {
+   "file": "cases\\huixuan\\hx_95_甲戌巳辰.txt",
+   "day": "甲戌",
+   "yuejiang": "巳",
+   "sc": "辰巳午",
+   "sc_declared": "辰巳午",
+   "sc_ok": true,
+   "keti_machine": [
+    "三奇",
+    "干奇",
+    "比用",
+    "知一",
+    "连珠",
+    "连茹"
+   ],
+   "keti_book": [],
+   "warnings": [],
+   "hits": [
+    21,
+    37,
+    55,
+    85
+   ],
+   "hints": [
+    46
+   ],
+   "manual": 7
+  }
+ ]
+}

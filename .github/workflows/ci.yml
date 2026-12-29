@@ -1,0 +1,38 @@
+name: ci
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install deps
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install -r daliuren-bifa/requirements.txt mcp
+      - name: Prepare prompt/skill copies (verify_prompt P8 / G22)
+        run: |
+          mkdir -p ~/Documents ~/.agents/skills/daliuren-bifa/prompts
+          cp 大六壬提示词V10.3.md ~/Documents/大六壬提示词V10.3.md
+          cp 大六壬提示词V10.3.md ~/.agents/skills/daliuren-bifa/prompts/大六壬提示词V10.3.md
+          cp daliuren-bifa/skill/daliuren-bifa/SKILL.md ~/.agents/skills/daliuren-bifa/SKILL.md
+      - name: Unit tests (172)
+        working-directory: daliuren-bifa
+        run: python -m unittest discover -s tests -t .
+      - name: Regression gates (23)
+        working-directory: daliuren-bifa
+        run: python tools/gates.py
+      - name: Prompt checks (9)
+        working-directory: daliuren-bifa
+        run: python tools/verify_prompt.py
+      - name: CLI smoke (anchor case)
+        working-directory: daliuren-bifa
+        run: |
+          python duanke.py --case cases/anchors/case_20261025_renshen_yikao.txt \
+            --question "占女儿艺术高考" --category 科名 --compact | head -c 400

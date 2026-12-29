@@ -1,0 +1,902 @@
+[
+ {
+  "id": 1,
+  "name": "前後引從陞遷吉",
+  "name_simp": "前后引从升迁吉",
+  "original": "前後引從陞遷吉",
+  "note": "",
+  "file": "data/rules_source/001_前後引從陞遷吉.md",
+  "chars": 798
+ },
+ {
+  "id": 2,
+  "name": "首尾相見始終宜",
+  "name_simp": "首尾相见始终宜",
+  "original": "首尾相見始終宜",
+  "note": "",
+  "file": "data/rules_source/002_首尾相見始終宜.md",
+  "chars": 399
+ },
+ {
+  "id": 3,
+  "name": "簾幕貴人高甲第",
+  "name_simp": "帘幕贵人高甲第",
+  "original": "簾幕貴人高甲第",
+  "note": "",
+  "file": "data/rules_source/003_簾幕貴人高甲第.md",
+  "chars": 707
+ },
+ {
+  "id": 4,
+  "name": "催官使者赴官期",
+  "name_simp": "催官使者赴官期",
+  "original": "催官使者赴官期",
+  "note": "",
+  "file": "data/rules_source/004_催官使者赴官期.md",
+  "chars": 217
+ },
+ {
+  "id": 5,
+  "name": "六陽數足須公用",
+  "name_simp": "六阳数足须公用",
+  "original": "六陽數足須公用",
+  "note": "",
+  "file": "data/rules_source/005_六陽數足須公用.md",
+  "chars": 305
+ },
+ {
+  "id": 6,
+  "name": "六陰相繼儘昏迷",
+  "name_simp": "六阴相继尽昏迷",
+  "original": "六陰相繼儘昏迷",
+  "note": "",
+  "file": "data/rules_source/006_六陰相繼儘昏迷.md",
+  "chars": 354
+ },
+ {
+  "id": 7,
+  "name": "旺祿臨身徒妄作",
+  "name_simp": "旺禄临身徒妄作",
+  "original": "旺祿臨身徒妄作",
+  "note": "底本此处作「禄」，與「祿」同字異寫。",
+  "file": "data/rules_source/007_旺祿臨身徒妄作.md",
+  "chars": 617
+ },
+ {
+  "id": 8,
+  "name": "權攝不正祿臨支",
+  "name_simp": "权摄不正禄临支",
+  "original": "權攝不正祿臨支",
+  "note": "底本「禄」同。",
+  "file": "data/rules_source/008_權攝不正祿臨支.md",
+  "chars": 244
+ },
+ {
+  "id": 9,
+  "name": "避難逃生須棄舊",
+  "name_simp": "避难逃生须弃旧",
+  "original": "避難逃生須棄舊",
+  "note": "",
+  "file": "data/rules_source/009_避難逃生須棄舊.md",
+  "chars": 779
+ },
+ {
+  "id": 10,
+  "name": "朽木難雕别作爲",
+  "name_simp": "朽木难雕别作为",
+  "original": "朽木難雕别作爲",
+  "note": "",
+  "file": "data/rules_source/010_朽木難雕别作爲.md",
+  "chars": 103
+ },
+ {
+  "id": 11,
+  "name": "衆鬼雖彰全不畏",
+  "name_simp": "众鬼虽彰全不畏",
+  "original": "衆鬼雖彰全不畏",
+  "note": "",
+  "file": "data/rules_source/011_衆鬼雖彰全不畏.md",
+  "chars": 934
+ },
+ {
+  "id": 12,
+  "name": "須憂狐假虎威儀",
+  "name_simp": "须忧狐假虎威仪",
+  "original": "須憂狐假虎威儀",
+  "note": "底本一百句作「須憂」，卷内標題作「雖憂」，義當作「須」。",
+  "file": "data/rules_source/012_須憂狐假虎威儀.md",
+  "chars": 151
+ },
+ {
+  "id": 13,
+  "name": "鬼賊當時無畏忌",
+  "name_simp": "鬼贼当时无畏忌",
+  "original": "鬼賊當時無畏忌",
+  "note": "",
+  "file": "data/rules_source/013_鬼賊當時無畏忌.md",
+  "chars": 124
+ },
+ {
+  "id": 14,
+  "name": "傳財大旺返財虧",
+  "name_simp": "传财大旺返财亏",
+  "original": "傳財大旺返財虧",
+  "note": "卷内標題作「傳財太旺」，底本一百句作「大旺」。",
+  "file": "data/rules_source/014_傳財大旺返財虧.md",
+  "chars": 186
+ },
+ {
+  "id": 15,
+  "name": "脱上逢脱防虚詐",
+  "name_simp": "脱上逢脱防虚诈",
+  "original": "脱上逢脱防虚詐",
+  "note": "",
+  "file": "data/rules_source/015_脱上逢脱防虚詐.md",
+  "chars": 404
+ },
+ {
+  "id": 16,
+  "name": "空上逢空事莫追",
+  "name_simp": "空上逢空事莫追",
+  "original": "空上逢空事莫追",
+  "note": "卷内標題作「空上乘空」，底本一百句作「逢空」。",
+  "file": "data/rules_source/016_空上逢空事莫追.md",
+  "chars": 183
+ },
+ {
+  "id": 17,
+  "name": "進茹空亡宜退步",
+  "name_simp": "进茹空亡宜退步",
+  "original": "進茹空亡宜退步",
+  "note": "",
+  "file": "data/rules_source/017_進茹空亡宜退步.md",
+  "chars": 220
+ },
+ {
+  "id": 18,
+  "name": "脚踏空亡進用宜",
+  "name_simp": "脚踏空亡进用宜",
+  "original": "脚踏空亡進用宜",
+  "note": "卷内標題作「踏脚空亡」，字序異。",
+  "file": "data/rules_source/018_脚踏空亡進用宜.md",
+  "chars": 324
+ },
+ {
+  "id": 19,
+  "name": "胎財生氣妻懷孕",
+  "name_simp": "胎财生气妻怀孕",
+  "original": "胎財生氣妻懷孕",
+  "note": "",
+  "file": "data/rules_source/019_胎財生氣妻懷孕.md",
+  "chars": 1603
+ },
+ {
+  "id": 20,
+  "name": "胎財死炁損胎推",
+  "name_simp": "胎财死气损胎推",
+  "original": "胎財死炁損胎推",
+  "note": "卷内標題作「死氣」，底本一百句作「死炁」。",
+  "file": "data/rules_source/020_胎財死炁損胎推.md",
+  "chars": 100
+ },
+ {
+  "id": 21,
+  "name": "交車相合交關利",
+  "name_simp": "交车相合交关利",
+  "original": "交車相合交關利",
+  "note": "",
+  "file": "data/rules_source/021_交車相合交關利.md",
+  "chars": 669
+ },
+ {
+  "id": 22,
+  "name": "上下相合兩心齊",
+  "name_simp": "上下相合两心齐",
+  "original": "上下相合兩心齊",
+  "note": "卷内標題作「上下皆合」，底本一百句作「相合」。",
+  "file": "data/rules_source/022_上下相合兩心齊.md",
+  "chars": 605
+ },
+ {
+  "id": 23,
+  "name": "彼求我事支傳干",
+  "name_simp": "彼求我事支传干",
+  "original": "彼求我事支傳干",
+  "note": "",
+  "file": "data/rules_source/023_彼求我事支傳干.md",
+  "chars": 78
+ },
+ {
+  "id": 24,
+  "name": "我求彼事干傳支",
+  "name_simp": "我求彼事干传支",
+  "original": "我求彼事干傳支",
+  "note": "",
+  "file": "data/rules_source/024_我求彼事干傳支.md",
+  "chars": 113
+ },
+ {
+  "id": 25,
+  "name": "金日逢丁凶禍動",
+  "name_simp": "金日逢丁凶祸动",
+  "original": "金日逢丁凶禍動",
+  "note": "",
+  "file": "data/rules_source/025_金日逢丁凶禍動.md",
+  "chars": 1243
+ },
+ {
+  "id": 26,
+  "name": "水日逢丁財動之",
+  "name_simp": "水日逢丁财动之",
+  "original": "水日逢丁財動之",
+  "note": "",
+  "file": "data/rules_source/026_水日逢丁財動之.md",
+  "chars": 625
+ },
+ {
+  "id": 27,
+  "name": "傳財化鬼財休覓",
+  "name_simp": "传财化鬼财休觅",
+  "original": "傳財化鬼財休覓",
+  "note": "",
+  "file": "data/rules_source/027_傳財化鬼財休覓.md",
+  "chars": 782
+ },
+ {
+  "id": 28,
+  "name": "傳鬼化財財險危",
+  "name_simp": "传鬼化财财险危",
+  "original": "傳鬼化財財險危",
+  "note": "卷内標題作「傳鬼化財錢險危」，義當作「財」。",
+  "file": "data/rules_source/028_傳鬼化財財險危.md",
+  "chars": 537
+ },
+ {
+  "id": 29,
+  "name": "眷屬豐盈居狹宅",
+  "name_simp": "眷属丰盈居狭宅",
+  "original": "眷屬豐盈居狹宅",
+  "note": "",
+  "file": "data/rules_source/029_眷屬豐盈居狹宅.md",
+  "chars": 292
+ },
+ {
+  "id": 30,
+  "name": "屋宅寬廣致人衰",
+  "name_simp": "屋宅宽广致人衰",
+  "original": "屋宅寬廣致人衰",
+  "note": "",
+  "file": "data/rules_source/030_屋宅寬廣致人衰.md",
+  "chars": 338
+ },
+ {
+  "id": 31,
+  "name": "三傳遞生人舉薦",
+  "name_simp": "三传递生人举荐",
+  "original": "三傳遞生人舉薦",
+  "note": "",
+  "file": "data/rules_source/031_三傳遞生人舉薦.md",
+  "chars": 434
+ },
+ {
+  "id": 32,
+  "name": "三傳互尅衆人欺",
+  "name_simp": "三传互克众人欺",
+  "original": "三傳互尅衆人欺",
+  "note": "",
+  "file": "data/rules_source/032_三傳互尅衆人欺.md",
+  "chars": 504
+ },
+ {
+  "id": 33,
+  "name": "有始無終難變易",
+  "name_simp": "有始无终难变易",
+  "original": "有始無終難變易",
+  "note": "",
+  "file": "data/rules_source/033_有始無終難變易.md",
+  "chars": 345
+ },
+ {
+  "id": 34,
+  "name": "苦去甘來樂裏悲",
+  "name_simp": "苦去甘来乐里悲",
+  "original": "苦去甘來樂裏悲",
+  "note": "",
+  "file": "data/rules_source/034_苦去甘來樂裏悲.md",
+  "chars": 827
+ },
+ {
+  "id": 35,
+  "name": "人宅受脱俱招盜",
+  "name_simp": "人宅受脱俱招盗",
+  "original": "人宅受脱俱招盜",
+  "note": "",
+  "file": "data/rules_source/035_人宅受脱俱招盜.md",
+  "chars": 338
+ },
+ {
+  "id": 36,
+  "name": "干支皆敗勢傾頽",
+  "name_simp": "干支皆败势倾颓",
+  "original": "干支皆敗勢傾頽",
+  "note": "",
+  "file": "data/rules_source/036_干支皆敗勢傾頽.md",
+  "chars": 303
+ },
+ {
+  "id": 37,
+  "name": "末助初兮三等論",
+  "name_simp": "末助初兮三等论",
+  "original": "末助初兮三等論",
+  "note": "",
+  "file": "data/rules_source/037_末助初兮三等論.md",
+  "chars": 686
+ },
+ {
+  "id": 38,
+  "name": "閉口卦體兩般推",
+  "name_simp": "闭口卦体两般推",
+  "original": "閉口卦體兩般推",
+  "note": "",
+  "file": "data/rules_source/038_閉口卦體兩般推.md",
+  "chars": 815
+ },
+ {
+  "id": 39,
+  "name": "太陽照武宜擒賊",
+  "name_simp": "太阳照武宜擒贼",
+  "original": "太陽照武宜擒賊",
+  "note": "",
+  "file": "data/rules_source/039_太陽照武宜擒賊.md",
+  "chars": 763
+ },
+ {
+  "id": 40,
+  "name": "后合占婚豈用媒",
+  "name_simp": "后合占婚岂用媒",
+  "original": "后合占婚豈用媒",
+  "note": "卷内標題作「豈用謀」。",
+  "file": "data/rules_source/040_后合占婚豈用媒.md",
+  "chars": 142
+ },
+ {
+  "id": 41,
+  "name": "富貴干支逢祿馬",
+  "name_simp": "富贵干支逢禄马",
+  "original": "富貴干支逢祿馬",
+  "note": "底本「禄」同。",
+  "file": "data/rules_source/041_富貴干支逢祿馬.md",
+  "chars": 73
+ },
+ {
+  "id": 42,
+  "name": "尊崇傳内遇三奇",
+  "name_simp": "尊崇传内遇三奇",
+  "original": "尊崇傳内遇三奇",
+  "note": "底本一百句作「侍内」，卷内標題作「傳内」，義當作「傳」。",
+  "file": "data/rules_source/042_尊崇傳内遇三奇.md",
+  "chars": 235
+ },
+ {
+  "id": 43,
+  "name": "害貴訟直作屈斷",
+  "name_simp": "害贵讼直作屈断",
+  "original": "害貴訟直作屈斷",
+  "note": "底本一百句作「遭曲斷」，卷内標題作「作屈斷」。",
+  "file": "data/rules_source/043_害貴訟直作屈斷.md",
+  "chars": 178
+ },
+ {
+  "id": 44,
+  "name": "課傳俱貴轉無依",
+  "name_simp": "课传俱贵转无依",
+  "original": "課傳俱貴轉無依",
+  "note": "",
+  "file": "data/rules_source/044_課傳俱貴轉無依.md",
+  "chars": 157
+ },
+ {
+  "id": 45,
+  "name": "晝夜貴加求兩貴",
+  "name_simp": "昼夜贵加求两贵",
+  "original": "晝夜貴加求兩貴",
+  "note": "",
+  "file": "data/rules_source/045_晝夜貴加求兩貴.md",
+  "chars": 370
+ },
+ {
+  "id": 46,
+  "name": "貴人蹉跌事參差",
+  "name_simp": "贵人蹉跌事参差",
+  "original": "貴人蹉跌事參差",
+  "note": "卷内標題作「差迭」，底本一百句作「蹉跌」。",
+  "file": "data/rules_source/046_貴人蹉跌事參差.md",
+  "chars": 296
+ },
+ {
+  "id": 47,
+  "name": "貴雖坐獄宜臨干",
+  "name_simp": "贵虽坐狱宜临干",
+  "original": "貴雖坐獄宜臨干",
+  "note": "卷内標題作「貴雖在獄」，底本一百句作「坐獄」。",
+  "file": "data/rules_source/047_貴雖坐獄宜臨干.md",
+  "chars": 111
+ },
+ {
+  "id": 48,
+  "name": "鬼乘天乙乃神祗",
+  "name_simp": "鬼乘天乙乃神祗",
+  "original": "鬼乘天乙乃神祗",
+  "note": "",
+  "file": "data/rules_source/048_鬼乘天乙乃神祗.md",
+  "chars": 195
+ },
+ {
+  "id": 49,
+  "name": "兩貴受尅難干貴",
+  "name_simp": "两贵受克难干贵",
+  "original": "兩貴受尅難干貴",
+  "note": "",
+  "file": "data/rules_source/049_兩貴受尅難干貴.md",
+  "chars": 341
+ },
+ {
+  "id": 50,
+  "name": "二貴皆空虚喜期",
+  "name_simp": "二贵皆空虚喜期",
+  "original": "二貴皆空虚喜期",
+  "note": "",
+  "file": "data/rules_source/050_二貴皆空虚喜期.md",
+  "chars": 132
+ },
+ {
+  "id": 51,
+  "name": "魁度天門關隔定",
+  "name_simp": "魁度天门关隔定",
+  "original": "魁度天門關隔定",
+  "note": "",
+  "file": "data/rules_source/051_魁度天門關隔定.md",
+  "chars": 175
+ },
+ {
+  "id": 52,
+  "name": "罡塞鬼户任謀爲",
+  "name_simp": "罡塞鬼户任谋为",
+  "original": "罡雖鬼户任謀爲",
+  "note": "底本一百句作「罡雖鬼户」，卷内標題作「罡塞鬼户」，義當作「塞」。",
+  "file": "data/rules_source/052_罡塞鬼户任謀爲.md",
+  "chars": 474
+ },
+ {
+  "id": 53,
+  "name": "兩蛇夾墓凶難免",
+  "name_simp": "两蛇夹墓凶难免",
+  "original": "兩蛇夾墓凶難免",
+  "note": "",
+  "file": "data/rules_source/053_兩蛇夾墓凶難免.md",
+  "chars": 313
+ },
+ {
+  "id": 54,
+  "name": "虎視逢虎力難施",
+  "name_simp": "虎视逢虎力难施",
+  "original": "虎視逢虎力難施",
+  "note": "底本末句作「力難施」，卷内標題作「虎視：逢虎力難施」。",
+  "file": "data/rules_source/054_虎視逢虎力難施.md",
+  "chars": 391
+ },
+ {
+  "id": 55,
+  "name": "所謀多拙逢羅網",
+  "name_simp": "所谋多拙逢罗网",
+  "original": "所謀多拙逢羅網",
+  "note": "",
+  "file": "data/rules_source/055_所謀多拙逢羅網.md",
+  "chars": 280
+ },
+ {
+  "id": 56,
+  "name": "天網自裹已招非",
+  "name_simp": "天网自裹已招非",
+  "original": "天網自裹巳招非",
+  "note": "卷内標題作「巳招非」，底本一百句作「已」。",
+  "file": "data/rules_source/056_天網自裹已招非.md",
+  "chars": 263
+ },
+ {
+  "id": 57,
+  "name": "費有餘而得不足",
+  "name_simp": "费有余而得不足",
+  "original": "費有餘而得不足",
+  "note": "",
+  "file": "data/rules_source/057_費有餘而得不足.md",
+  "chars": 349
+ },
+ {
+  "id": 58,
+  "name": "用破身心無所歸",
+  "name_simp": "用破身心无所归",
+  "original": "用破身心無所歸",
+  "note": "",
+  "file": "data/rules_source/058_用破身心無所歸.md",
+  "chars": 240
+ },
+ {
+  "id": 59,
+  "name": "華蓋覆日人昏晦",
+  "name_simp": "华盖覆日人昏晦",
+  "original": "華蓋覆日人昏晦",
+  "note": "",
+  "file": "data/rules_source/059_華蓋覆日人昏晦.md",
+  "chars": 87
+ },
+ {
+  "id": 60,
+  "name": "太陽射宅屋光輝",
+  "name_simp": "太阳射宅屋光辉",
+  "original": "太陽射宅逞陽曦",
+  "note": "底本一百句作「逞陽曦」，卷内標題作「太陽射宅屋光輝」。",
+  "file": "data/rules_source/060_太陽射宅屋光輝.md",
+  "chars": 192
+ },
+ {
+  "id": 61,
+  "name": "干乘墓虎無占病",
+  "name_simp": "干乘墓虎无占病",
+  "original": "干乘墓虎無占病",
+  "note": "",
+  "file": "data/rules_source/061_干乘墓虎無占病.md",
+  "chars": 202
+ },
+ {
+  "id": 62,
+  "name": "支乘墓虎有伏屍",
+  "name_simp": "支乘墓虎有伏尸",
+  "original": "支乘墓虎有伏屍",
+  "note": "卷内標題作「伏尸」。",
+  "file": "data/rules_source/062_支乘墓虎有伏屍.md",
+  "chars": 419
+ },
+ {
+  "id": 63,
+  "name": "彼此全傷防兩損",
+  "name_simp": "彼此全伤防两损",
+  "original": "彼此全傷防兩損",
+  "note": "",
+  "file": "data/rules_source/063_彼此全傷防兩損.md",
+  "chars": 109
+ },
+ {
+  "id": 64,
+  "name": "夫妻蕪淫各有私",
+  "name_simp": "夫妻芜淫各有私",
+  "original": "夫妻蕪淫各有私",
+  "note": "卷内標題作「夫婦蕪淫」。",
+  "file": "data/rules_source/064_夫妻蕪淫各有私.md",
+  "chars": 291
+ },
+ {
+  "id": 65,
+  "name": "干墓併關人宅廢",
+  "name_simp": "干墓并关人宅废",
+  "original": "下墓併關人宅廢",
+  "note": "底本一百句作「下墓併關」，卷内標題作「干墓併關」，義當作「干」。",
+  "file": "data/rules_source/065_干墓併關人宅廢.md",
+  "chars": 202
+ },
+ {
+  "id": 66,
+  "name": "支墳財併旅程稽",
+  "name_simp": "支坟财并旅程稽",
+  "original": "支項財墓族程稽",
+  "note": "底本一百句訛作「支項財墓族程稽」，卷内標題作「支墳財併旅程稽」。",
+  "file": "data/rules_source/066_支墳財併旅程稽.md",
+  "chars": 135
+ },
+ {
+  "id": 67,
+  "name": "受虎尅神爲病症",
+  "name_simp": "受虎克神为病症",
+  "original": "受虎尅神爲病症",
+  "note": "卷内標題作「病證」。",
+  "file": "data/rules_source/067_受虎尅神爲病症.md",
+  "chars": 1635
+ },
+ {
+  "id": 68,
+  "name": "制鬼之位乃良醫",
+  "name_simp": "制鬼之位乃良医",
+  "original": "制鬼之位乃良醫",
+  "note": "",
+  "file": "data/rules_source/068_制鬼之位乃良醫.md",
+  "chars": 578
+ },
+ {
+  "id": 69,
+  "name": "虎乘遁鬼殃非淺",
+  "name_simp": "虎乘遁鬼殃非浅",
+  "original": "虎乘遁鬼殃非淺",
+  "note": "卷内標題作「虎乘遯鬼」。",
+  "file": "data/rules_source/069_虎乘遁鬼殃非淺.md",
+  "chars": 179
+ },
+ {
+  "id": 70,
+  "name": "鬼臨三四訟災隨",
+  "name_simp": "鬼临三四讼灾随",
+  "original": "鬼臨三四訟災隨",
+  "note": "",
+  "file": "data/rules_source/070_鬼臨三四訟災隨.md",
+  "chars": 229
+ },
+ {
+  "id": 71,
+  "name": "病符尅宅全家患",
+  "name_simp": "病符克宅全家患",
+  "original": "病符尅宅全家患",
+  "note": "",
+  "file": "data/rules_source/071_病符尅宅全家患.md",
+  "chars": 195
+ },
+ {
+  "id": 72,
+  "name": "喪吊全逢挂縞衣",
+  "name_simp": "丧吊全逢挂缟衣",
+  "original": "喪吊全逢挂縞衣",
+  "note": "卷内標題作「喪弔全逢」。",
+  "file": "data/rules_source/072_喪吊全逢挂縞衣.md",
+  "chars": 816
+ },
+ {
+  "id": 73,
+  "name": "前後逼迫難進退",
+  "name_simp": "前后逼迫难进退",
+  "original": "前後逼迫難進退",
+  "note": "",
+  "file": "data/rules_source/073_前後逼迫難進退.md",
+  "chars": 408
+ },
+ {
+  "id": 74,
+  "name": "空空如也事休追",
+  "name_simp": "空空如也事休追",
+  "original": "空空如也事休追",
+  "note": "",
+  "file": "data/rules_source/074_空空如也事休追.md",
+  "chars": 279
+ },
+ {
+  "id": 75,
+  "name": "賓主不投刑在上",
+  "name_simp": "宾主不投刑在上",
+  "original": "賓主不投形在上",
+  "note": "底本一百句作「形在上」，卷内標題作「刑在上」，義當作「刑」。",
+  "file": "data/rules_source/075_賓主不投刑在上.md",
+  "chars": 1071
+ },
+ {
+  "id": 76,
+  "name": "彼此猜忌害相隨",
+  "name_simp": "彼此猜忌害相随",
+  "original": "彼此猜忌害相隨",
+  "note": "卷内標題作「禍相隨」。",
+  "file": "data/rules_source/076_彼此猜忌害相隨.md",
+  "chars": 414
+ },
+ {
+  "id": 77,
+  "name": "互生俱生凡事益",
+  "name_simp": "互生俱生凡事益",
+  "original": "互生俱生凡事益",
+  "note": "",
+  "file": "data/rules_source/077_互生俱生凡事益.md",
+  "chars": 535
+ },
+ {
+  "id": 78,
+  "name": "互旺皆旺坐謀宜",
+  "name_simp": "互旺皆旺坐谋宜",
+  "original": "互旺皆旺坐謀宜",
+  "note": "",
+  "file": "data/rules_source/078_互旺皆旺坐謀宜.md",
+  "chars": 285
+ },
+ {
+  "id": 79,
+  "name": "干支值絶凡謀決",
+  "name_simp": "干支值绝凡谋决",
+  "original": "干支值絶凡謀決",
+  "note": "",
+  "file": "data/rules_source/079_干支值絶凡謀決.md",
+  "chars": 416
+ },
+ {
+  "id": 80,
+  "name": "人宅皆死各衰羸",
+  "name_simp": "人宅皆死各衰羸",
+  "original": "人宅皆死各衰羸",
+  "note": "",
+  "file": "data/rules_source/080_人宅皆死各衰羸.md",
+  "chars": 111
+ },
+ {
+  "id": 81,
+  "name": "傳墓入墓分憎愛",
+  "name_simp": "传墓入墓分憎爱",
+  "original": "傳墓入墓分憎愛",
+  "note": "",
+  "file": "data/rules_source/081_傳墓入墓分憎愛.md",
+  "chars": 317
+ },
+ {
+  "id": 82,
+  "name": "不行傳者考初時",
+  "name_simp": "不行传者考初时",
+  "original": "不行傳者考初時",
+  "note": "",
+  "file": "data/rules_source/082_不行傳者考初時.md",
+  "chars": 347
+ },
+ {
+  "id": 83,
+  "name": "萬事喜忻三六合",
+  "name_simp": "万事喜忻三六合",
+  "original": "萬事喜忻三六合",
+  "note": "",
+  "file": "data/rules_source/083_萬事喜忻三六合.md",
+  "chars": 458
+ },
+ {
+  "id": 84,
+  "name": "合中犯煞蜜中砒",
+  "name_simp": "合中犯煞蜜中砒",
+  "original": "合衆犯煞蜜中砒",
+  "note": "底本一百句訛作「合衆犯煞」，卷内標題作「合中犯殺蜜中砒」。",
+  "file": "data/rules_source/084_合中犯煞蜜中砒.md",
+  "chars": 225
+ },
+ {
+  "id": 85,
+  "name": "初遭夾尅不由己",
+  "name_simp": "初遭夹克不由己",
+  "original": "初遭夾尅不由己",
+  "note": "卷内標題作「不由已」。",
+  "file": "data/rules_source/085_初遭夾尅不由己.md",
+  "chars": 267
+ },
+ {
+  "id": 86,
+  "name": "將逢内戰所謀危",
+  "name_simp": "将逢内战所谋危",
+  "original": "將逢内戰所謀危",
+  "note": "",
+  "file": "data/rules_source/086_將逢内戰所謀危.md",
+  "chars": 441
+ },
+ {
+  "id": 87,
+  "name": "人宅坐墓甘招晦",
+  "name_simp": "人宅坐墓甘招晦",
+  "original": "人宅坐墓甘招晦",
+  "note": "",
+  "file": "data/rules_source/087_人宅坐墓甘招晦.md",
+  "chars": 213
+ },
+ {
+  "id": 88,
+  "name": "干支乘墓各昏迷",
+  "name_simp": "干支乘墓各昏迷",
+  "original": "干支乘墓各昏迷",
+  "note": "",
+  "file": "data/rules_source/088_干支乘墓各昏迷.md",
+  "chars": 355
+ },
+ {
+  "id": 89,
+  "name": "任信丁馬須言動",
+  "name_simp": "任信丁马须言动",
+  "original": "任信丁馬須言動",
+  "note": "",
+  "file": "data/rules_source/089_任信丁馬須言動.md",
+  "chars": 608
+ },
+ {
+  "id": 90,
+  "name": "來去俱空豈動移",
+  "name_simp": "来去俱空岂动移",
+  "original": "來去俱空豈動移",
+  "note": "卷内標題作「豈動宜」。",
+  "file": "data/rules_source/090_來去俱空豈動移.md",
+  "chars": 520
+ },
+ {
+  "id": 91,
+  "name": "虎臨干鬼凶速速",
+  "name_simp": "虎临干鬼凶速速",
+  "original": "虎臨干鬼凶速速",
+  "note": "",
+  "file": "data/rules_source/091_虎臨干鬼凶速速.md",
+  "chars": 602
+ },
+ {
+  "id": 92,
+  "name": "龍加生氣吉遲遲",
+  "name_simp": "龙加生气吉迟迟",
+  "original": "龍加生炁吉遲遲",
+  "note": "卷内標題作「龍加生炁」。",
+  "file": "data/rules_source/092_龍加生氣吉遲遲.md",
+  "chars": 149
+ },
+ {
+  "id": 93,
+  "name": "妄用三傳災福異",
+  "name_simp": "妄用三传灾福异",
+  "original": "妄用三傳災福異",
+  "note": "",
+  "file": "data/rules_source/093_妄用三傳災福異.md",
+  "chars": 268
+ },
+ {
+  "id": 94,
+  "name": "喜懼空亡乃妙機",
+  "name_simp": "喜惧空亡乃妙机",
+  "original": "喜懼空亡乃妙機",
+  "note": "",
+  "file": "data/rules_source/094_喜懼空亡乃妙機.md",
+  "chars": 889
+ },
+ {
+  "id": 95,
+  "name": "六爻現卦防其尅",
+  "name_simp": "六爻现卦防其克",
+  "original": "六爻現卦防其尅",
+  "note": "",
+  "file": "data/rules_source/095_六爻現卦防其尅.md",
+  "chars": 1392
+ },
+ {
+  "id": 96,
+  "name": "旬内空亡逐類推",
+  "name_simp": "旬内空亡逐类推",
+  "original": "旬内空亡逐類推",
+  "note": "",
+  "file": "data/rules_source/096_旬内空亡逐類推.md",
+  "chars": 648
+ },
+ {
+  "id": 97,
+  "name": "所筮不入仍憑類",
+  "name_simp": "所筮不入仍凭类",
+  "original": "所筮不入仍憑類",
+  "note": "卷内標題訛作「專筮不入」。",
+  "file": "data/rules_source/097_所筮不入仍憑類.md",
+  "chars": 46
+ },
+ {
+  "id": 98,
+  "name": "非占現類勿言之",
+  "name_simp": "非占现类勿言之",
+  "original": "非占現類勿言之",
+  "note": "卷内標題訛作「分占現類」。",
+  "file": "data/rules_source/098_非占現類勿言之.md",
+  "chars": 106
+ },
+ {
+  "id": 99,
+  "name": "常流不應逢吉象",
+  "name_simp": "常流不应逢吉象",
+  "original": "常問不應逢吉象",
+  "note": "底本一百句作「常問」，卷内標題作「常流」，義當作「常流」。",
+  "file": "data/rules_source/099_常流不應逢吉象.md",
+  "chars": 169
+ },
+ {
+  "id": 100,
+  "name": "已災凶兆返無疑",
+  "name_simp": "已灾凶兆返无疑",
+  "original": "已災凶兆返無疑",
+  "note": "卷内標題與前段末句混作「已災凶，逃返無疑」。",
+  "file": "data/rules_source/100_已災凶兆返無疑.md",
+  "chars": 321
+ }
+]

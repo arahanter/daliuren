@@ -1,0 +1,153 @@
+{
+ "rows_evaluated": 286,
+ "level_old": {
+  "主库": 234,
+  "孤证": 52
+ },
+ "level_new_shadow": {
+  "主库": 236,
+  "孤证": 50
+ },
+ "level_changes": [
+  {
+   "case": "占验402",
+   "category": "田宅",
+   "old": "孤证",
+   "new": "主库",
+   "partners_old": 0,
+   "partners_new": 8
+  },
+  {
+   "case": "占验651",
+   "category": "田宅",
+   "old": "孤证",
+   "new": "主库",
+   "partners_old": 0,
+   "partners_new": 1
+  }
+ ],
+ "leishen_filled_old": 68,
+ "leishen_filled_new": 148,
+ "per_category": {
+  "官爵": {
+   "rows": 67,
+   "leishen_v1_filled": 0,
+   "leishen_v2_filled": 48,
+   "in_v2_defs": true
+  },
+  "科名": {
+   "rows": 53,
+   "leishen_v1_filled": 26,
+   "leishen_v2_filled": 26,
+   "in_v2_defs": false
+  },
+  "田宅": {
+   "rows": 28,
+   "leishen_v1_filled": 0,
+   "leishen_v2_filled": 26,
+   "in_v2_defs": true
+  },
+  "官讼": {
+   "rows": 20,
+   "leishen_v1_filled": 11,
+   "leishen_v2_filled": 11,
+   "in_v2_defs": false
+  },
+  "天时": {
+   "rows": 17,
+   "leishen_v1_filled": 0,
+   "leishen_v2_filled": 0,
+   "in_v2_defs": false
+  },
+  "胎产": {
+   "rows": 17,
+   "leishen_v1_filled": 0,
+   "leishen_v2_filled": 0,
+   "in_v2_defs": false
+  },
+  "疾病": {
+   "rows": 15,
+   "leishen_v1_filled": 14,
+   "leishen_v2_filled": 14,
+   "in_v2_defs": false
+  },
+  "终身": {
+   "rows": 15,
+   "leishen_v1_filled": 0,
+   "leishen_v2_filled": 0,
+   "in_v2_defs": false
+  },
+  "求财": {
+   "rows": 9,
+   "leishen_v1_filled": 6,
+   "leishen_v2_filled": 6,
+   "in_v2_defs": false
+  },
+  "行人": {
+   "rows": 8,
+   "leishen_v1_filled": 8,
+   "leishen_v2_filled": 8,
+   "in_v2_defs": false
+  },
+  "流年": {
+   "rows": 7,
+   "leishen_v1_filled": 0,
+   "leishen_v2_filled": 0,
+   "in_v2_defs": false
+  },
+  "来意": {
+   "rows": 6,
+   "leishen_v1_filled": 0,
+   "leishen_v2_filled": 0,
+   "in_v2_defs": false
+  },
+  "谒见": {
+   "rows": 5,
+   "leishen_v1_filled": 0,
+   "leishen_v2_filled": 3,
+   "in_v2_defs": true
+  },
+  "兵战": {
+   "rows": 4,
+   "leishen_v1_filled": 0,
+   "leishen_v2_filled": 0,
+   "in_v2_defs": false
+  },
+  "占梦": {
+   "rows": 4,
+   "leishen_v1_filled": 0,
+   "leishen_v2_filled": 0,
+   "in_v2_defs": false
+  },
+  "出行": {
+   "rows": 3,
+   "leishen_v1_filled": 0,
+   "leishen_v2_filled": 3,
+   "in_v2_defs": true
+  },
+  "婚姻": {
+   "rows": 3,
+   "leishen_v1_filled": 3,
+   "leishen_v2_filled": 3,
+   "in_v2_defs": true
+  },
+  "盗贼": {
+   "rows": 2,
+   "leishen_v1_filled": 0,
+   "leishen_v2_filled": 0,
+   "in_v2_defs": false
+  },
+  "射覆": {
+   "rows": 2,
+   "leishen_v1_filled": 0,
+   "leishen_v2_filled": 0,
+   "in_v2_defs": false
+  },
+  "逃亡": {
+   "rows": 1,
+   "leishen_v1_filled": 0,
+   "leishen_v2_filled": 0,
+   "in_v2_defs": false
+  }
+ }
+}

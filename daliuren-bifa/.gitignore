@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# 运行/调试临时产物（可重生成）
+out/_duanke_test.json
+out/_probe.err
+out/_mcp_check.json
+out/_mcp_check.err
+out/_other_list.txt
+out/cases_regress.json
+out/cases_regress.md
+out/keti_regress.json
+*tmp*

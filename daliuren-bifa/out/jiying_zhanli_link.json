@@ -1,0 +1,2102 @@
+{
+ "count": 65,
+ "rows": [
+  {
+   "zhanli_line": 222,
+   "jing": "玉连环",
+   "category": "来意",
+   "day": "甲子",
+   "seq": "三",
+   "len": 147,
+   "file": null,
+   "keming": [
+    "元首",
+    "励德"
+   ],
+   "trio_book": [
+    "戌",
+    "申",
+    "午"
+   ],
+   "trio_engine": null,
+   "trio_ok": null,
+   "keti_engine": [],
+   "linked": true,
+   "level": "旁证（该书无盘）",
+   "note": "562 索引未收（无课名或三传不可解析），本条只有书三传"
+  },
+  {
+   "zhanli_line": 230,
+   "jing": "玉连环",
+   "category": "盗贼",
+   "day": "甲子",
+   "seq": "三",
+   "len": 172,
+   "file": null,
+   "keming": [
+    "元首",
+    "励德"
+   ],
+   "trio_book": [
+    "戌",
+    "申",
+    "午"
+   ],
+   "trio_engine": null,
+   "trio_ok": null,
+   "keti_engine": [],
+   "linked": true,
+   "level": "旁证（该书无盘）",
+   "note": "562 索引未收（无课名或三传不可解析），本条只有书三传"
+  },
+  {
+   "zhanli_line": 236,
+   "jing": "中黄经",
+   "category": "行人",
+   "day": "甲子",
+   "seq": "三",
+   "len": 192,
+   "file": null,
+   "keming": [
+    "元首",
+    "励德"
+   ],
+   "trio_book": [
+    "戌",
+    "申",
+    "午"
+   ],
+   "trio_engine": null,
+   "trio_ok": null,
+   "keti_engine": [],
+   "linked": true,
+   "level": "旁证（该书无盘）",
+   "note": "562 索引未收（无课名或三传不可解析），本条只有书三传"
+  },
+  {
+   "zhanli_line": 240,
+   "jing": "中黄经",
+   "category": "婚姻",
+   "day": "甲子",
+   "seq": "三",
+   "len": 215,
+   "file": null,
+   "keming": [
+    "元首",
+    "励德"
+   ],
+   "trio_book": [
+    "戌",
+    "申",
+    "午"
+   ],
+   "trio_engine": null,
+   "trio_ok": null,
+   "keti_engine": [],
+   "linked": true,
+   "level": "旁证（该书无盘）",
+   "note": "562 索引未收（无课名或三传不可解析），本条只有书三传"
+  },
+  {
+   "zhanli_line": 304,
+   "jing": "预见经",
+   "category": "来意",
+   "day": "甲子",
+   "seq": "四",
+   "len": 121,
+   "file": "jy_甲子_04.txt",
+   "keming": [
+    "元首",
+    "三奇",
+    "三交",
+    "六仪"
+   ],
+   "trio_book": [
+    "午",
+    "卯",
+    "子"
+   ],
+   "trio_engine": [
+    "午",
+    "卯",
+    "子"
+   ],
+   "trio_ok": true,
+   "keti_engine": [
+    "三交",
+    "三奇",
+    "元首",
+    "六仪",
+    "干奇",
+    "闭口"
+   ],
+   "linked": true,
+   "level": "可引",
+   "note": "",
+   "pan_men": "元首（上克下）"
+  },
+  {
+   "zhanli_line": 462,
+   "jing": "通神集",
+   "category": "盗贼",
+   "day": "甲子",
+   "seq": "六",
+   "len": 36,
+   "file": "jy_甲子_06.txt",
+   "keming": [
+    "度厄",
+    "知一"
+   ],
+   "trio_book": [
+    "寅",
+    "酉",
+    "辰"
+   ],
+   "trio_engine": [
+    "寅",
+    "酉",
+    "辰"
+   ],
+   "trio_ok": true,
+   "keti_engine": [
+    "幼度厄",
+    "度厄",
+    "知一"
+   ],
+   "linked": true,
+   "level": "可引",
+   "note": "",
+   "pan_men": "比用：多处贼克，取与日干同阴阳之寅"
+  },
+  {
+   "zhanli_line": 468,
+   "jing": "中黄经",
+   "category": "婚姻",
+   "day": "甲子",
+   "seq": "六",
+   "len": 105,
+   "file": "jy_甲子_06.txt",
+   "keming": [
+    "度厄",
+    "知一"
+   ],
+   "trio_book": [
+    "寅",
+    "酉",
+    "辰"
+   ],
+   "trio_engine": [
+    "寅",
+    "酉",
+    "辰"
+   ],
+   "trio_ok": true,
+   "keti_engine": [
+    "幼度厄",
+    "度厄",
+    "知一"
+   ],
+   "linked": true,
+   "level": "可引",
+   "note": "",
+   "pan_men": "比用：多处贼克，取与日干同阴阳之寅"
+  },
+  {
+   "zhanli_line": 626,
+   "jing": "预见经",
+   "category": "盗贼",
+   "day": "甲子",
+   "seq": "九",
+   "len": 160,
+   "file": "jy_甲子_09.txt",
+   "keming": [
+    "斩关",
+    "元首",
+    "芜淫"
+   ],
+   "trio_book": [
+    "辰",
+    "申",
+    "子"
+   ],
+   "trio_engine": [
+    "辰",
+    "申",
+    "子"
+   ],
+   "trio_ok": true,
+   "keti_engine": [
+    "三合局",
+    "三合局水",
+    "元首",
+    "六仪",
+    "励德",
+    "斩关",
+    "斩关发用",
+    "润下",
+    "解离",
+    "闭口"
+   ],
+   "linked": true,
+   "level": "可引",
+   "note": "",
+   "pan_men": "元首（上克下）"
+  },
+  {
+   "zhanli_line": 690,
+   "jing": "中黄经",
+   "category": "求财",
+   "day": "甲子",
+   "seq": "十",
+   "len": 163,
+   "file": "jy_甲子_10.txt",
+   "keming": [
+    "重审"
+   ],
+   "trio_book": [
+    "申",
+    "亥",
+    "寅"
+   ],
+   "trio_engine": [
+    "申",
+    "亥",
+    "寅"
+   ],
+   "trio_ok": true,
+   "keti_engine": [
+    "元胎",
+    "重审",
+    "闭口"
+   ],
+   "linked": true,
+   "level": "可引",
+   "note": "",
+   "pan_men": "重审（下贼上）"
+  },
+  {
+   "zhanli_line": 930,
+   "jing": "玉连环",
+   "category": "求财",
+   "day": "乙丑",
+   "seq": "二",
+   "len": 182,
+   "file": "jy_乙丑_02.txt",
+   "keming": [
+    "连珠",
+    "重审"
+   ],
+   "trio_book": [
+    "子",
+    "亥",
+    "戌"
+   ],
+   "trio_engine": [
+    "子",
+    "亥",
+    "戌"
+   ],
+   "trio_ok": true,
+   "keti_engine": [
+    "六仪",
+    "连珠",
+    "重审"
+   ],
+   "linked": true,
+   "level": "可引",
+   "note": "",
+   "pan_men": "重审（下贼上）"
+  },
+  {
+   "zhanli_line": 1052,
+   "jing": "通神集",
+   "category": "逃亡",
+   "day": "乙丑",
+   "seq": "四",
+   "len": 125,
+   "file": "jy_乙丑_04.txt",
+   "keming": [
+    "三奇",
+    "重审"
+   ],
+   "trio_book": [
+    "丑",
+    "戌",
+    "未"
+   ],
+   "trio_engine": [
+    "丑",
+    "戌",
+    "未"
+   ],
+   "trio_ok": true,
+   "keti_engine": [
+    "三刑传",
+    "三奇",
+    "五坟",
+    "励德",
+    "斩关",
+    "旬奇",
+    "稼穑",
+    "重审",
+    "闭口"
+   ],
+   "linked": true,
+   "level": "可引",
+   "note": "",
+   "pan_men": "重审（下贼上）"
+  },
+  {
+   "zhanli_line": 1442,
+   "jing": "中黄经",
+   "category": "兵战",
+   "day": "乙丑",
+   "seq": "十一",
+   "len": 113,
+   "file": "jy_乙丑_11.txt",
+   "keming": [
+    "重审",
+    "间传"
+   ],
+   "trio_book": [
+    "申",
+    "戌",
+    "子"
+   ],
+   "trio_engine": [
+    "申",
+    "戌",
+    "子"
+   ],
+   "trio_ok": true,
+   "keti_engine": [
+    "六仪",
+    "重审",
+    "间传",
+    "顺间传"
+   ],
+   "linked": true,
+   "level": "可引",
+   "note": "",
+   "pan_men": "重审（下贼上）"
+  },
+  {
+   "zhanli_line": 1622,
+   "jing": "玉连环",
+   "category": "其他",
+   "day": "丙寅",
+   "seq": "二",
+   "len": 221,
+   "file": "jy_丙寅_02.txt",
+   "keming": [
+    "连珠",
+    "知一",
+    "斩关"
+   ],
+   "trio_book": [
+    "子",
+    "亥",
+    "戌"
+   ],
+   "trio_engine": [
+    "子",
+    "亥",
+    "戌"
+   ],
+   "trio_ok": true,
+   "keti_engine": [
+    "六仪",
+    "斩关",
+    "知一",
+    "连珠"
+   ],
+   "linked": true,
+   "level": "旁证（占类未定）",
+   "note": "",
+   "pan_men": "比用：多处贼克，取与日干同阴阳之子"
+  },
+  {
+   "zhanli_line": 1748,
+   "jing": "通神集",
+   "category": "科名",
+   "day": "丙寅",
+   "seq": "四",
+   "len": 143,
+   "file": "jy_丙寅_04.txt",
+   "keming": [
+    "元胎"
+   ],
+   "trio_book": [
+    "亥",
+    "申",
+    "巳"
+   ],
+   "trio_engine": [
+    "亥",
+    "申",
+    "巳"
+   ],
+   "trio_ok": true,
+   "keti_engine": [
+    "元胎",
+    "弹射",
+    "蒿矢",
+    "遥克",
+    "闭口"
+   ],
+   "linked": true,
+   "level": "可引",
+   "note": "",
+   "pan_men": "遥克·蒿矢：亥遥克日干"
+  },
+  {
+   "zhanli_line": 1750,
+   "jing": "中黄经",
+   "category": "出行",
+   "day": "丙寅",
+   "seq": "四",
+   "len": 185,
+   "file": "jy_丙寅_04.txt",
+   "keming": [
+    "元胎"
+   ],
+   "trio_book": [
+    "亥",
+    "申",
+    "巳"
+   ],
+   "trio_engine": [
+    "亥",
+    "申",
+    "巳"
+   ],
+   "trio_ok": true,
+   "keti_engine": [
+    "元胎",
+    "弹射",
+    "蒿矢",
+    "遥克",
+    "闭口"
+   ],
+   "linked": true,
+   "level": "可引",
+   "note": "",
+   "pan_men": "遥克·蒿矢：亥遥克日干"
+  },
+  {
+   "zhanli_line": 1996,
+   "jing": "中黄经",
+   "category": "其他",
+   "day": "丙寅",
+   "seq": "八",
+   "len": 137,
+   "file": "jy_丙寅_08.txt",
+   "keming": [
+    "铸印",
+    "知一",
+    "轩盖"
+   ],
+   "trio_book": [
+    "子",
+    "巳",
+    "戌"
+   ],
+   "trio_engine": [
+    "子",
+    "巳",
+    "戌"
+   ],
+   "trio_ok": true,
+   "keti_engine": [
+    "六仪",
+    "斩关",
+    "知一"
+   ],
+   "linked": true,
+   "level": "旁证（占类未定）",
+   "note": "",
+   "pan_men": "比用：多处贼克，取与日干同阴阳之子"
+  },
+  {
+   "zhanli_line": 2390,
+   "jing": "通神集",
+   "category": "盗贼",
+   "day": "丁卯",
+   "seq": "三",
+   "len": 150,
+   "file": null,
+   "keming": [
+    "涉害"
+   ],
+   "trio_book": [
+    "丑",
+    "亥",
+    "酉"
+   ],
+   "trio_engine": null,
+   "trio_ok": null,
+   "keti_engine": [],
+   "linked": true,
+   "level": "旁证（该书无盘）",
+   "note": "562 索引未收（无课名或三传不可解析），本条只有书三传"
+  },
+  {
+   "zhanli_line": 2502,
+   "jing": "通神集",
+   "category": "行人",
+   "day": "丁卯",
+   "seq": "五",
+   "len": 184,
+   "file": "jy_丁卯_05.txt",
+   "keming": [
+    "元首"
+   ],
+   "trio_book": [
+    "未",
+    "卯",
+    "亥"
+   ],
+   "trio_engine": [
+    "未",
+    "卯",
+    "亥"
+   ],
+   "trio_ok": true,
+   "keti_engine": [
+    "三合局",
+    "三合局木",
+    "三奇",
+    "元首",
+    "励德",
+    "干奇",
+    "曲直",
+    "闭口"
+   ],
+   "linked": true,
+   "level": "可引",
+   "note": "",
+   "pan_men": "元首（上克下）"
+  },
+  {
+   "zhanli_line": 3478,
+   "jing": "玉连环",
+   "category": "求财",
+   "day": "戊辰",
+   "seq": "十",
+   "len": 198,
+   "file": "jy_戊辰_10.txt",
+   "keming": [],
+   "trio_book": [
+    "亥",
+    "寅",
+    "巳"
+   ],
+   "trio_engine": [
+    "亥",
+    "寅",
+    "巳"
+   ],
+   "trio_ok": true,
+   "keti_engine": [
+    "三奇",
+    "元胎",
+    "干奇",
+    "弹射",
+    "遥克",
+    "闭口"
+   ],
+   "linked": true,
+   "level": "旁证",
+   "note": "",
+   "pan_men": "遥克·弹射：亥遥克日干"
+  },
+  {
+   "zhanli_line": 3642,
+   "jing": "预见经",
+   "category": "行人",
+   "day": "己巳",
+   "seq": "一",
+   "len": 150,
+   "file": "jy_己巳_01.txt",
+   "keming": [
+    "伏吟"
+   ],
+   "trio_book": [
+    "巳",
+    "申",
+    "寅"
+   ],
+   "trio_engine": [
+    "巳",
+    "申",
+    "寅"
+   ],
+   "trio_ok": true,
+   "keti_engine": [
+    "三刑传",
+    "伏吟",
+    "伏吟自信",
+    "元胎"
+   ],
+   "linked": true,
+   "level": "可引",
+   "note": "",
+   "pan_men": "伏吟自信（阴日取支上）；中末依刑"
+  },
+  {
+   "zhanli_line": 3644,
+   "jing": "通神集",
+   "category": "科名",
+   "day": "己巳",
+   "seq": "一",
+   "len": 50,
+   "file": "jy_己巳_01.txt",
+   "keming": [
+    "伏吟"
+   ],
+   "trio_book": [
+    "巳",
+    "申",
+    "寅"
+   ],
+   "trio_engine": [
+    "巳",
+    "申",
+    "寅"
+   ],
+   "trio_ok": true,
+   "keti_engine": [
+    "三刑传",
+    "伏吟",
+    "伏吟自信",
+    "元胎"
+   ],
+   "linked": true,
+   "level": "可引",
+   "note": "",
+   "pan_men": "伏吟自信（阴日取支上）；中末依刑"
+  },
+  {
+   "zhanli_line": 3878,
+   "jing": "中黄经",
+   "category": "其他",
+   "day": "己巳",
+   "seq": "五",
+   "len": 123,
+   "file": "jy_己巳_05.txt",
+   "keming": [
+    "元首"
+   ],
+   "trio_book": [
+    "卯",
+    "亥",
+    "未"
+   ],
+   "trio_engine": [
+    "卯",
+    "亥",
+    "未"
+   ],
+   "trio_ok": true,
+   "keti_engine": [
+    "三合局",
+    "三合局木",
+    "元首",
+    "天网",
+    "曲直",
+    "淫泆",
+    "龙战"
+   ],
+   "linked": true,
+   "level": "旁证（占类未定）",
+   "note": "",
+   "pan_men": "元首（上克下）"
+  },
+  {
+   "zhanli_line": 4092,
+   "jing": "袁天罡射覆掌诀",
+   "category": "射覆",
+   "day": "己巳",
+   "seq": "九",
+   "len": 134,
+   "file": "jy_己巳_09.txt",
+   "keming": [
+    "涉害"
+   ],
+   "trio_book": [
+    "酉",
+    "丑",
+    "巳"
+   ],
+   "trio_engine": [
+    "酉",
+    "丑",
+    "巳"
+   ],
+   "trio_ok": true,
+   "keti_engine": [
+    "三合局",
+    "三合局金",
+    "三奇",
+    "从革",
+    "干奇",
+    "旬奇",
+    "涉害",
+    "淫泆",
+    "龙战"
+   ],
+   "linked": true,
+   "level": "可引",
+   "note": "",
+   "pan_men": "涉害：酉受克4重最深"
+  },
+  {
+   "zhanli_line": 4256,
+   "jing": "中黄经",
+   "category": "寻人",
+   "day": "己巳",
+   "seq": "十二",
+   "len": 104,
+   "file": null,
+   "keming": [
+    "昴星"
+   ],
+   "trio_book": null,
+   "trio_engine": null,
+   "trio_ok": null,
+   "keti_engine": [],
+   "linked": true,
+   "level": "旁证",
+   "note": "720 课里该课三传亦不可解析"
+  },
+  {
+   "zhanli_line": 5218,
+   "jing": "玉连环",
+   "category": "婚姻",
+   "day": "辛未",
+   "seq": "六",
+   "len": 224,
+   "file": "jy_辛未_06.txt",
+   "keming": [
+    "无禄绝嗣",
+    "涉害"
+   ],
+   "trio_book": [
+    "酉",
+    "辰",
+    "亥"
+   ],
+   "trio_engine": [
+    "酉",
+    "辰",
+    "亥"
+   ],
+   "trio_ok": true,
+   "keti_engine": [
+    "涉害",
+    "淫泆",
+    "龙战"
+   ],
+   "linked": true,
+   "level": "可引",
+   "note": "",
+   "pan_men": "涉害见机：酉临孟"
+  },
+  {
+   "zhanli_line": 6078,
+   "jing": "玉连环",
+   "category": "求财",
+   "day": "壬申",
+   "seq": "十一",
+   "len": 255,
+   "file": "jy_壬申_11.txt",
+   "keming": [
+    "重审",
+    "间传"
+   ],
+   "trio_book": [
+    "子",
+    "寅",
+    "辰"
+   ],
+   "trio_engine": [
+    "子",
+    "寅",
+    "辰"
+   ],
+   "trio_ok": true,
+   "keti_engine": [
+    "六仪",
+    "励德",
+    "斩关",
+    "重审",
+    "闭口",
+    "间传",
+    "顺间传"
+   ],
+   "linked": true,
+   "level": "可引",
+   "note": "",
+   "pan_men": "重审（下贼上）"
+  },
+  {
+   "zhanli_line": 6124,
+   "jing": "玉连环",
+   "category": "疾病",
+   "day": "壬申",
+   "seq": "十二",
+   "len": 267,
+   "file": "jy_壬申_12.txt",
+   "keming": [
+    "连珠",
+    "元首"
+   ],
+   "trio_book": [
+    "丑",
+    "寅",
+    "卯"
+   ],
+   "trio_engine": [
+    "丑",
+    "寅",
+    "卯"
+   ],
+   "trio_ok": true,
+   "keti_engine": [
+    "三奇",
+    "元首",
+    "旬奇",
+    "连珠"
+   ],
+   "linked": true,
+   "level": "可引",
+   "note": "",
+   "pan_men": "元首（上克下）"
+  },
+  {
+   "zhanli_line": 6982,
+   "jing": "玉连环",
+   "category": "求财",
+   "day": "甲戌",
+   "seq": "四",
+   "len": 355,
+   "file": "jy_甲戌_04.txt",
+   "keming": [],
+   "trio_book": [
+    "申",
+    "巳",
+    "寅"
+   ],
+   "trio_engine": [
+    "申",
+    "巳",
+    "寅"
+   ],
+   "trio_ok": true,
+   "keti_engine": [
+    "三刑传",
+    "元胎",
+    "弹射",
+    "蒿矢",
+    "解离",
+    "遥克",
+    "闭口"
+   ],
+   "linked": true,
+   "level": "旁证",
+   "note": "",
+   "pan_men": "遥克·蒿矢：申遥克日干"
+  },
+  {
+   "zhanli_line": 8020,
+   "jing": "玉连环",
+   "category": "求财",
+   "day": "乙亥",
+   "seq": "十二",
+   "len": 295,
+   "file": "jy_乙亥_12.txt",
+   "keming": [
+    "元首"
+   ],
+   "trio_book": [
+    "丑",
+    "寅",
+    "卯"
+   ],
+   "trio_engine": [
+    "丑",
+    "寅",
+    "卯"
+   ],
+   "trio_ok": true,
+   "keti_engine": [
+    "三奇",
+    "元首",
+    "旬奇",
+    "连珠"
+   ],
+   "linked": true,
+   "level": "可引",
+   "note": "",
+   "pan_men": "元首（上克下）"
+  },
+  {
+   "zhanli_line": 8086,
+   "jing": "预见经",
+   "category": "出行",
+   "day": "丙子",
+   "seq": "一",
+   "len": 127,
+   "file": "jy_丙子_01.txt",
+   "keming": [
+    "伏吟"
+   ],
+   "trio_book": [
+    "巳",
+    "申",
+    "寅"
+   ],
+   "trio_engine": [
+    "巳",
+    "申",
+    "寅"
+   ],
+   "trio_ok": true,
+   "keti_engine": [
+    "三刑传",
+    "伏吟",
+    "伏吟自任",
+    "元胎"
+   ],
+   "linked": true,
+   "level": "可引",
+   "note": "",
+   "pan_men": "伏吟自任（阳日取干上）；中末依刑"
+  },
+  {
+   "zhanli_line": 8138,
+   "jing": "玉连环",
+   "category": "官讼",
+   "day": "丙子",
+   "seq": "二",
+   "len": 236,
+   "file": null,
+   "keming": [
+    "连珠",
+    "知一"
+   ],
+   "trio_book": null,
+   "trio_engine": null,
+   "trio_ok": null,
+   "keti_engine": [],
+   "linked": true,
+   "level": "旁证",
+   "note": "720 课里该课三传亦不可解析"
+  },
+  {
+   "zhanli_line": 8336,
+   "jing": "玉连环",
+   "category": "婚姻",
+   "day": "丙子",
+   "seq": "六",
+   "len": 136,
+   "file": "jy_丙子_06.txt",
+   "keming": [
+    "涉害"
+   ],
+   "trio_book": [
+    "子",
+    "未",
+    "寅"
+   ],
+   "trio_engine": [
+    "子",
+    "未",
+    "寅"
+   ],
+   "trio_ok": true,
+   "keti_engine": [
+    "幼度厄",
+    "度厄",
+    "涉害"
+   ],
+   "linked": true,
+   "level": "可引",
+   "note": "",
+   "pan_men": "涉害见机：子临孟"
+  },
+  {
+   "zhanli_line": 8498,
+   "jing": "玉连环",
+   "category": "出行",
+   "day": "丙子",
+   "seq": "九",
+   "len": 111,
+   "file": "jy_丙子_09.txt",
+   "keming": [
+    "重审"
+   ],
+   "trio_book": [
+    "酉",
+    "丑",
+    "巳"
+   ],
+   "trio_engine": [
+    "酉",
+    "丑",
+    "巳"
+   ],
+   "trio_ok": true,
+   "keti_engine": [
+    "三合局",
+    "三合局金",
+    "三奇",
+    "从革",
+    "斩关",
+    "旬奇",
+    "重审",
+    "闭口",
+    "龙战"
+   ],
+   "linked": true,
+   "level": "可引",
+   "note": "",
+   "pan_men": "重审（下贼上）"
+  },
+  {
+   "zhanli_line": 8506,
+   "jing": "集灵经",
+   "category": "疾病",
+   "day": "丙子",
+   "seq": "九",
+   "len": 135,
+   "file": "jy_丙子_09.txt",
+   "keming": [
+    "重审"
+   ],
+   "trio_book": [
+    "酉",
+    "丑",
+    "巳"
+   ],
+   "trio_engine": [
+    "酉",
+    "丑",
+    "巳"
+   ],
+   "trio_ok": true,
+   "keti_engine": [
+    "三合局",
+    "三合局金",
+    "三奇",
+    "从革",
+    "斩关",
+    "旬奇",
+    "重审",
+    "闭口",
+    "龙战"
+   ],
+   "linked": true,
+   "level": "可引",
+   "note": "",
+   "pan_men": "重审（下贼上）"
+  },
+  {
+   "zhanli_line": 8564,
+   "jing": "预见经",
+   "category": "求财",
+   "day": "丙子",
+   "seq": "十",
+   "len": 193,
+   "file": "jy_丙子_10.txt",
+   "keming": [
+    "元胎",
+    "重审"
+   ],
+   "trio_book": [
+    "申",
+    "亥",
+    "寅"
+   ],
+   "trio_engine": [
+    "申",
+    "亥",
+    "寅"
+   ],
+   "trio_ok": true,
+   "keti_engine": [
+    "元胎",
+    "重审",
+    "闭口"
+   ],
+   "linked": true,
+   "level": "可引",
+   "note": "",
+   "pan_men": "重审（下贼上）"
+  },
+  {
+   "zhanli_line": 10500,
+   "jing": "玉连环",
+   "category": "求财",
+   "day": "己卯",
+   "seq": "十一",
+   "len": 36,
+   "file": "jy_己卯_11.txt",
+   "keming": [
+    "间传"
+   ],
+   "trio_book": [
+    "亥",
+    "丑",
+    "卯"
+   ],
+   "trio_engine": [
+    "亥",
+    "丑",
+    "卯"
+   ],
+   "trio_ok": true,
+   "keti_engine": [
+    "三奇",
+    "干奇",
+    "弹射",
+    "旬奇",
+    "遥克",
+    "间传",
+    "顺间传"
+   ],
+   "linked": true,
+   "level": "可引",
+   "note": "",
+   "pan_men": "遥克·弹射：亥遥克日干"
+  },
+  {
+   "zhanli_line": 10856,
+   "jing": "中黄经",
+   "category": "官讼",
+   "day": "庚辰",
+   "seq": "五",
+   "len": 184,
+   "file": null,
+   "keming": [
+    "重审"
+   ],
+   "trio_book": [
+    "子",
+    "申",
+    "辰"
+   ],
+   "trio_engine": null,
+   "trio_ok": null,
+   "keti_engine": [],
+   "linked": true,
+   "level": "旁证（该书无盘）",
+   "note": "562 索引未收（无课名或三传不可解析），本条只有书三传"
+  },
+  {
+   "zhanli_line": 14904,
+   "jing": "玉连环",
+   "category": "疾病",
+   "day": "丁亥",
+   "seq": "二",
+   "len": 337,
+   "file": "jy_丁亥_02.txt",
+   "keming": [
+    "连珠",
+    "元首"
+   ],
+   "trio_book": [
+    "戌",
+    "酉",
+    "申"
+   ],
+   "trio_engine": [
+    "戌",
+    "酉",
+    "申"
+   ],
+   "trio_ok": true,
+   "keti_engine": [
+    "元首",
+    "六仪",
+    "天狱",
+    "斩关",
+    "斩关发用",
+    "连珠"
+   ],
+   "linked": true,
+   "level": "可引",
+   "note": "",
+   "pan_men": "元首（上克下）"
+  },
+  {
+   "zhanli_line": 15384,
+   "jing": "中黄经",
+   "category": "盗贼",
+   "day": "丁亥",
+   "seq": "十一",
+   "len": 198,
+   "file": "jy_丁亥_11.txt",
+   "keming": [
+    "重审",
+    "间传"
+   ],
+   "trio_book": [
+    "酉",
+    "亥",
+    "丑"
+   ],
+   "trio_engine": [
+    "酉",
+    "亥",
+    "丑"
+   ],
+   "trio_ok": true,
+   "keti_engine": [
+    "励德",
+    "重审",
+    "间传",
+    "顺间传",
+    "龙战"
+   ],
+   "linked": true,
+   "level": "可引",
+   "note": "",
+   "pan_men": "重审（下贼上）"
+  },
+  {
+   "zhanli_line": 15656,
+   "jing": "龙首经",
+   "category": "官爵",
+   "day": "戊子",
+   "seq": "四",
+   "len": 36,
+   "file": "jy_戊子_04.txt",
+   "keming": [
+    "涉害",
+    "元胎"
+   ],
+   "trio_book": [
+    "寅",
+    "亥",
+    "申"
+   ],
+   "trio_engine": [
+    "寅",
+    "亥",
+    "申"
+   ],
+   "trio_ok": true,
+   "keti_engine": [
+    "三奇",
+    "元胎",
+    "六仪",
+    "天网",
+    "干奇",
+    "涉害",
+    "闭口"
+   ],
+   "linked": true,
+   "level": "可引",
+   "note": "",
+   "pan_men": "涉害见机：寅临孟"
+  },
+  {
+   "zhanli_line": 15764,
+   "jing": "中黄经",
+   "category": "疾病",
+   "day": "戊子",
+   "seq": "六",
+   "len": 542,
+   "file": "jy_戊子_06.txt",
+   "keming": [
+    "度厄",
+    "赘婿"
+   ],
+   "trio_book": [
+    "子",
+    "未",
+    "寅"
+   ],
+   "trio_engine": [
+    "子",
+    "未",
+    "寅"
+   ],
+   "trio_ok": true,
+   "keti_engine": [
+    "三奇",
+    "干奇",
+    "旬奇",
+    "重审"
+   ],
+   "linked": true,
+   "level": "可引",
+   "note": "",
+   "pan_men": "重审（下贼上）"
+  },
+  {
+   "zhanli_line": 16296,
+   "jing": "预见经",
+   "category": "来意",
+   "day": "己丑",
+   "seq": "四",
+   "len": 116,
+   "file": "jy_己丑_04.txt",
+   "keming": [
+    "昴星"
+   ],
+   "trio_book": [
+    "子",
+    "辰",
+    "戌"
+   ],
+   "trio_engine": [
+    "子",
+    "辰",
+    "戌"
+   ],
+   "trio_ok": true,
+   "keti_engine": [
+    "三奇",
+    "励德",
+    "斩关",
+    "旬奇",
+    "昴星",
+    "闭口"
+   ],
+   "linked": true,
+   "level": "可引",
+   "note": "",
+   "pan_men": "昴星·冬蛇掩目（阴日取天盘酉所临地盘）"
+  },
+  {
+   "zhanli_line": 16724,
+   "jing": "玉连环",
+   "category": "田宅",
+   "day": "己丑",
+   "seq": "十二",
+   "len": 250,
+   "file": "jy_己丑_12.txt",
+   "keming": [
+    "元首",
+    "连珠"
+   ],
+   "trio_book": [
+    "寅",
+    "卯",
+    "辰"
+   ],
+   "trio_engine": [
+    "寅",
+    "卯",
+    "辰"
+   ],
+   "trio_ok": true,
+   "keti_engine": [
+    "元首",
+    "天网",
+    "连珠",
+    "闭口"
+   ],
+   "linked": true,
+   "level": "可引",
+   "note": "",
+   "pan_men": "元首（上克下）"
+  },
+  {
+   "zhanli_line": 16994,
+   "jing": "中黄经",
+   "category": "官讼",
+   "day": "庚寅",
+   "seq": "五",
+   "len": 127,
+   "file": null,
+   "keming": [
+    "涉害"
+   ],
+   "trio_book": [
+    "戌",
+    "午",
+    "寅"
+   ],
+   "trio_engine": null,
+   "trio_ok": null,
+   "keti_engine": [],
+   "linked": true,
+   "level": "旁证（该书无盘）",
+   "note": "562 索引未收（无课名或三传不可解析），本条只有书三传"
+  },
+  {
+   "zhanli_line": 18818,
+   "jing": "苗公鬼撮脚",
+   "category": "婚姻",
+   "day": "癸巳",
+   "seq": "三",
+   "len": 129,
+   "file": "jy_癸巳_03.txt",
+   "keming": [
+    "重审"
+   ],
+   "trio_book": [
+    "丑",
+    "亥",
+    "酉"
+   ],
+   "trio_engine": [
+    "丑",
+    "亥",
+    "酉"
+   ],
+   "trio_ok": true,
+   "keti_engine": [
+    "逆间传",
+    "重审",
+    "间传"
+   ],
+   "linked": true,
+   "level": "可引",
+   "note": "",
+   "pan_men": "重审（下贼上）"
+  },
+  {
+   "zhanli_line": 18996,
+   "jing": "翠羽",
+   "category": "其他",
+   "day": "癸巳",
+   "seq": "六",
+   "len": 83,
+   "file": "jy_癸巳_06.txt",
+   "keming": [
+    "斫轮",
+    "重审"
+   ],
+   "trio_book": [
+    "卯",
+    "戌",
+    "巳"
+   ],
+   "trio_engine": [
+    "卯",
+    "戌",
+    "巳"
+   ],
+   "trio_ok": true,
+   "keti_engine": [
+    "三奇",
+    "干奇",
+    "斫轮",
+    "重审",
+    "龙战"
+   ],
+   "linked": true,
+   "level": "旁证（占类未定）",
+   "note": "",
+   "pan_men": "重审（下贼上）"
+  },
+  {
+   "zhanli_line": 19428,
+   "jing": "中黄经",
+   "category": "行人",
+   "day": "甲午",
+   "seq": "二",
+   "len": 388,
+   "file": "jy_甲午_02.txt",
+   "keming": [
+    "知一"
+   ],
+   "trio_book": [
+    "子",
+    "亥",
+    "戌"
+   ],
+   "trio_engine": [
+    "子",
+    "亥",
+    "戌"
+   ],
+   "trio_ok": true,
+   "keti_engine": [
+    "三奇",
+    "旬奇",
+    "知一",
+    "连珠"
+   ],
+   "linked": true,
+   "level": "可引",
+   "note": "",
+   "pan_men": "比用：多处贼克，取与日干同阴阳之子"
+  },
+  {
+   "zhanli_line": 19644,
+   "jing": "中黄经",
+   "category": "求财",
+   "day": "甲午",
+   "seq": "六",
+   "len": 110,
+   "file": "jy_甲午_06.txt",
+   "keming": [
+    "元首"
+   ],
+   "trio_book": [
+    "酉",
+    "辰",
+    "亥"
+   ],
+   "trio_engine": [
+    "酉",
+    "辰",
+    "亥"
+   ],
+   "trio_ok": true,
+   "keti_engine": [
+    "元首",
+    "解离",
+    "龙战"
+   ],
+   "linked": true,
+   "level": "可引",
+   "note": "",
+   "pan_men": "元首（上克下）"
+  },
+  {
+   "zhanli_line": 20152,
+   "jing": "中黄经",
+   "category": "盗贼",
+   "day": "乙未",
+   "seq": "三",
+   "len": 485,
+   "file": "jy_乙未_03.txt",
+   "keming": [
+    "元胎",
+    "昴星"
+   ],
+   "trio_book": [
+    "亥",
+    "寅",
+    "巳"
+   ],
+   "trio_engine": [
+    "亥",
+    "寅",
+    "巳"
+   ],
+   "trio_ok": true,
+   "keti_engine": [
+    "三奇",
+    "元胎",
+    "干奇",
+    "昴星"
+   ],
+   "linked": true,
+   "level": "可引",
+   "note": "",
+   "pan_men": "昴星·冬蛇掩目（阴日取天盘酉所临地盘）"
+  },
+  {
+   "zhanli_line": 20474,
+   "jing": "龙首经",
+   "category": "官讼",
+   "day": "乙未",
+   "seq": "九",
+   "len": 80,
+   "file": "jy_乙未_09.txt",
+   "keming": [
+    "重审"
+   ],
+   "trio_book": [
+    "亥",
+    "卯",
+    "未"
+   ],
+   "trio_engine": [
+    "亥",
+    "卯",
+    "未"
+   ],
+   "trio_ok": true,
+   "keti_engine": [
+    "三合局",
+    "三合局木",
+    "曲直",
+    "重审"
+   ],
+   "linked": true,
+   "level": "可引",
+   "note": "",
+   "pan_men": "重审（下贼上）"
+  },
+  {
+   "zhanli_line": 23426,
+   "jing": "玉连环",
+   "category": "胎产",
+   "day": "庚子",
+   "seq": "五",
+   "len": 272,
+   "file": "jy_庚子_05.txt",
+   "keming": [
+    "重审"
+   ],
+   "trio_book": [
+    "子",
+    "申",
+    "辰"
+   ],
+   "trio_engine": [
+    "子",
+    "申",
+    "辰"
+   ],
+   "trio_ok": true,
+   "keti_engine": [
+    "三合局",
+    "三合局水",
+    "三奇",
+    "斩关",
+    "旬奇",
+    "润下",
+    "重审"
+   ],
+   "linked": true,
+   "level": "可引",
+   "note": "",
+   "pan_men": "重审（下贼上）"
+  },
+  {
+   "zhanli_line": 23948,
+   "jing": "中黄经",
+   "category": "行人",
+   "day": "辛丑",
+   "seq": "三",
+   "len": 36,
+   "file": "jy_辛丑_03.txt",
+   "keming": [
+    "重审"
+   ],
+   "trio_book": [
+    "亥",
+    "酉",
+    "未"
+   ],
+   "trio_engine": [
+    "亥",
+    "酉",
+    "未"
+   ],
+   "trio_ok": true,
+   "keti_engine": [
+    "逆间传",
+    "重审",
+    "间传"
+   ],
+   "linked": true,
+   "level": "可引",
+   "note": "",
+   "pan_men": "重审（下贼上）"
+  },
+  {
+   "zhanli_line": 24600,
+   "jing": "龙首",
+   "category": "逃亡",
+   "day": "壬寅",
+   "seq": "三",
+   "len": 70,
+   "file": "jy_壬寅_03.txt",
+   "keming": [
+    "元首"
+   ],
+   "trio_book": [
+    "戌",
+    "申",
+    "午"
+   ],
+   "trio_engine": [
+    "戌",
+    "申",
+    "午"
+   ],
+   "trio_ok": true,
+   "keti_engine": [
+    "元首",
+    "六仪",
+    "逆间传",
+    "间传"
+   ],
+   "linked": true,
+   "level": "可引",
+   "note": "",
+   "pan_men": "元首（上克下）"
+  },
+  {
+   "zhanli_line": 24958,
+   "jing": "翠羽",
+   "category": "疾病",
+   "day": "壬寅",
+   "seq": "九",
+   "len": 51,
+   "file": "jy_壬寅_09.txt",
+   "keming": [
+    "知一"
+   ],
+   "trio_book": [
+    "未",
+    "亥",
+    "卯"
+   ],
+   "trio_engine": [
+    "未",
+    "亥",
+    "卯"
+   ],
+   "trio_ok": true,
+   "keti_engine": [
+    "三合局",
+    "三合局木",
+    "曲直",
+    "重审"
+   ],
+   "linked": true,
+   "level": "可引",
+   "note": "",
+   "pan_men": "重审（下贼上）"
+  },
+  {
+   "zhanli_line": 25228,
+   "jing": "玉连环",
+   "category": "官讼",
+   "day": "癸卯",
+   "seq": "二",
+   "len": 274,
+   "file": null,
+   "keming": [
+    "连珠",
+    "重审"
+   ],
+   "trio_book": null,
+   "trio_engine": null,
+   "trio_ok": null,
+   "keti_engine": [],
+   "linked": true,
+   "level": "旁证",
+   "note": "720 课里该课三传亦不可解析"
+  },
+  {
+   "zhanli_line": 25596,
+   "jing": "玉连环",
+   "category": "田宅",
+   "day": "癸卯",
+   "seq": "九",
+   "len": 297,
+   "file": "jy_癸卯_09.txt",
+   "keming": [
+    "涉害"
+   ],
+   "trio_book": [
+    "酉",
+    "丑",
+    "巳"
+   ],
+   "trio_engine": [
+    "酉",
+    "丑",
+    "巳"
+   ],
+   "trio_ok": true,
+   "keti_engine": [
+    "三合局",
+    "三合局金",
+    "从革",
+    "涉害",
+    "龙战"
+   ],
+   "linked": true,
+   "level": "可引",
+   "note": "",
+   "pan_men": "涉害：酉受克4重最深"
+  },
+  {
+   "zhanli_line": 26030,
+   "jing": "钩玄",
+   "category": "田宅",
+   "day": "甲辰",
+   "seq": "五",
+   "len": 103,
+   "file": null,
+   "keming": [
+    "涉害",
+    "斩关"
+   ],
+   "trio_book": [
+    "戌",
+    "午",
+    "寅"
+   ],
+   "trio_engine": null,
+   "trio_ok": null,
+   "keti_engine": [],
+   "linked": true,
+   "level": "旁证（该书无盘）",
+   "note": "562 索引未收（无课名或三传不可解析），本条只有书三传"
+  },
+  {
+   "zhanli_line": 28046,
+   "jing": "观月经",
+   "category": "官爵",
+   "day": "丁未",
+   "seq": "九",
+   "len": 113,
+   "file": null,
+   "keming": [
+    "元首"
+   ],
+   "trio_book": [
+    "亥",
+    "卯",
+    "未"
+   ],
+   "trio_engine": null,
+   "trio_ok": null,
+   "keti_engine": [],
+   "linked": true,
+   "level": "旁证（该书无盘）",
+   "note": "562 索引未收（无课名或三传不可解析），本条只有书三传"
+  },
+  {
+   "zhanli_line": 31558,
+   "jing": "玉连环",
+   "category": "疾病",
+   "day": "癸丑",
+   "seq": "七",
+   "len": 110,
+   "file": "jy_癸丑_07.txt",
+   "keming": [
+    "伏吟",
+    "返吟",
+    "游子"
+   ],
+   "trio_book": [
+    "未",
+    "丑",
+    "未"
+   ],
+   "trio_engine": [
+    "未",
+    "丑",
+    "未"
+   ],
+   "trio_ok": true,
+   "keti_engine": [
+    "五坟",
+    "元首",
+    "八专",
+    "游子",
+    "稼穑",
+    "返吟"
+   ],
+   "linked": true,
+   "level": "可引",
+   "note": "",
+   "pan_men": "返吟有克：元首（上克下）"
+  },
+  {
+   "zhanli_line": 31806,
+   "jing": "中黄经",
+   "category": "疾病",
+   "day": "癸丑",
+   "seq": "十二",
+   "len": 179,
+   "file": null,
+   "keming": [
+    "元首",
+    "连珠"
+   ],
+   "trio_book": [
+    "寅",
+    "卯",
+    "辰"
+   ],
+   "trio_engine": null,
+   "trio_ok": null,
+   "keti_engine": [],
+   "linked": true,
+   "level": "旁证（该书无盘）",
+   "note": "562 索引未收（无课名或三传不可解析），本条只有书三传"
+  },
+  {
+   "zhanli_line": 32734,
+   "jing": "中黄经",
+   "category": "婚姻",
+   "day": "乙卯",
+   "seq": "五",
+   "len": 182,
+   "file": "jy_乙卯_05.txt",
+   "keming": [
+    "元首",
+    "淫泆"
+   ],
+   "trio_book": [
+    "未",
+    "卯",
+    "亥"
+   ],
+   "trio_engine": [
+    "未",
+    "卯",
+    "亥"
+   ],
+   "trio_ok": true,
+   "keti_engine": [
+    "三合局",
+    "三合局木",
+    "三奇",
+    "元首",
+    "天狱",
+    "旬奇",
+    "曲直"
+   ],
+   "linked": true,
+   "level": "可引",
+   "note": "",
+   "pan_men": "元首（上克下）"
+  },
+  {
+   "zhanli_line": 32996,
+   "jing": "中黄经",
+   "category": "逃亡",
+   "day": "乙卯",
+   "seq": "十",
+   "len": 234,
+   "file": "jy_乙卯_10.txt",
+   "keming": [
+    "重审",
+    "三交"
+   ],
+   "trio_book": [
+    "酉",
+    "子",
+    "卯"
+   ],
+   "trio_engine": [
+    "酉",
+    "子",
+    "卯"
+   ],
+   "trio_ok": true,
+   "keti_engine": [
+    "三交",
+    "励德",
+    "涉害",
+    "淫泆",
+    "闭口",
+    "龙战"
+   ],
+   "linked": true,
+   "level": "可引",
+   "note": "",
+   "pan_men": "涉害：酉受克2重最深"
+  },
+  {
+   "zhanli_line": 36220,
+   "jing": "玉连环",
+   "category": "官讼",
+   "day": "辛酉",
+   "seq": "三",
+   "len": 73,
+   "file": "jy_辛酉_03.txt",
+   "keming": [
+    "元首"
+   ],
+   "trio_book": [
+    "午",
+    "辰",
+    "寅"
+   ],
+   "trio_engine": [
+    "午",
+    "辰",
+    "寅"
+   ],
+   "trio_ok": true,
+   "keti_engine": [
+    "元首",
+    "六仪",
+    "逆间传",
+    "间传"
+   ],
+   "linked": true,
+   "level": "可引",
+   "note": "",
+   "pan_men": "元首（上克下）"
+  },
+  {
+   "zhanli_line": 36334,
+   "jing": "中黄经",
+   "category": "盗贼",
+   "day": "辛酉",
+   "seq": "五",
+   "len": 224,
+   "file": "jy_辛酉_05.txt",
+   "keming": [
+    "知一"
+   ],
+   "trio_book": [
+    "巳",
+    "丑",
+    "酉"
+   ],
+   "trio_engine": [
+    "巳",
+    "丑",
+    "酉"
+   ],
+   "trio_ok": true,
+   "keti_engine": [
+    "三合局",
+    "三合局金",
+    "从革",
+    "知一",
+    "芜淫"
+   ],
+   "linked": true,
+   "level": "可引",
+   "note": "",
+   "pan_men": "比用：多处贼克，取与日干同阴阳之巳"
+  },
+  {
+   "zhanli_line": 37392,
+   "jing": "金华宝镜",
+   "category": "盗贼",
+   "day": "癸亥",
+   "seq": "二",
+   "len": 298,
+   "file": "jy_癸亥_02.txt",
+   "keming": [
+    "连珠",
+    "元首"
+   ],
+   "trio_book": [
+    "戌",
+    "酉",
+    "申"
+   ],
+   "trio_engine": [
+    "戌",
+    "酉",
+    "申"
+   ],
+   "trio_ok": true,
+   "keti_engine": [
+    "三奇",
+    "元首",
+    "干奇",
+    "斩关",
+    "斩关发用",
+    "连珠"
+   ],
+   "linked": true,
+   "level": "可引",
+   "note": "",
+   "pan_men": "元首（上克下）"
+  }
+ ]
+}

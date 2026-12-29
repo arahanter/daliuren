@@ -1,0 +1,12 @@
+# 大六壬毕法规则库 / 古籍引文库 —— 运行依赖
+#
+# 其余全部使用标准库（sqlite3 / json / re / argparse / unittest）。
+# 开发环境：CPython 3.14.4 + SQLite 3.50.4（FTS5 需启用，官方发行版默认启用）。
+# 中文路径与 UTF-8 输出：Windows 上建议设 $env:PYTHONIOENCODING="utf-8"。
+#
+# setuptools：zhconv 1.4.x 内部 `from pkg_resources import resource_stream`，
+# 而 Python >= 3.12 的 venv 默认不再自带 setuptools，故显式声明，否则
+# `import zhconv` 会抛 ModuleNotFoundError: pkg_resources（macOS 新装 Python 常见）。
+
+zhconv>=1.4.3        # 繁简转换：library/build_library.py、library/cite.py
+setuptools>=68       # zhconv 的 pkg_resources 依赖（Python 3.12+ venv 需显式安装）
