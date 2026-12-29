@@ -17,9 +17,9 @@ Every claim produced with this tool is traceable to a **book name + physical lin
 
 ---
 
-## What is Da Liu Ren?
+## What is Da Liu Ren (大六壬)?
 
-Ask most educated Westerners about Chinese divination and they will name the **I Ching**. Da Liu Ren (大六壬, *"Great Six Ren"*) is its lesser-known — and far more granular — sibling: the system that sat at the top of the practical hierarchy in imperial China, where it was known as the **"King of Human Affairs" (人事之王)**. It was used not by fortune-tellers at fairs but by court advisers and military strategists for risk assessment and timing.
+Ask most educated Westerners about Chinese divination and they will name the **I Ching**. **Da Liu Ren** (大六壬; pinyin *Dà Liù Rén*; literally *"Great Six Ren"*; older romanization *Ta Liu Jen*) is its lesser-known — and far more granular — sibling: the system that sat at the top of the practical hierarchy in imperial China, where it was known as the **"King of Human Affairs" (人事之王)**. It was used not by fortune-tellers at fairs but by court advisers and military strategists for risk assessment and timing.
 
 If you strip away a thousand years of poetic metaphor, it does not look like fortune-telling at all. It looks like an **ancient symbolic state machine** built on two layers:
 
@@ -49,7 +49,7 @@ The chart is then matched against a written corpus of rules — most famously th
 
 - *"Isn't this just pseudoscience / the Barnum effect?"* Fair — and it absolutely applies to vague horoscopes. But the Barnum effect lives on flattering statements that are true for everyone; a Da Liu Ren chart forces sharp, testable structural claims ("the real resistance is internal, not external", "the momentum peaks now and decays after the turning point"). This project does **not** ask anyone to treat it as physics: it exposes the rules and sources so that it can be used as a **structured heuristic model** — a disciplined way to surface blind spots in complex decisions.
 - *"How could the Sun's position possibly affect my business deal?"* It doesn't — and anyone claiming mystical rays are hitting your contract is missing the point. The timestamp is an **index, not a cause**; a clock doesn't make the train arrive, it tells you when things meet.
-- *"If it works so well, why don't Wall Street or Google use it?"* Modern quants optimise for data-rich environments with millions of samples. Da Liu Ren was built for **data-poor, high-uncertainty** environments — politics, negotiations, crises — where there is no clean spreadsheet. Different tools for different kinds of fog.
+- *"If it works so well, why don't Wall Street or Google use it?"* Modern quants optimize for data-rich environments with millions of samples. Da Liu Ren was built for **data-poor, high-uncertainty** environments — politics, negotiations, crises — where there is no clean spreadsheet. Different tools for different kinds of fog.
 
 > This is research / cultural-heritage software. Its output is a traditional divination reading, not medical, legal, financial or life advice.
 
@@ -113,7 +113,7 @@ python3 daliuren-bifa/mcp_server/server.py --print-config --client claude|openco
 | `bifa_judge` | The 100 *Bi Fa Fu* rules → three layers: **hit** / **hint** / **manual**. |
 | `cite_book` | Full-text search over the 21-book library (25,784 passages); always returns book + line numbers and caps quotes at 200 characters. |
 | `zhanli_find` | Precedent index (1,278 rows) by category / chart pattern / day / transmissions; with `rank_*` params it scores relevance and returns the three-way comparison (`compare`, `can_cite`). |
-| `keti_lookup` | Chart-pattern lookup: alias normalisation, whether it is machine-implemented, source citation, same-pattern cases. |
+| `keti_lookup` | Chart-pattern lookup: alias normalization, whether it is machine-implemented, source citation, same-pattern cases. |
 | `library_status` | Self-check: mode, book counts, hashes, index sizes. |
 
 **Resources / prompt**: `daliuren://prompt/v10.3` (the full 39 KB prompt), plus split resources `…/core` (everyday rules) and `…/tables` (ch. 5 pattern tables), and prompt template `duanke_brief`.
@@ -173,7 +173,7 @@ The skill tells the model: **always run `duanke` first** (MCP tool or `python3 d
 | Rule → source line map | **100/100** rules mapped to 《六壬大全》 physical line numbers (`data/bifa_lines.json`) |
 | Text library | **21 books** (11 classical originals + 10 modern commentaries), **25,784** line-numbered passages, SQLite FTS5 |
 | Precedent index | **1,278 cases** — 341 real-dated *Ren Zhan Hui Xuan* cases (234 main / 52 isolated / 55 unclassified), 562 *Ji Ying Qian* reconstructions, 196 residual Hui Xuan cases, 179 *Liu Ren Duan An* (Shao Yanhe) cases |
-| Case corpus | **537** excerpted case records, all categorised across the 21 divination classes (占类) |
+| Case corpus | **537** excerpted case records, all categorized across the 21 divination classes (占类) |
 | Tests / gates | **172** unit tests, **23** regression gates, 40-item MCP protocol probe, 9 prompt checks |
 
 ---
